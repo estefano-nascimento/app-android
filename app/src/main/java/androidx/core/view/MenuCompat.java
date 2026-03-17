@@ -1,0 +1,12 @@
+package androidx.core.view;
+
+/* JADX INFO: loaded from: classes6.dex */
+public final class MenuCompat {
+    private MenuCompat() {
+    }
+
+    static class Api28Impl {
+        private Api28Impl() {
+        }
+    }
+}

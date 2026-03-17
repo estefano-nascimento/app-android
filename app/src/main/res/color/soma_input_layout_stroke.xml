@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<selector xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <item
+        color="?attr/somaInputLayoutBoxStrokeColorSuccessToken"
+        NOT_FOUND_0x3="true"/>
+    <item
+        color="?attr/somaInputLayoutBoxStrokeColorErrorToken"
+        NOT_FOUND_0x2="true"/>
+    <item
+        state_enabled="false"
+        color="?attr/somaInputLayoutBoxStrokeColorDisabledToken"/>
+    <item color="?attr/somaInputLayoutBoxStrokeColorDefaultToken"/>
+</selector>

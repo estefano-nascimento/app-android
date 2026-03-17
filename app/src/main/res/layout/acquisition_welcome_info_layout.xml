@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto"
+    layout_width="-1"
+    layout_height="-1">
+    <com.xpinc.soma.feedback.SomaFeedback
+        id="@+id/feedbackInfo"
+        layout_width="-1"
+        layout_height="-2"
+        NOT_FOUND_0x3="0"
+        NOT_FOUND_0x4="0"
+        NOT_FOUND_0x5="0"
+        NOT_FOUND_0x6="0"
+        style="@style/Soma.Feedback.XL.Info"/>
+</androidx.constraintlayout.widget.ConstraintLayout>

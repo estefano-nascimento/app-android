@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<selector xmlns:android="http://schemas.android.com/apk/res/android">
+    <item
+        state_enabled="false"
+        drawable="@drawable/soma_button_disabled_text_color_ghost"
+        color="?attr/somaButtonDisabledTextColorGhostToken"/>
+    <item
+        state_enabled="true"
+        state_pressed="true"
+        drawable="@drawable/soma_button_selected_text_color_ghost"
+        color="?attr/somaButtonSelectedTextColorGhostToken"/>
+    <item
+        drawable="@drawable/soma_button_text_color_ghost"
+        color="?attr/somaButtonTextColorGhostToken"/>
+</selector>

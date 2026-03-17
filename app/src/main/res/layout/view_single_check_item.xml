@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto"
+    id="@+id/root"
+    layout_width="-1"
+    layout_height="-2"
+    foreground="?attr/selectableItemBackground"
+    paddingStart="@dimen/margin_24"
+    paddingEnd="@dimen/margin_24">
+    <TextView
+        textColor="@color/black_xp"
+        id="@+id/textViewDynamicTitle"
+        padding="@dimen/margin_8"
+        layout_width="-1"
+        layout_height="-2"
+        layout_marginTop="@dimen/margin_24"
+        layout_centerVertical="true"
+        layout_marginEnd="@dimen/margin_24"
+        layout_alignStart="@+id/newSymbolCheckBox"
+        layout_alignParentStart="true"
+        style="@style/XPTextAppearance.H4"/>
+    <br.com.xp.components.XPCheckboxButton
+        id="@+id/newSymbolCheckBox"
+        layout_width="-2"
+        layout_height="-2"
+        layout_centerVertical="true"
+        layout_alignParentEnd="true"/>
+</RelativeLayout>

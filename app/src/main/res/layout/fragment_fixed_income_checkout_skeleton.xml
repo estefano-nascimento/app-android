@@ -1,0 +1,82 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.facebook.shimmer.ShimmerFrameLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    layout_width="-1"
+    layout_height="-1">
+    <RelativeLayout
+        layout_width="-1"
+        layout_height="-1"
+        layout_margin="20dp">
+        <LinearLayout
+            id="@+id/availableBalanceSkeleton"
+            layout_width="-1"
+            layout_height="25dp"
+            layout_alignParentTop="true">
+            <include layout="@layout/title_value_skeleton"/>
+        </LinearLayout>
+        <LinearLayout
+            id="@+id/titleContainer"
+            layout_width="-1"
+            layout_height="-2"
+            layout_marginTop="24dp"
+            layout_below="@+id/availableBalanceSkeleton">
+            <include layout="@layout/simple_title_skeleton"/>
+        </LinearLayout>
+        <LinearLayout
+            id="@+id/inputValueContainer"
+            layout_width="-1"
+            layout_height="-2"
+            layout_marginTop="24dp"
+            layout_below="@+id/titleContainer">
+            <include layout="@layout/input_value_skeleton"/>
+        </LinearLayout>
+        <LinearLayout
+            id="@+id/inputQuantityContainer"
+            layout_width="-1"
+            layout_height="-2"
+            layout_marginTop="24dp"
+            layout_below="@+id/inputValueContainer">
+            <include layout="@layout/input_quantity_skeleton"/>
+        </LinearLayout>
+        <LinearLayout
+            orientation="1"
+            id="@+id/additionalDataContainer"
+            layout_width="-1"
+            layout_height="-2"
+            layout_marginTop="24dp"
+            layout_below="@+id/inputQuantityContainer">
+            <include layout="@layout/title_value_skeleton"/>
+            <include
+                layout_width="-2"
+                layout_height="-2"
+                layout_marginTop="24dp"
+                layout="@layout/title_value_skeleton"/>
+            <include
+                layout_width="-2"
+                layout_height="-2"
+                layout_marginTop="24dp"
+                layout="@layout/title_value_skeleton"/>
+            <include
+                layout_width="-2"
+                layout_height="-2"
+                layout_marginTop="24dp"
+                layout="@layout/title_value_skeleton"/>
+            <include
+                layout_width="-2"
+                layout_height="-2"
+                layout_marginTop="24dp"
+                layout="@layout/title_value_skeleton"/>
+            <include
+                layout_width="-2"
+                layout_height="-2"
+                layout_marginTop="24dp"
+                layout="@layout/title_value_skeleton"/>
+        </LinearLayout>
+        <LinearLayout
+            id="@+id/footerContainer"
+            layout_width="-1"
+            layout_height="-2"
+            layout_alignParentBottom="true">
+            <include layout="@layout/button_skeleton"/>
+        </LinearLayout>
+    </RelativeLayout>
+</com.facebook.shimmer.ShimmerFrameLayout>

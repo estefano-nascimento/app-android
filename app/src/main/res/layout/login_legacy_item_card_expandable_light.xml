@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    orientation="0"
+    layout_width="-1"
+    layout_height="-2">
+    <TextView
+        textColor="@color/deprecated_gray_5"
+        ellipsize="3"
+        id="@+id/textViewCardItemLabel"
+        layout_width="0dp"
+        layout_height="-2"
+        layout_marginTop="@dimen/margin_16"
+        layout_weight="5"
+        textAlignment="2"
+        style="@style/XPTextAppearance.H5"/>
+    <TextView
+        textSize="@dimen/text_h5"
+        textColor="@color/black_xp"
+        ellipsize="3"
+        gravity="0x800005"
+        id="@+id/textViewCardItemValue"
+        layout_width="0dp"
+        layout_height="-2"
+        layout_marginTop="@dimen/margin_16"
+        layout_weight="5"
+        style="@style/XPTextAppearance.H4"/>
+</LinearLayout>

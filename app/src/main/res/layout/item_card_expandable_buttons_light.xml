@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto"
+    orientation="0"
+    paddingBottom="2dp"
+    layout_width="-1"
+    layout_height="-2">
+    <br.com.xp.components.XPButton
+        id="@+id/buttonLeft"
+        visibility="0"
+        layout_width="-1"
+        layout_height="@dimen/button_regular_height"
+        layout_weight="0.5"
+        layout_marginEnd="@dimen/margin_8"/>
+    <br.com.xp.components.XPButtonBorderless
+        id="@+id/buttonRight"
+        visibility="0"
+        layout_width="-1"
+        layout_height="-1"
+        layout_weight="0.5"
+        layout_marginStart="@dimen/margin_8"/>
+</LinearLayout>

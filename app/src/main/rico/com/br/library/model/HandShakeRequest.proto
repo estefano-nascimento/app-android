@@ -1,0 +1,14 @@
+syntax = "proto3";
+package rico.com.br.library.model;
+
+option java_package = "rico.com.br.library.model";
+
+message HandShakeRequest {
+    int32 Id = 1;
+    int32 Platform = 2;
+    string PlatformVersion = 3;
+    string InstallationID = 4;
+    string MacAddress = 5;
+    string Ip = 6;
+    string OperationSystemVersion = 7;
+}

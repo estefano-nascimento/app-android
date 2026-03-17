@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    orientation="1"
+    id="@+id/root"
+    tag="layout/view_dynamic_simple_header_item_0"
+    background="?attr/colorSecondary"
+    paddingTop="@dimen/margin_16"
+    paddingBottom="@dimen/margin_16"
+    layout_width="-2"
+    layout_height="-2"
+    paddingStart="@dimen/margin_24"
+    paddingEnd="@dimen/margin_24">
+    <TextView
+        textColor="?android:attr/textColorPrimary"
+        gravity="0x800003"
+        id="@+id/textViewDynamicTitle"
+        tag="binding_1"
+        layout_width="-1"
+        layout_height="-2"
+        style="@style/XPTextAppearance.H5"/>
+</RelativeLayout>

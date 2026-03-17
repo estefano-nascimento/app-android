@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto"
+    orientation="1"
+    background="@color/white_xp"
+    paddingTop="@dimen/margin_16"
+    layout_width="-1"
+    layout_height="-2">
+    <TextView
+        textColor="@color/black_xp"
+        gravity="0x11"
+        id="@+id/textViewBiometricBottomSheetTitle"
+        layout_width="-1"
+        layout_height="-2"
+        text="@string/phone_options_bottom_sheet_title"
+        NOT_FOUND_0xa="0"
+        NOT_FOUND_0xb="0"
+        NOT_FOUND_0xc="0"
+        style="@style/XPTextAppearance.H6"/>
+    <View
+        background="@color/black_xp"
+        layout_width="-1"
+        layout_height="1dp"
+        layout_marginTop="@dimen/margin_16"/>
+    <androidx.recyclerview.widget.RecyclerView
+        id="@+id/recyclerViewSacOption"
+        layout_width="-1"
+        layout_height="-2"/>
+</LinearLayout>

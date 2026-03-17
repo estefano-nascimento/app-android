@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    layout_width="-1"
+    layout_height="-2">
+    <View
+        layout_gravity="0x11"
+        id="@+id/titleSkeleton"
+        background="?attr/soma_color_neutral_light_1"
+        layout_width="-1"
+        layout_height="64dp"/>
+    <View
+        id="@+id/view1"
+        background="?attr/soma_color_neutral_light_2"
+        layout_width="-2"
+        layout_height="16dp"
+        layout_centerVertical="true"
+        layout_marginStart="16dp"
+        layout_marginEnd="64dp"
+        layout_alignParentStart="true"
+        layout_alignParentEnd="true"/>
+</RelativeLayout>

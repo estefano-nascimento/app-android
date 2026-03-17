@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <item
+        id="@+id/action_go_back"
+        orderInCategory="100"
+        title="@string/action_go_back"
+        onClick="goBackButtonClicked"
+        NOT_FOUND_0x5="0x0"/>
+    <item
+        id="@+id/action_go_forward"
+        orderInCategory="101"
+        title="@string/action_go_forward"
+        onClick="goForwardButtonClicked"
+        NOT_FOUND_0x5="0x0"/>
+    <item
+        id="@+id/action_share"
+        orderInCategory="102"
+        title="@string/action_share"
+        onClick="shareButtonClicked"
+        NOT_FOUND_0x5="0x0"/>
+    <item
+        id="@+id/action_reload"
+        orderInCategory="103"
+        title="@string/action_reload"
+        onClick="reloadButtonClicked"
+        NOT_FOUND_0x5="0x0"/>
+    <item
+        id="@+id/action_close"
+        orderInCategory="104"
+        title="@string/action_close"
+        onClick="closeButtonClicked"
+        NOT_FOUND_0x5="0x0"/>
+    <item
+        id="@+id/menu_search"
+        title="@string/menu_search"
+        NOT_FOUND_0x4="android.widget.SearchView"
+        NOT_FOUND_0x5="0x5"/>
+</menu>

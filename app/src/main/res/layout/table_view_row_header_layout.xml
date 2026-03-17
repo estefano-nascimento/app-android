@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto"
+    layout_width="-1"
+    layout_height="@dimen/soma_cell_height">
+    <androidx.appcompat.widget.LinearLayoutCompat
+        layout_width="-1"
+        layout_height="-1">
+        <com.xpinc.soma.typography.SomaTextView
+            textColor="?android:attr/textColorPrimary"
+            layout_gravity="0x10"
+            id="@+id/row_header_textView"
+            layout_width="@dimen/stock_position_with_cell"
+            layout_height="-2"
+            layout_marginStart="?attr/soma_spacing_inset_sm"
+            layout_marginEnd="?attr/soma_spacing_inset_sm"
+            style="@style/Soma.Caption"/>
+        <androidx.appcompat.widget.AppCompatImageView
+            layout_gravity="0x800015"
+            id="@+id/price_average_undefined_image"
+            visibility="2"
+            layout_width="?attr/soma_spacing_inset_md"
+            layout_height="?attr/soma_spacing_inset_md"
+            layout_marginStart="?attr/soma_spacing_inset_xxs"
+            layout_marginEnd="?attr/soma_spacing_inset_xs"
+            NOT_FOUND_0x9="0"
+            NOT_FOUND_0xb="@+id/row_header_textView"
+            NOT_FOUND_0xc="0"
+            NOT_FOUND_0xd="@drawable/ic_md_alert_triangle"
+            NOT_FOUND_0xe="?attr/colorPrimaryLight"/>
+    </androidx.appcompat.widget.LinearLayoutCompat>
+    <View
+        background="?attr/colorPrimary"
+        layout_width="?attr/soma_spacing_inline_xxxs"
+        layout_height="-1"
+        NOT_FOUND_0x9="0"
+        NOT_FOUND_0xa="0"
+        NOT_FOUND_0xc="0"/>
+</androidx.constraintlayout.widget.ConstraintLayout>

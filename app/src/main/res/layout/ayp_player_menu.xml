@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    orientation="1"
+    id="@+id/menu_root"
+    background="@drawable/ayp_shape_rounded_corners"
+    layout_width="-1"
+    layout_height="-2"
+    layout_margin="@dimen/ayp_menu_dialog_container_margin">
+    <androidx.recyclerview.widget.RecyclerView
+        id="@+id/recycler_view"
+        layout_width="-1"
+        layout_height="-1"/>
+</LinearLayout>

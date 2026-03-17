@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto"
+    tag="layout/activity_questions_form_0"
+    background="?attr/soma_color_neutral_light_pure"
+    layout_width="-1"
+    layout_height="-1">
+    <com.xpinc.soma.toolbar.SomaToolbar
+        id="@+id/toolbar"
+        layout_width="-1"
+        layout_height="-2"
+        NOT_FOUND_0xb="0"
+        NOT_FOUND_0xd="2"
+        style="@style/Soma.Toolbar"/>
+    <com.xpinc.soma.progress.SomaProgressView
+        id="@+id/progress_bar"
+        layout_width="-2"
+        layout_height="-2"
+        NOT_FOUND_0x6="0"
+        NOT_FOUND_0x7="0"
+        NOT_FOUND_0x9="0"
+        NOT_FOUND_0xb="0"
+        style="@style/Soma.ProgressView.LG"/>
+    <androidx.fragment.app.FragmentContainerView
+        name="br.com.xpinc.global.customeradditionalquestions.features.presentation.questionswelcome.QuestionsWelcomeFragment"
+        id="@+id/fragmentContainer"
+        layout_width="-1"
+        layout_height="?attr/soma_border_radius_default"
+        NOT_FOUND_0x6="0"
+        NOT_FOUND_0x7="0"
+        NOT_FOUND_0x8="0"
+        NOT_FOUND_0x9="0"
+        NOT_FOUND_0xa="@+id/toolbar"
+        NOT_FOUND_0xc="0"/>
+</androidx.constraintlayout.widget.ConstraintLayout>

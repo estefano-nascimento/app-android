@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    layout_width="-1"
+    layout_height="-2">
+    <View
+        id="@+id/increaseButtonSkeleton"
+        background="?attr/soma_color_neutral_dark_1"
+        layout_width="50dp"
+        layout_height="50dp"
+        layout_alignParentEnd="true"/>
+    <View
+        id="@+id/quantityValueSkeleton"
+        background="?attr/soma_color_neutral_dark_1"
+        layout_width="50dp"
+        layout_height="50dp"
+        layout_marginLeft="25dp"
+        layout_marginRight="25dp"
+        layout_toStartOf="@+id/increaseButtonSkeleton"
+        layout_marginHorizontal="25dp"/>
+    <View
+        id="@+id/decrease_button_skeleton"
+        background="?attr/soma_color_neutral_dark_1"
+        layout_width="50dp"
+        layout_height="50dp"
+        layout_toStartOf="@+id/quantityValueSkeleton"/>
+    <View
+        background="?attr/soma_color_neutral_dark_1"
+        layout_width="125dp"
+        layout_height="25dp"
+        layout_marginTop="12.5dp"/>
+</RelativeLayout>

@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto"
+    layout_width="-1"
+    layout_height="-2">
+    <br.com.xpinc.soma.assetcard.SomaAssetWalletCardView
+        id="@+id/contract_card"
+        layout_width="0dp"
+        layout_height="-2"
+        layout_marginLeft="?attr/soma_spacing_stack_xs"
+        layout_marginTop="?attr/soma_spacing_stack_xs"
+        layout_marginRight="?attr/soma_spacing_stack_xs"
+        importantForAccessibility="2"
+        layout_marginHorizontal="?attr/soma_spacing_stack_xs"
+        NOT_FOUND_0x8="0"
+        NOT_FOUND_0x9="0"
+        NOT_FOUND_0xa="0"
+        NOT_FOUND_0xb="?attr/soma_color_neutral_light_pure"/>
+</androidx.constraintlayout.widget.ConstraintLayout>

@@ -1,0 +1,56 @@
+package com.google.android.gms.internal.p002authapiphone;
+
+import android.app.Activity;
+import android.content.Context;
+import android.os.RemoteException;
+import com.google.android.gms.auth.api.phone.SmsRetrieverClient;
+import com.google.android.gms.common.api.internal.RemoteCall;
+import com.google.android.gms.common.api.internal.TaskApiCall;
+import com.google.android.gms.tasks.Task;
+import com.google.android.gms.tasks.TaskCompletionSource;
+
+/* JADX INFO: loaded from: classes9.dex */
+public final class zzu extends SmsRetrieverClient {
+    public zzu(Context context) {
+        super(context);
+    }
+
+    public zzu(Activity activity) {
+        super(activity);
+    }
+
+    @Override // com.google.android.gms.auth.api.phone.SmsRetrieverClient, com.google.android.gms.auth.api.phone.SmsRetrieverApi
+    public final Task<Void> startSmsRetriever() {
+        return doWrite(TaskApiCall.builder().run(new RemoteCall(this) { // from class: com.google.android.gms.internal.auth-api-phone.zzx
+            private final zzu zza;
+
+            @Override // com.google.android.gms.common.api.internal.RemoteCall
+            public final void accept(Object obj, Object obj2) throws RemoteException {
+                ((zzj) ((zzv) obj).getService()).zza(new zzz(this.zza, (TaskCompletionSource) obj2));
+            }
+
+            {
+                this.zza = this;
+            }
+        }).setFeatures(zzaa.zzb).build());
+    }
+
+    @Override // com.google.android.gms.auth.api.phone.SmsRetrieverClient, com.google.android.gms.auth.api.phone.SmsRetrieverApi
+    public final Task<Void> startSmsUserConsent(final String str) {
+        return doWrite(TaskApiCall.builder().run(new RemoteCall(this, str) { // from class: com.google.android.gms.internal.auth-api-phone.zzw
+            private final zzu zza;
+            private final String zzb;
+
+            @Override // com.google.android.gms.common.api.internal.RemoteCall
+            public final void accept(Object obj, Object obj2) throws RemoteException {
+                zzu zzuVar = this.zza;
+                ((zzj) ((zzv) obj).getService()).zza(this.zzb, new zzy(zzuVar, (TaskCompletionSource) obj2));
+            }
+
+            {
+                this.zza = this;
+                this.zzb = str;
+            }
+        }).setFeatures(zzaa.zzc).build());
+    }
+}

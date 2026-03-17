@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto"
+    orientation="0"
+    id="@+id/header"
+    tag="layout/simple_feedback_view_0"
+    layout_width="-1"
+    layout_height="-2"
+    weightSum="1">
+    <com.xpinc.soma.progress.SomaProgressView
+        id="@+id/progressView"
+        layout_width="24dp"
+        layout_height="24dp"
+        layout_alignTop="@+id/textViewDescription"
+        layout_alignBottom="@+id/textViewDescription"/>
+    <ImageView
+        id="@+id/iconStatus"
+        layout_width="24dp"
+        layout_height="24dp"
+        layout_alignTop="@+id/textViewDescription"
+        layout_alignBottom="@+id/textViewDescription"
+        NOT_FOUND_0xa="@drawable/ic_md_check_circle"/>
+    <com.xpinc.soma.typography.SomaTextView
+        textColor="?attr/soma_color_neutral_dark_2"
+        id="@+id/textViewDescription"
+        layout_width="-2"
+        layout_height="-2"
+        layout_marginStart="?attr/soma_spacing_inline_md"
+        style="@style/Soma.Description"/>
+</RelativeLayout>

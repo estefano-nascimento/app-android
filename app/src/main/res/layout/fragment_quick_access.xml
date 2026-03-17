@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ViewFlipper xmlns:android="http://schemas.android.com/apk/res/android"
+    orientation="0"
+    id="@+id/flipper"
+    background="?attr/somaBackgroundColor"
+    layout_width="-1"
+    layout_height="-2">
+    <include
+        id="@+id/skeleton"
+        layout="@layout/layout_quick_access_skeleton"/>
+    <include
+        id="@+id/normal"
+        layout="@layout/layout_quick_access_normal"/>
+    <include
+        id="@+id/error"
+        layout="@layout/layout_quick_access_error"/>
+</ViewFlipper>

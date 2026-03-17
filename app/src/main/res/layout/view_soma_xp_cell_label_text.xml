@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto"
+    id="@+id/textCellLayout"
+    paddingTop="?attr/soma_spacing_stack_xs"
+    paddingBottom="?attr/soma_spacing_stack_xs"
+    layout_width="-1"
+    layout_height="-2"
+    NOT_FOUND_0xd="2">
+    <ImageView
+        id="@+id/icon"
+        layout_width="@dimen/soma_xp_cell_label_value_icon_size"
+        layout_height="@dimen/soma_xp_cell_label_value_icon_size"
+        contentDescription="@null"
+        NOT_FOUND_0xa="0"
+        NOT_FOUND_0xf="0"
+        NOT_FOUND_0x10="0"/>
+    <com.xpinc.soma.typography.SomaTextView
+        textColor="?android:attr/textColorSecondary"
+        id="@+id/titleTextView"
+        paddingLeft="@dimen/soma_xp_cell_label_text_start_padding"
+        layout_width="0dp"
+        layout_height="-2"
+        paddingStart="@dimen/soma_xp_cell_label_text_start_padding"
+        NOT_FOUND_0xa="0"
+        NOT_FOUND_0xc="@+id/labelTextView"
+        NOT_FOUND_0xf="0"
+        NOT_FOUND_0x10="0"
+        style="@style/Soma.Heading4"/>
+    <com.xpinc.soma.typography.SomaTextView
+        gravity="0x800005"
+        id="@+id/labelTextView"
+        layout_width="0dp"
+        layout_height="-2"
+        NOT_FOUND_0xa="0"
+        NOT_FOUND_0xb="0"
+        NOT_FOUND_0xe="@+id/titleTextView"
+        NOT_FOUND_0x10="0"
+        style="@style/Soma.Description"/>
+</androidx.constraintlayout.widget.ConstraintLayout>

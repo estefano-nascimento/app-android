@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<br.com.xp.dynamic.component.XPDynamicMultipleLineChartView xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto"
+    id="@+id/lineChartView"
+    layout_width="-1"
+    layout_height="-2"
+    layout_marginStart="@dimen/margin_24"
+    layout_marginEnd="@dimen/margin_24"
+    NOT_FOUND_0x5="Rentabilidade no ano"
+    NOT_FOUND_0x6="0"
+    NOT_FOUND_0x7="0"
+    NOT_FOUND_0x8="0"
+    NOT_FOUND_0x9="0"/>

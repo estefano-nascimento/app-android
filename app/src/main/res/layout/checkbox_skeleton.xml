@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto"
+    layout_width="-1"
+    layout_height="-2">
+    <View
+        id="@+id/checkboxContainer"
+        background="@drawable/background_circle_dark"
+        layout_width="20dp"
+        layout_height="20dp"
+        NOT_FOUND_0x8="0"
+        NOT_FOUND_0x9="0"
+        NOT_FOUND_0xa="0"/>
+    <View
+        id="@+id/checkboxLabel"
+        background="@color/soma_color_neutral_dark_2"
+        layout_width="144dp"
+        layout_height="8dp"
+        layout_toRightOf="@+id/checkboxContainer"
+        layout_marginStart="18dp"
+        NOT_FOUND_0x6="@+id/checkboxContainer"
+        NOT_FOUND_0x7="@+id/checkboxContainer"
+        NOT_FOUND_0xa="@+id/checkboxContainer"/>
+</androidx.constraintlayout.widget.ConstraintLayout>

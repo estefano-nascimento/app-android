@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto"
+    layout_gravity="0x11"
+    layout_width="-1"
+    layout_height="-2">
+    <ImageView
+        id="@+id/imageViewClose"
+        layout_width="?attr/actionBarSize"
+        layout_height="?attr/actionBarSize"
+        scaleType="fitEnd"
+        NOT_FOUND_0xe="0"
+        NOT_FOUND_0x10="0"
+        NOT_FOUND_0x13="@drawable/ic_close_white"/>
+    <com.airbnb.lottie.LottieAnimationView
+        id="@+id/imageViewLottie"
+        layout_width="@dimen/size_check_success"
+        layout_height="@dimen/size_check_success"
+        layout_marginTop="@dimen/margin_24"
+        NOT_FOUND_0xd="0"
+        NOT_FOUND_0xe="0"
+        NOT_FOUND_0x10="0"
+        NOT_FOUND_0x11="check_complete.json"
+        NOT_FOUND_0x12="false"/>
+    <TextView
+        textColor="?android:attr/textColorPrimary"
+        gravity="0x11"
+        id="@+id/textViewDynamicHeader"
+        layout_width="0dp"
+        layout_height="-2"
+        layout_marginTop="@dimen/margin_16"
+        layout_marginBottom="@dimen/margin_24"
+        text="@string/payment_success_text"
+        layout_marginStart="@dimen/margin_24"
+        layout_marginEnd="@dimen/margin_24"
+        NOT_FOUND_0xc="0"
+        NOT_FOUND_0xd="0"
+        NOT_FOUND_0xe="0"
+        NOT_FOUND_0xf="@+id/imageViewLottie"
+        style="@style/XPTextAppearance.H2"/>
+</androidx.constraintlayout.widget.ConstraintLayout>

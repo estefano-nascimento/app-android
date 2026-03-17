@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto"
+    focusable="true"
+    layout_width="@dimen/carousel_card_width"
+    layout_height="-2"
+    layout_marginLeft="?attr/soma_spacing_inline_xxs"
+    layout_marginRight="?attr/soma_spacing_inline_xxs"
+    layout_marginHorizontal="?attr/soma_spacing_inline_xxs">
+    <com.xpinc.soma.cards.SomaCardProduct
+        id="@+id/carousel_card"
+        layout_width="0dp"
+        layout_height="-2"
+        NOT_FOUND_0x7="1"
+        NOT_FOUND_0x8="?attr/soma_color_brand_pure"
+        NOT_FOUND_0x9="0"
+        NOT_FOUND_0xa="0"
+        NOT_FOUND_0xb="0"/>
+</androidx.constraintlayout.widget.ConstraintLayout>

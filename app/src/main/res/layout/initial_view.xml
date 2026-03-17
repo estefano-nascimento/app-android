@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    id="@+id/initialContainer"
+    background="@android:color/transparent"
+    layout_width="-1"
+    layout_height="-1"
+    keepScreenOn="true">
+    <Button
+        textColor="#000"
+        id="@+id/buttonStart"
+        background="@drawable/button_style"
+        layout_width="-1"
+        layout_height="45dp"
+        text="@string/challenge_start"
+        layout_alignParentBottom="true"
+        layout_centerHorizontal="true"/>
+</RelativeLayout>

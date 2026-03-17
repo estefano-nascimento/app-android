@@ -1,0 +1,104 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.facebook.shimmer.ShimmerFrameLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    layout_width="-1"
+    layout_height="-1">
+    <LinearLayout
+        orientation="1"
+        layout_width="-1"
+        layout_height="-1"
+        layout_margin="?attr/soma_spacing_inline_sm">
+        <include layout="@layout/title_value_skeleton"/>
+        <LinearLayout
+            orientation="1"
+            layout_width="-2"
+            layout_height="-2"
+            layout_marginTop="?attr/soma_spacing_inline_sm"
+            layout_marginBottom="?attr/soma_spacing_inline_sm"
+            layout_marginVertical="?attr/soma_spacing_inline_sm">
+            <include layout="@layout/simple_title_skeleton"/>
+        </LinearLayout>
+        <LinearLayout
+            layout_width="-2"
+            layout_height="-2"
+            layout_marginTop="?attr/soma_spacing_inline_xxs"
+            layout_marginBottom="?attr/soma_spacing_inline_xxs"
+            layout_marginVertical="?attr/soma_spacing_inline_xxs">
+            <include layout="@layout/title_value_skeleton"/>
+        </LinearLayout>
+        <LinearLayout
+            layout_width="-2"
+            layout_height="-2"
+            layout_marginTop="?attr/soma_spacing_inline_xs"
+            layout_marginBottom="?attr/soma_spacing_inline_xs"
+            layout_marginVertical="?attr/soma_spacing_inline_xs">
+            <include layout="@layout/title_value_skeleton"/>
+        </LinearLayout>
+        <LinearLayout
+            layout_width="-2"
+            layout_height="-2"
+            layout_marginTop="?attr/soma_spacing_inline_xs"
+            layout_marginBottom="?attr/soma_spacing_inline_xs"
+            layout_marginVertical="?attr/soma_spacing_inline_xs">
+            <include layout="@layout/title_value_skeleton"/>
+        </LinearLayout>
+        <LinearLayout
+            layout_width="-2"
+            layout_height="-2"
+            layout_marginTop="?attr/soma_spacing_inline_xs"
+            layout_marginBottom="?attr/soma_spacing_inline_xs"
+            layout_marginVertical="?attr/soma_spacing_inline_xs">
+            <include layout="@layout/divider_skeleton"/>
+        </LinearLayout>
+        <LinearLayout
+            layout_width="-2"
+            layout_height="-2"
+            layout_marginTop="?attr/soma_spacing_inline_xs"
+            layout_marginBottom="?attr/soma_spacing_inline_xs"
+            layout_marginVertical="?attr/soma_spacing_inline_xs">
+            <include layout="@layout/title_value_skeleton"/>
+        </LinearLayout>
+        <LinearLayout
+            layout_width="-2"
+            layout_height="-2"
+            layout_marginTop="?attr/soma_spacing_inline_xs"
+            layout_marginBottom="?attr/soma_spacing_inline_xs"
+            layout_marginVertical="?attr/soma_spacing_inline_xs">
+            <include layout="@layout/title_value_skeleton"/>
+        </LinearLayout>
+        <LinearLayout
+            layout_width="-2"
+            layout_height="-2"
+            layout_marginTop="?attr/soma_spacing_inline_xs"
+            layout_marginBottom="?attr/soma_spacing_inline_xs"
+            layout_marginVertical="?attr/soma_spacing_inline_xs">
+            <include layout="@layout/title_value_skeleton"/>
+        </LinearLayout>
+        <LinearLayout
+            layout_width="-2"
+            layout_height="-2"
+            layout_marginTop="?attr/soma_spacing_inline_xs"
+            layout_marginBottom="?attr/soma_spacing_inline_xs"
+            layout_marginVertical="?attr/soma_spacing_inline_xs">
+            <include layout="@layout/divider_skeleton"/>
+        </LinearLayout>
+        <RelativeLayout
+            layout_width="-1"
+            layout_height="-1">
+            <LinearLayout
+                layout_width="-2"
+                layout_height="-2"
+                layout_marginTop="?attr/soma_spacing_inline_xs"
+                layout_marginBottom="?attr/soma_spacing_inline_xs"
+                layout_marginVertical="?attr/soma_spacing_inline_xs">
+                <include layout="@layout/title_value_skeleton"/>
+            </LinearLayout>
+            <LinearLayout
+                orientation="1"
+                layout_width="-2"
+                layout_height="-2"
+                layout_alignParentBottom="true">
+                <include layout="@layout/button_skeleton"/>
+            </LinearLayout>
+        </RelativeLayout>
+    </LinearLayout>
+</com.facebook.shimmer.ShimmerFrameLayout>

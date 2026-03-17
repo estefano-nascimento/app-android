@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto"
+    tag="layout/view_dynamic_under_button_data_binding_stock_0"
+    padding="?attr/soma_spacing_inline_sm"
+    layout_width="-1"
+    layout_height="-2"
+    foreground="?attr/selectableItemBackground">
+    <View
+        layout_width="-1"
+        layout_height="0dp"
+        NOT_FOUND_0x8="0"
+        NOT_FOUND_0x9="0"
+        NOT_FOUND_0xa="0"/>
+    <br.com.xpinc.stock.widget.xpviewcomponents.XPUnderButtonStock
+        id="@+id/buttonDownload"
+        tag="binding_1"
+        layout_width="-2"
+        layout_height="44dp"
+        NOT_FOUND_0x6="?android:attr/textColorPrimary"
+        NOT_FOUND_0x7="0"
+        NOT_FOUND_0x8="0"
+        NOT_FOUND_0x9="0"
+        NOT_FOUND_0xa="0"/>
+</androidx.constraintlayout.widget.ConstraintLayout>

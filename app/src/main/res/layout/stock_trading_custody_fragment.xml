@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.appcompat.widget.LinearLayoutCompat xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto"
+    gravity="0x800003"
+    tag="layout/stock_trading_custody_fragment_0"
+    layout_width="-1"
+    layout_height="-2">
+    <androidx.recyclerview.widget.RecyclerView
+        orientation="0"
+        id="@+id/custodyRecyclerView"
+        layout_width="-2"
+        layout_height="-2"
+        NOT_FOUND_0x6="androidx.recyclerview.widget.LinearLayoutManager"/>
+</androidx.appcompat.widget.LinearLayoutCompat>

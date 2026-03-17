@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto"
+    orientation="1"
+    paddingTop="?attr/soma_spacing_inline_xs"
+    paddingBottom="?attr/soma_spacing_inline_xs"
+    layout_width="-1"
+    layout_height="-2">
+    <com.xpinc.soma.typography.SomaTextView
+        textColor="?android:attr/textColorTertiary"
+        id="@+id/symbol_description_text"
+        layout_width="0dp"
+        layout_height="-2"
+        NOT_FOUND_0xb="0"
+        NOT_FOUND_0xc="@+id/checkbox"
+        NOT_FOUND_0xf="0"
+        style="@style/Soma.Description"/>
+    <com.xpinc.soma.typography.SomaTextView
+        id="@+id/symbol_text"
+        layout_width="0dp"
+        layout_height="-2"
+        NOT_FOUND_0xb="0"
+        NOT_FOUND_0xc="@+id/checkbox"
+        NOT_FOUND_0xe="@+id/symbol_description_text"
+        style="@style/Soma.Heading4"/>
+    <com.xpinc.soma.toggles.SomaCheckBox
+        id="@+id/checkbox"
+        clickable="false"
+        layout_width="-2"
+        layout_height="-2"
+        checked="false"
+        NOT_FOUND_0x9="0"
+        NOT_FOUND_0xa="0"
+        NOT_FOUND_0xd="0"
+        NOT_FOUND_0xf="0"/>
+</androidx.constraintlayout.widget.ConstraintLayout>

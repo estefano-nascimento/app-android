@@ -1,0 +1,46 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto"
+    orientation="1"
+    id="@+id/container"
+    tag="layout/bottom_sheet_transfer_account_confirmation_0"
+    background="?attr/somaBackgroundColor"
+    layout_width="-1"
+    layout_height="-1">
+    <ImageView
+        layout_gravity="0x11"
+        id="@+id/imageView"
+        layout_width="-2"
+        layout_height="-2"
+        layout_marginTop="?attr/soma_spacing_inline_xxs"
+        NOT_FOUND_0xe="0"
+        NOT_FOUND_0xf="0"
+        NOT_FOUND_0x10="0"
+        NOT_FOUND_0x11="@drawable/ic_handle"/>
+    <com.xpinc.soma.typography.SomaTextView
+        textColor="?attr/soma_color_neutral_dark_pure"
+        id="@+id/somaTextViewTitle"
+        layout_width="-1"
+        layout_height="-2"
+        layout_marginLeft="?attr/soma_spacing_inline_xs"
+        layout_marginTop="?attr/soma_spacing_inline_xs"
+        layout_marginRight="?attr/soma_spacing_inline_xs"
+        text="@string/transfer_confirm_question"
+        layout_marginHorizontal="?attr/soma_spacing_inline_xs"
+        style="@style/Soma.Subtitle2"/>
+    <br.com.xpinc.financecomponenents.cell.SummaryContainerInfoView
+        id="@+id/summaryContainerInfo"
+        layout_width="-1"
+        layout_height="-2"
+        layout_marginLeft="?attr/soma_spacing_inline_xs"
+        layout_marginTop="?attr/soma_spacing_inline_sm"
+        layout_marginRight="?attr/soma_spacing_inline_xs"
+        layout_marginHorizontal="?attr/soma_spacing_inline_xs"
+        NOT_FOUND_0xd="@string/xp_bank"/>
+    <com.xpinc.soma.buttons.SomaButton
+        id="@+id/buttonConfirm"
+        layout_width="-1"
+        layout_height="-2"
+        layout_marginTop="?attr/soma_spacing_inline_sm"
+        text="@string/confirm_and_continue"
+        style="@style/Soma.Button.Primary.Blocked.MD"/>
+</LinearLayout>

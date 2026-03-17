@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto"
+    orientation="0"
+    layout_width="-1"
+    layout_height="-2"
+    paddingStart="@dimen/margin_8"
+    paddingEnd="@dimen/margin_8">
+    <TextView
+        textColor="?android:attr/textColorSecondary"
+        gravity="0x800003"
+        id="@+id/textViewLabel"
+        paddingTop="@dimen/margin_8"
+        paddingBottom="@dimen/margin_8"
+        layout_width="0dp"
+        layout_height="-2"
+        layout_marginStart="@dimen/margin_8"
+        layout_marginEnd="@dimen/margin_8"
+        NOT_FOUND_0xd="0"
+        NOT_FOUND_0xf="@+id/textViewValue"
+        NOT_FOUND_0x11="0"
+        NOT_FOUND_0x12="0"
+        style="@style/XPTextAppearance.H5"/>
+    <TextView
+        textColor="?android:attr/textColorPrimary"
+        gravity="0x800005"
+        id="@+id/textViewValue"
+        paddingTop="@dimen/margin_8"
+        paddingBottom="@dimen/margin_8"
+        layout_width="0dp"
+        layout_height="-2"
+        layout_marginEnd="@dimen/margin_8"
+        NOT_FOUND_0xd="0"
+        NOT_FOUND_0xe="0"
+        NOT_FOUND_0x10="@+id/textViewLabel"
+        NOT_FOUND_0x12="0"
+        style="@style/XPTextAppearance.H5"/>
+    <View
+        id="@+id/viewSeparator"
+        background="?attr/colorSecondary"
+        layout_width="-1"
+        layout_height="@dimen/oneDP"
+        NOT_FOUND_0xd="0"
+        NOT_FOUND_0xe="0"
+        NOT_FOUND_0x11="0"/>
+</androidx.constraintlayout.widget.ConstraintLayout>

@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto"
+    layout_gravity="0x11"
+    orientation="1"
+    paddingTop="@dimen/margin_16"
+    paddingBottom="@dimen/margin_16"
+    clickable="false"
+    layout_width="-1"
+    layout_height="-2">
+    <TextView
+        textSize="@dimen/text_h5"
+        textColor="@color/black_xp"
+        id="@+id/textViewTitle"
+        clickable="false"
+        layout_width="-1"
+        layout_height="-2"
+        NOT_FOUND_0xb="0"
+        NOT_FOUND_0xc="0"
+        NOT_FOUND_0xd="0"
+        NOT_FOUND_0xe="0"
+        style="@style/XPTextAppearance.H4"/>
+    <TextView
+        textSize="@dimen/text_h4"
+        textColor="@color/black_xp"
+        layout_gravity="0x11"
+        id="@+id/textViewValue"
+        clickable="false"
+        layout_width="-1"
+        layout_height="-2"
+        layout_marginTop="@dimen/margin_8"
+        NOT_FOUND_0xb="0"
+        NOT_FOUND_0xc="0"
+        NOT_FOUND_0xe="0"
+        style="@style/XPTextAppearance.H4"/>
+</LinearLayout>

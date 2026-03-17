@@ -1,0 +1,46 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto"
+    gravity="0x10"
+    orientation="0"
+    id="@+id/soma_loading_alert_container"
+    paddingTop="?attr/soma_spacing_inline_sm"
+    paddingBottom="?attr/soma_spacing_inline_sm"
+    layout_width="-1"
+    layout_height="-2"
+    layout_margin="?attr/soma_spacing_stack_xxxs"
+    minHeight="@dimen/soma_loading_alert_height"
+    elevation="4dp">
+    <androidx.appcompat.widget.AppCompatImageView
+        id="@+id/soma_alert_icon"
+        layout_width="-2"
+        layout_height="-2"
+        layout_marginStart="?attr/soma_spacing_stack_xs"
+        layout_marginEnd="?attr/soma_spacing_stack_xs"/>
+    <LinearLayout
+        orientation="1"
+        layout_width="-1"
+        layout_height="-2"
+        layout_marginEnd="?attr/soma_spacing_inline_xs">
+        <com.xpinc.soma.typography.SomaTextView
+            gravity="0x10"
+            id="@+id/soma_alert_text"
+            layout_width="-2"
+            layout_height="-2"
+            style="@style/Soma.Description"/>
+        <RelativeLayout
+            gravity="0x11"
+            layout_gravity="0x11"
+            layout_width="-1"
+            layout_height="?attr/soma_spacing_inline_xxs"
+            layout_marginTop="?attr/soma_spacing_stack_xxxs">
+            <ProgressBar
+                id="@+id/progress_horizontal"
+                background="@drawable/soma_alert_loading_progress"
+                layout_width="-1"
+                layout_height="?attr/soma_spacing_stack_lg"
+                minHeight="?attr/soma_spacing_stack_lg"
+                scaleY="10"
+                style="@style/Widget.AppCompat.ProgressBar.Horizontal"/>
+        </RelativeLayout>
+    </LinearLayout>
+</LinearLayout>

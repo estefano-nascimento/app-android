@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto"
+    layout_width="-1"
+    layout_height="-1">
+    <com.xpinc.soma.typography.SomaTextView
+        textColor="?attr/textColorLightPrimary"
+        gravity="0x800013"
+        id="@+id/message"
+        layout_width="0dp"
+        layout_height="0dp"
+        layout_marginTop="?attr/soma_spacing_stack_xl"
+        layout_marginStart="?attr/soma_spacing_inline_md"
+        layout_marginEnd="?attr/soma_spacing_inline_md"
+        NOT_FOUND_0xa="@+id/button"
+        NOT_FOUND_0xb="0"
+        NOT_FOUND_0xc="0"
+        NOT_FOUND_0xd="0"
+        style="@style/XPTextAppearance.H2"/>
+    <com.xpinc.soma.buttons.SomaButton
+        id="@+id/button"
+        layout_width="-1"
+        layout_height="-2"
+        text="@string/activate_digital_account"
+        NOT_FOUND_0x9="0"
+        NOT_FOUND_0xb="0"
+        NOT_FOUND_0xc="0"
+        style="@style/Soma.Button.Primary.Blocked"/>
+</androidx.constraintlayout.widget.ConstraintLayout>

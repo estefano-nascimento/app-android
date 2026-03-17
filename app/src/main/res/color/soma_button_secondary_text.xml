@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<selector xmlns:android="http://schemas.android.com/apk/res/android">
+    <item
+        state_enabled="false"
+        drawable="@drawable/soma_button_disabled_text_color_secondary"
+        color="?attr/somaButtonDisabledTextColorSecondaryToken"/>
+    <item
+        state_pressed="true"
+        drawable="@drawable/soma_button_selected_text_color_secondary"
+        color="?attr/somaButtonSelectedTextColorSecondaryToken"/>
+    <item
+        drawable="@drawable/soma_button_text_color_secondary"
+        color="?attr/somaButtonTextColorSecondaryToken"/>
+</selector>

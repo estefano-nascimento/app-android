@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<navigation xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto"
+    id="@+id/pix_charge_nav_graph.xml"
+    NOT_FOUND_0x2="@+id/landingHome">
+    <fragment
+        name="br.com.xpinc.finance.activation.advertisement.presentation.advertisement.DigitalAccountAdvertisementFragment"
+        id="@+id/landingHome"/>
+</navigation>

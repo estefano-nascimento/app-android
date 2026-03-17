@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="utf-8"?>
+<HorizontalScrollView xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto"
+    theme="@style/Soma.CardTheme.Inverse"
+    id="@+id/horizontalScroll"
+    scrollbars="0x0"
+    layout_width="-1"
+    layout_height="-2">
+    <LinearLayout
+        orientation="0"
+        id="@+id/container_short"
+        layout_width="-2"
+        layout_height="-2">
+        <br.com.xpinc.stock.widget.card.ProductCard
+            id="@+id/product1"
+            clickable="false"
+            layout_width="@dimen/services_product_card_width"
+            layout_height="@dimen/services_product_card_height"
+            layout_marginStart="?attr/soma_spacing_inset_md"
+            layout_marginEnd="?attr/soma_spacing_inset_md"
+            NOT_FOUND_0x9="@drawable/ic_sm_mouse_pointer"
+            NOT_FOUND_0xa="@string/stock_margin_loan_landing_page_product_subtitle_1"
+            NOT_FOUND_0xb="@string/stock_margin_loan_landing_page_product_title_1"/>
+        <br.com.xpinc.stock.widget.card.ProductCard
+            id="@+id/product2"
+            clickable="false"
+            layout_width="@dimen/services_product_card_width"
+            layout_height="@dimen/services_product_card_height"
+            layout_marginEnd="?attr/soma_spacing_inset_md"
+            NOT_FOUND_0x9="@drawable/ic_sm_dollar_sign"
+            NOT_FOUND_0xa="@string/stock_margin_loan_landing_page_product_subtitle_2"
+            NOT_FOUND_0xb="@string/stock_margin_loan_landing_page_product_title_2"/>
+        <br.com.xpinc.stock.widget.card.ProductCard
+            id="@+id/product3"
+            clickable="false"
+            layout_width="@dimen/services_product_card_width"
+            layout_height="@dimen/services_product_card_height"
+            layout_marginEnd="?attr/soma_spacing_inset_md"
+            NOT_FOUND_0x9="@drawable/ic_sm_investments"
+            NOT_FOUND_0xa="@string/stock_margin_loan_landing_page_product_subtitle_3"
+            NOT_FOUND_0xb="@string/stock_margin_loan_landing_page_product_title_3"/>
+    </LinearLayout>
+</HorizontalScrollView>

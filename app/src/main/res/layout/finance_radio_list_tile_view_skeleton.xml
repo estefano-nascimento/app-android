@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.facebook.shimmer.ShimmerFrameLayout xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto"
+    layout_width="-1"
+    layout_height="-2"
+    NOT_FOUND_0xb="true"
+    NOT_FOUND_0xc="0.2">
+    <androidx.constraintlayout.widget.ConstraintLayout
+        layout_width="-1"
+        layout_height="-2">
+        <View
+            id="@+id/imageViewIcon"
+            background="?attr/soma_color_neutral_dark_3"
+            layout_width="24dp"
+            layout_height="24dp"
+            layout_marginTop="?attr/soma_spacing_inline_xxs"
+            layout_marginStart="?attr/soma_spacing_inline_xs"
+            NOT_FOUND_0x8="0"
+            NOT_FOUND_0xa="0"/>
+        <View
+            id="@+id/somaTextViewAccountSkeleton"
+            background="?attr/soma_color_neutral_dark_3"
+            layout_width="80dp"
+            layout_height="8dp"
+            layout_marginStart="?attr/soma_spacing_inline_xxs"
+            NOT_FOUND_0x6="@+id/imageViewIcon"
+            NOT_FOUND_0x7="@+id/imageViewIcon"
+            NOT_FOUND_0xa="@+id/imageViewIcon"
+            style="@style/Soma.Paragraph"/>
+        <View
+            id="@+id/somaTextViewBalanceSkeleton"
+            background="?attr/soma_color_neutral_dark_3"
+            layout_width="114dp"
+            layout_height="8dp"
+            layout_marginTop="?attr/soma_spacing_inset_xxs"
+            NOT_FOUND_0x8="@+id/somaTextViewAccountSkeleton"
+            NOT_FOUND_0x9="@+id/somaTextViewAccountSkeleton"/>
+    </androidx.constraintlayout.widget.ConstraintLayout>
+</com.facebook.shimmer.ShimmerFrameLayout>

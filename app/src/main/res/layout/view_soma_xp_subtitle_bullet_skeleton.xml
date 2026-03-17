@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.facebook.shimmer.ShimmerFrameLayout xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto"
+    layout_width="-1"
+    layout_height="-2"
+    NOT_FOUND_0x7="@dimen/soma_skeleton_shimmer_alpha">
+    <LinearLayout
+        gravity="0x10"
+        orientation="0"
+        layout_width="-2"
+        layout_height="-2">
+        <View
+            id="@+id/mainIcon_shimmer"
+            background="@drawable/soma_skeleton_circle"
+            layout_width="?attr/soma_spacing_inset_sm"
+            layout_height="?attr/soma_spacing_inset_sm"
+            layout_marginEnd="?attr/soma_spacing_inset_sm"/>
+        <View
+            id="@+id/cardTitle_shimmer"
+            background="@drawable/soma_skeleton_text"
+            layout_width="@dimen/soma_subtitle_bullet_skeleton_text_width"
+            layout_height="?attr/soma_spacing_inset_md"/>
+    </LinearLayout>
+</com.facebook.shimmer.ShimmerFrameLayout>

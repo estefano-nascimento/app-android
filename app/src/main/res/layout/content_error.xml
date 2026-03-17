@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<HorizontalScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    id="@+id/containerError"
+    scrollbars="0x0"
+    layout_width="-1"
+    layout_height="-2">
+    <LinearLayout
+        layout_width="-2"
+        layout_height="-2">
+        <com.xpinc.soma.cards.somacardimage.SomaCardImageSM
+            id="@+id/soma_card_image_01"
+            layout_width="-2"
+            layout_height="-2"
+            layout_marginStart="?attr/soma_spacing_stack_xs"/>
+        <com.xpinc.soma.cards.somacardimage.SomaCardImageSM
+            id="@+id/soma_card_image_02"
+            layout_width="-2"
+            layout_height="-2"
+            layout_marginStart="?attr/soma_spacing_stack_xxs"/>
+        <com.xpinc.soma.cards.somacardimage.SomaCardImageSM
+            id="@+id/soma_card_image_03"
+            layout_width="-2"
+            layout_height="-2"
+            layout_marginStart="?attr/soma_spacing_stack_xxs"
+            layout_marginEnd="?attr/soma_spacing_stack_xs"/>
+    </LinearLayout>
+</HorizontalScrollView>

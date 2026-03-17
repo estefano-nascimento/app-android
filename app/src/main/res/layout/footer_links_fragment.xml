@@ -1,0 +1,46 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto"
+    background="?attr/somaBackgroundColor"
+    layout_width="-1"
+    layout_height="-1">
+    <com.xpinc.soma.typography.SomaTextView
+        id="@+id/title"
+        layout_width="-2"
+        layout_height="-2"
+        layout_marginStart="?attr/soma_spacing_stack_xs"
+        NOT_FOUND_0xe="0"
+        NOT_FOUND_0x10="0"
+        style="@style/Soma.Heading.4"/>
+    <androidx.recyclerview.widget.RecyclerView
+        orientation="1"
+        id="@+id/rvItems"
+        clipToPadding="false"
+        layout_width="-1"
+        layout_height="-1"
+        layout_marginTop="?attr/soma_spacing_stack_xs"
+        nestedScrollingEnabled="false"
+        NOT_FOUND_0xc="androidx.recyclerview.widget.LinearLayoutManager"
+        NOT_FOUND_0xd="0"
+        NOT_FOUND_0xe="0"
+        NOT_FOUND_0xf="@+id/title"/>
+    <include
+        id="@+id/loadingContainer"
+        layout_width="-1"
+        layout_height="-2"
+        NOT_FOUND_0xd="0"
+        NOT_FOUND_0xe="0"
+        NOT_FOUND_0x10="0"
+        layout="@layout/footer_links_loading"/>
+    <include
+        id="@+id/errorContainer"
+        layout_width="-1"
+        layout_height="@dimen/footer_links_error_card_height"
+        layout_marginLeft="?attr/soma_spacing_stack_xs"
+        layout_marginTop="?attr/soma_spacing_stack_sm"
+        layout_marginRight="?attr/soma_spacing_stack_xs"
+        layout_marginHorizontal="?attr/soma_spacing_stack_xs"
+        NOT_FOUND_0xd="0"
+        NOT_FOUND_0xe="0"
+        NOT_FOUND_0xf="@+id/title"
+        layout="@layout/footer_links_error"/>
+</androidx.constraintlayout.widget.ConstraintLayout>

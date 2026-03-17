@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    orientation="0"
+    layout_width="-1"
+    layout_height="-2"
+    importantForAccessibility="1">
+    <ImageView
+        id="@+id/soma_asset_card_stamp_icon"
+        layout_width="@dimen/soma_spacing_inset_lg"
+        layout_height="@dimen/soma_spacing_inset_lg"
+        src="@drawable/ic_md_protected"/>
+    <com.xpinc.soma.typography.SomaTextView
+        ellipsize="4"
+        layout_gravity="0x10"
+        id="@+id/soma_asset_card_stamp_title"
+        layout_width="-2"
+        layout_height="-2"
+        layout_marginStart="@dimen/soma_spacing_inset_xs"
+        style="@style/Soma.Description"/>
+</LinearLayout>

@@ -1,0 +1,31 @@
+syntax = "proto3";
+package rico.com.br.library.model;
+
+option java_package = "rico.com.br.library.model";
+
+message OfferBookEntity {
+    oneof BrokerCode {
+        string BrokerCodeReal = 1;
+    }
+    oneof Type {
+        fixed32 TypeReal = 2;
+    }
+    oneof Quantity {
+        double QuantityReal = 3;
+    }
+    oneof Price {
+        double PriceReal = 4;
+    }
+    oneof Updated {
+        bool UpdatedReal = 5;
+    }
+    oneof UpdateAction {
+        fixed32 UpdateActionReal = 6;
+    }
+    oneof Position {
+        fixed32 PositionReal = 7;
+    }
+    oneof OrderId {
+        string OrderIdReal = 8;
+    }
+}

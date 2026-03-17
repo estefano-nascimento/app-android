@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.coordinatorlayout.widget.CoordinatorLayout xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto"
+    id="@+id/coordinator"
+    layout_width="-1"
+    layout_height="-1">
+    <fragment
+        name="androidx.navigation.fragment.NavHostFragment"
+        id="@+id/navFragment"
+        layout_width="-1"
+        layout_height="-1"
+        NOT_FOUND_0xa="true"
+        NOT_FOUND_0xb="@navigation/main_graph"/>
+    <FrameLayout
+        id="@+id/overlay"
+        background="?attr/colorPrimary"
+        visibility="2"
+        layout_width="-1"
+        layout_height="-1"
+        alpha="0"/>
+    <com.xpinc.soma.bottomnavigation.SomaBottomNavigation
+        layout_gravity="0x50"
+        id="@+id/bottomnav"
+        focusable="true"
+        clickable="true"
+        style="@style/Soma.BottomNavigation"/>
+</androidx.coordinatorlayout.widget.CoordinatorLayout>

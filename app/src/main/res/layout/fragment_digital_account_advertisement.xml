@@ -1,0 +1,54 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto"
+    id="@+id/constraintLayoutContainer"
+    layout_width="-1"
+    layout_height="-1">
+    <ViewFlipper
+        id="@+id/viewFlipper"
+        layout_width="-1"
+        layout_height="0dp"
+        NOT_FOUND_0xb="@+id/somaButtonActivate"
+        NOT_FOUND_0xd="0"
+        NOT_FOUND_0xf="0">
+        <androidx.viewpager2.widget.ViewPager2
+            id="@+id/viewPagerAnimationContainer"
+            layout_width="-1"
+            layout_height="-1"/>
+        <include layout="@layout/fragment_build_the_digital_account_with_us_skeleton"/>
+    </ViewFlipper>
+    <com.google.android.material.tabs.TabLayout
+        id="@+id/tabLayout"
+        layout_width="200dp"
+        layout_height="-2"
+        layout_marginLeft="?attr/soma_spacing_inline_lg"
+        layout_marginTop="?attr/soma_spacing_inline_md"
+        layout_marginRight="?attr/soma_spacing_inline_lg"
+        layout_marginHorizontal="?attr/soma_spacing_inline_lg"
+        NOT_FOUND_0xc="0"
+        NOT_FOUND_0xe="0"
+        NOT_FOUND_0xf="0"
+        NOT_FOUND_0x11="@drawable/advertisement_brand_pure_tab_indicator"
+        NOT_FOUND_0x12="1"
+        NOT_FOUND_0x13="0dp"
+        NOT_FOUND_0x14="0dp"/>
+    <androidx.appcompat.widget.AppCompatImageView
+        id="@+id/imageViewChevronLeft"
+        padding="?attr/soma_spacing_inline_xs"
+        layout_width="-2"
+        layout_height="-2"
+        contentDescription="@string/content_description_close_button"
+        NOT_FOUND_0xc="0"
+        NOT_FOUND_0xf="0"
+        NOT_FOUND_0x10="@drawable/ic_md_close"
+        NOT_FOUND_0x15="?attr/soma_color_neutral_light_pure"/>
+    <com.xpinc.soma.buttons.SomaLoadingButton
+        id="@+id/somaButtonActivate"
+        layout_width="0dp"
+        layout_height="-2"
+        text="@string/activate"
+        contentDescription="@string/content_description_activate_free_button"
+        NOT_FOUND_0xa="0"
+        NOT_FOUND_0xc="0"
+        NOT_FOUND_0xe="0"
+        style="@style/Soma.Button.Primary.Blocked.MD"/>
+</androidx.constraintlayout.widget.ConstraintLayout>

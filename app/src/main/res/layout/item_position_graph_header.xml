@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto"
+    layout_width="-1"
+    layout_height="@dimen/soma_cell_height">
+    <androidx.constraintlayout.widget.ConstraintLayout
+        layout_width="-1"
+        layout_height="-1">
+        <com.xpinc.soma.typography.SomaTextView
+            textColor="?android:attr/textColorPrimary"
+            id="@+id/name"
+            layout_width="-2"
+            layout_height="-2"
+            text="@string/stock_position_stock"
+            layout_marginStart="?attr/soma_spacing_inline_xxs"
+            layout_marginEnd="?attr/soma_spacing_inline_xs"
+            NOT_FOUND_0x9="0"
+            NOT_FOUND_0xd="0"
+            NOT_FOUND_0xe="0"
+            style="@style/Soma.Description"/>
+        <View
+            id="@+id/priceAverageUndefinedSpace"
+            background="@color/transparent"
+            visibility="2"
+            layout_width="?attr/soma_spacing_inset_lg"
+            layout_height="-2"
+            layout_marginStart="?attr/soma_spacing_inset_sm"
+            NOT_FOUND_0x9="@+id/name"
+            NOT_FOUND_0xc="@+id/name"
+            NOT_FOUND_0xe="@+id/name"/>
+        <com.xpinc.soma.typography.SomaTextView
+            textColor="?android:attr/textColorPrimary"
+            id="@+id/negativePercentage"
+            layout_width="-2"
+            layout_height="-2"
+            text="@string/stock_position_gain_loss"
+            NOT_FOUND_0x9="0"
+            NOT_FOUND_0xa="0"
+            NOT_FOUND_0xb="0.1"
+            NOT_FOUND_0xc="@+id/priceAverageUndefinedSpace"
+            NOT_FOUND_0xe="0"
+            style="@style/Soma.Description"/>
+    </androidx.constraintlayout.widget.ConstraintLayout>
+</LinearLayout>

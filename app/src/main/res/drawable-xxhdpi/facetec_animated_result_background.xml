@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<animated-vector xmlns:android="http://schemas.android.com/apk/res/android" drawable="@drawable/facetec_result_background_vector_drawable">
+    <target
+        name="strokePath"
+        animation="@anim/facetec_circle_stroke_end_animation"/>
+    <target
+        name="strokePath"
+        animation="@anim/facetec_circle_stroke_width_animation"/>
+    <target
+        name="strokePath"
+        animation="@anim/facetec_circle_stroke_path_animation"/>
+</animated-vector>

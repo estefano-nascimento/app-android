@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto"
+    layout_width="-1"
+    layout_height="-2">
+    <View
+        id="@+id/skeletonIcon"
+        background="?attr/soma_color_neutral_light_1"
+        layout_width="@dimen/icon_default"
+        layout_height="@dimen/icon_default"
+        NOT_FOUND_0x6="0"
+        NOT_FOUND_0x8="0"/>
+    <View
+        id="@+id/textView2"
+        background="?attr/soma_color_neutral_light_1"
+        layout_width="300dp"
+        layout_height="0dp"
+        text="TextView"
+        layout_marginStart="16dp"
+        NOT_FOUND_0x6="0"
+        NOT_FOUND_0x7="@+id/skeletonIcon"
+        NOT_FOUND_0x9="0"/>
+</androidx.constraintlayout.widget.ConstraintLayout>

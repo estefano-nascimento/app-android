@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<merge xmlns:android="http://schemas.android.com/apk/res/android"
+    orientation="1"
+    layout_width="-1"
+    layout_height="-2">
+    <com.xpinc.soma.typography.SomaTextView
+        id="@+id/collection_soma_card_service_title"
+        layout_width="-1"
+        layout_height="-2"
+        style="@style/Soma.Heading4"/>
+    <androidx.recyclerview.widget.RecyclerView
+        id="@+id/collection_soma_card_service"
+        layout_width="-1"
+        layout_height="-2"
+        layout_marginTop="?attr/soma_spacing_stack_xs"/>
+</merge>

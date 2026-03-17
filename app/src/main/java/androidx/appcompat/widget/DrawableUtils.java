@@ -1,0 +1,162 @@
+package androidx.appcompat.widget;
+
+import android.R;
+import android.graphics.Insets;
+import android.graphics.PorterDuff;
+import android.graphics.Rect;
+import android.graphics.drawable.Drawable;
+import android.os.Build;
+import androidx.core.graphics.drawable.DrawableCompat;
+import java.lang.reflect.Field;
+import java.lang.reflect.InvocationTargetException;
+import java.lang.reflect.Method;
+
+/* JADX INFO: loaded from: classes2.dex */
+public class DrawableUtils {
+    private static final int[] ColorUtilsCompanion = {R.attr.state_checked};
+    private static final int[] IsEnabledMessage = new int[0];
+    public static final Rect ColorUtils = new Rect();
+
+    @Deprecated
+    public static boolean FlutterError() {
+        return true;
+    }
+
+    private DrawableUtils() {
+    }
+
+    public static Rect FlutterError(Drawable drawable) {
+        if (Build.VERSION.SDK_INT >= 29) {
+            Insets insetsBZ_ = Api29Impl.bZ_(drawable);
+            return new Rect(insetsBZ_.left, insetsBZ_.top, insetsBZ_.right, insetsBZ_.bottom);
+        }
+        return Api18Impl.ColorUtils(DrawableCompat.ToggleMessageCompanion(drawable));
+    }
+
+    static void IsEnabledMessageCompanion(Drawable drawable) {
+        String name = drawable.getClass().getName();
+        if (Build.VERSION.SDK_INT < 29 || Build.VERSION.SDK_INT >= 31 || !"android.graphics.drawable.ColorStateListDrawable".equals(name)) {
+            return;
+        }
+        int[] state = drawable.getState();
+        if (state == null || state.length == 0) {
+            drawable.setState(ColorUtilsCompanion);
+        } else {
+            drawable.setState(IsEnabledMessage);
+        }
+        drawable.setState(state);
+    }
+
+    public static PorterDuff.Mode FlutterError(int i, PorterDuff.Mode mode) {
+        if (i == 3) {
+            return PorterDuff.Mode.SRC_OVER;
+        }
+        if (i == 5) {
+            return PorterDuff.Mode.SRC_IN;
+        }
+        if (i == 9) {
+            return PorterDuff.Mode.SRC_ATOP;
+        }
+        switch (i) {
+            case 14:
+                return PorterDuff.Mode.MULTIPLY;
+            case 15:
+                return PorterDuff.Mode.SCREEN;
+            case 16:
+                return PorterDuff.Mode.ADD;
+            default:
+                return mode;
+        }
+    }
+
+    static class Api18Impl {
+        private static final Field ColorUtils;
+        private static final Field ColorUtilsCompanion;
+        private static final Field FlutterError;
+        private static final Method IsEnabledMessage;
+        private static final boolean IsEnabledMessageCompanion;
+        private static final Field WakelockPlusApiCompanion;
+
+        /* JADX WARN: Removed duplicated region for block: B:15:0x0037  */
+        /* JADX WARN: Removed duplicated region for block: B:17:0x0044  */
+        static {
+            /*
+                r0 = 1
+                r1 = 0
+                r2 = 0
+                java.lang.String r3 = "android.graphics.Insets"
+                java.lang.Class r3 = java.lang.Class.forName(r3)     // Catch: java.lang.Throwable -> L2f
+                java.lang.Class<android.graphics.drawable.Drawable> r4 = android.graphics.drawable.Drawable.class
+                java.lang.String r5 = "getOpticalInsets"
+                java.lang.Class[] r6 = new java.lang.Class[r1]     // Catch: java.lang.Throwable -> L2f
+                java.lang.reflect.Method r4 = r4.getMethod(r5, r6)     // Catch: java.lang.Throwable -> L2f
+                java.lang.String r5 = "left"
+                java.lang.reflect.Field r5 = r3.getField(r5)     // Catch: java.lang.Throwable -> L30
+                java.lang.String r6 = "top"
+                java.lang.reflect.Field r6 = r3.getField(r6)     // Catch: java.lang.Throwable -> L31
+                java.lang.String r7 = "right"
+                java.lang.reflect.Field r7 = r3.getField(r7)     // Catch: java.lang.Throwable -> L2d
+                java.lang.String r8 = "bottom"
+                java.lang.reflect.Field r3 = r3.getField(r8)     // Catch: java.lang.Throwable -> L33
+                r8 = r0
+                goto L35
+            L2d:
+                r7 = r2
+                goto L33
+            L2f:
+                r4 = r2
+            L30:
+                r5 = r2
+            L31:
+                r6 = r2
+                r7 = r6
+            L33:
+                r8 = r1
+                r3 = r2
+            L35:
+                if (r8 == 0) goto L44
+                androidx.appcompat.widget.DrawableUtils.Api18Impl.IsEnabledMessage = r4
+                androidx.appcompat.widget.DrawableUtils.Api18Impl.ColorUtilsCompanion = r5
+                androidx.appcompat.widget.DrawableUtils.Api18Impl.WakelockPlusApiCompanion = r6
+                androidx.appcompat.widget.DrawableUtils.Api18Impl.FlutterError = r7
+                androidx.appcompat.widget.DrawableUtils.Api18Impl.ColorUtils = r3
+                androidx.appcompat.widget.DrawableUtils.Api18Impl.IsEnabledMessageCompanion = r0
+                return
+            L44:
+                androidx.appcompat.widget.DrawableUtils.Api18Impl.IsEnabledMessage = r2
+                androidx.appcompat.widget.DrawableUtils.Api18Impl.ColorUtilsCompanion = r2
+                androidx.appcompat.widget.DrawableUtils.Api18Impl.WakelockPlusApiCompanion = r2
+                androidx.appcompat.widget.DrawableUtils.Api18Impl.FlutterError = r2
+                androidx.appcompat.widget.DrawableUtils.Api18Impl.ColorUtils = r2
+                androidx.appcompat.widget.DrawableUtils.Api18Impl.IsEnabledMessageCompanion = r1
+                return
+            */
+            throw new UnsupportedOperationException("Method not decompiled: androidx.appcompat.widget.DrawableUtils.Api18Impl.<clinit>():void");
+        }
+
+        private Api18Impl() {
+        }
+
+        static Rect ColorUtils(Drawable drawable) {
+            if (Build.VERSION.SDK_INT < 29 && IsEnabledMessageCompanion) {
+                try {
+                    Object objInvoke = IsEnabledMessage.invoke(drawable, new Object[0]);
+                    if (objInvoke != null) {
+                        return new Rect(ColorUtilsCompanion.getInt(objInvoke), WakelockPlusApiCompanion.getInt(objInvoke), FlutterError.getInt(objInvoke), ColorUtils.getInt(objInvoke));
+                    }
+                } catch (IllegalAccessException | InvocationTargetException unused) {
+                }
+            }
+            return DrawableUtils.ColorUtils;
+        }
+    }
+
+    static class Api29Impl {
+        private Api29Impl() {
+        }
+
+        static Insets bZ_(Drawable drawable) {
+            return drawable.getOpticalInsets();
+        }
+    }
+}

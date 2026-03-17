@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ViewFlipper xmlns:android="http://schemas.android.com/apk/res/android"
+    id="@+id/viewFlipper"
+    layout_width="-1"
+    layout_height="-1">
+    <include
+        id="@+id/skeleton"
+        layout="@layout/fragment_fixed_income_scheduler_skeleton"/>
+    <include
+        id="@+id/content"
+        layout="@layout/fragment_fixed_income_scheduler_content"/>
+    <br.com.xpinc.acquisition.base.error.presentation.AcquisitionErrorView
+        id="@+id/errorView"
+        layout_width="-1"
+        layout_height="-1"/>
+</ViewFlipper>

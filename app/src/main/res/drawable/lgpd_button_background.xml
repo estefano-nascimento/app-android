@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ripple xmlns:android="http://schemas.android.com/apk/res/android" color="?attr/soma_color_brand_2">
+    <item>
+        <shape>
+            <solid color="?attr/soma_color_brand_pure"/>
+            <corners radius="@dimen/TERMS_BORDER_RADIUS_NONE"/>
+        </shape>
+    </item>
+</ripple>

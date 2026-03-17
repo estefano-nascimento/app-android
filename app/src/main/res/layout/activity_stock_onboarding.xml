@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto"
+    orientation="1"
+    tag="layout/activity_stock_onboarding_0"
+    background="?attr/soma_color_neutral_light_pure"
+    layout_width="-1"
+    layout_height="-1">
+    <br.com.xpinc.mobile.soma.sliders.SomaXpPresentationSlider
+        id="@+id/presentationSlider"
+        layout_width="0dp"
+        layout_height="0dp"
+        layout_marginTop="?attr/soma_spacing_stack_xs"
+        NOT_FOUND_0x7="0"
+        NOT_FOUND_0x8="0"
+        NOT_FOUND_0x9="0"
+        NOT_FOUND_0xa="0"/>
+</androidx.constraintlayout.widget.ConstraintLayout>

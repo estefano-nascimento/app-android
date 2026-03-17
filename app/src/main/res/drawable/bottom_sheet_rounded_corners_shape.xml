@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<inset xmlns:android="http://schemas.android.com/apk/res/android" insetTop="4dp">
+    <shape shape="0">
+        <solid color="?attr/soma_color_neutral_light_pure"/>
+        <corners
+            topLeftRadius="16dp"
+            topRightRadius="16dp"/>
+    </shape>
+</inset>

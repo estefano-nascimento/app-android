@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto"
+    theme="?attr/somaXpInfoSheetViewTheme"
+    gravity="0x10"
+    orientation="0"
+    layout_width="-1"
+    layout_height="-2">
+    <com.xpinc.soma.typography.SomaTextView
+        gravity="0x10"
+        layout_gravity="0x10"
+        id="@+id/tvLabel"
+        layout_width="0dp"
+        layout_height="-2"
+        layout_weight="1"
+        style="@style/SomaXp.InfoSheet.ValueHighlight.Label"/>
+    <com.xpinc.soma.typography.SomaTextView
+        gravity="0x800015"
+        id="@+id/tvValue"
+        layout_width="0dp"
+        layout_height="-2"
+        layout_weight="1"
+        NOT_FOUND_0x8="@+id/tvLabel"
+        style="@style/SomaXp.InfoSheet.ValueHighlight.Value"/>
+</LinearLayout>

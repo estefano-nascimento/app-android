@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto"
+    layout_gravity="0x11"
+    orientation="1"
+    paddingTop="@dimen/margin_24"
+    paddingBottom="@dimen/margin_24"
+    layout_width="-1"
+    layout_height="-2">
+    <br.com.xp.components.PieLineView
+        id="@+id/pieLineViewSmall"
+        layout_width="78dp"
+        layout_height="78dp"
+        scaleX="0"
+        scaleY="0"
+        NOT_FOUND_0x9="0"
+        NOT_FOUND_0xa="0"
+        NOT_FOUND_0xb="0"
+        NOT_FOUND_0xc="0"
+        NOT_FOUND_0xe="360"/>
+    <br.com.xp.components.PieLineView
+        id="@+id/pieLineViewBig"
+        layout_width="98dp"
+        layout_height="98dp"
+        scaleX="0"
+        scaleY="0"
+        NOT_FOUND_0x9="0"
+        NOT_FOUND_0xa="0"
+        NOT_FOUND_0xb="0"
+        NOT_FOUND_0xc="0"
+        NOT_FOUND_0xd="@color/white_xp"
+        NOT_FOUND_0xe="90"/>
+</androidx.constraintlayout.widget.ConstraintLayout>

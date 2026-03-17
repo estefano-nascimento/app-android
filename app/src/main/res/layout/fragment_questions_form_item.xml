@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto"
+    tag="layout/fragment_questions_form_item_0"
+    layout_width="-1"
+    layout_height="-1">
+    <ScrollView
+        id="@+id/scrollView"
+        layout_width="-1"
+        layout_height="-1"
+        layout_marginBottom="@dimen/button_offset">
+        <LinearLayout
+            orientation="1"
+            id="@+id/linearLayout"
+            layout_width="-1"
+            layout_height="?attr/soma_border_radius_default"
+            layout_marginStart="?attr/soma_spacing_inline_xs"
+            layout_marginEnd="?attr/soma_spacing_inline_xs"
+            NOT_FOUND_0xb="@+id/buttonNext"
+            NOT_FOUND_0xc="0"
+            NOT_FOUND_0xd="0"
+            NOT_FOUND_0xe="0"/>
+    </ScrollView>
+    <com.xpinc.soma.buttons.SomaButton
+        enabled="false"
+        id="@+id/buttonNext"
+        layout_width="-1"
+        layout_height="-2"
+        textAllCaps="false"
+        NOT_FOUND_0xa="0"
+        NOT_FOUND_0xc="0"
+        NOT_FOUND_0xd="0"
+        style="@style/Soma.Button.Primary.Blocked.LG"/>
+</androidx.constraintlayout.widget.ConstraintLayout>

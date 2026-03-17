@@ -1,0 +1,11 @@
+syntax = "proto3";
+package rico.com.br.library.model;
+
+option java_package = "rico.com.br.library.model";
+
+import "rico/com/br/library/model/StockEntity.proto";
+
+message SecurityListEntityKeyPair {
+    string Key = 1;
+    StockEntity Value = 2;
+}

@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    layout_width="-1"
+    layout_height="-2">
+    <LinearLayout
+        gravity="0x10"
+        orientation="0"
+        background="@drawable/notification_toast_background"
+        padding="20dp"
+        layout_width="-1"
+        layout_height="-2"
+        layout_marginLeft="12dp"
+        layout_marginRight="12dp"
+        layout_marginHorizontal="12dp">
+        <ImageView
+            id="@+id/toast_image"
+            layout_width="16dp"
+            layout_height="16dp"/>
+        <TextView
+            textSize="16sp"
+            textColor="#212121"
+            gravity="0x11"
+            id="@+id/toast_text"
+            layout_width="-2"
+            layout_height="-2"
+            layout_marginStart="8dp"/>
+    </LinearLayout>
+</FrameLayout>

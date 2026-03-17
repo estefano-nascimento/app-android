@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="utf-8"?>
+<HorizontalScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    layout_width="-1"
+    layout_height="-2"
+    fillViewport="true"
+    overScrollMode="2">
+    <LinearLayout
+        layout_gravity="0x10"
+        orientation="0"
+        layout_width="-2"
+        layout_height="-2"
+        layout_marginTop="?attr/soma_spacing_inline_xxs"
+        layout_marginBottom="?attr/soma_spacing_inline_xxs">
+        <androidx.appcompat.widget.SearchView
+            gravity="0x10"
+            layout_gravity="0x10"
+            id="@+id/searchView"
+            layout_width="-2"
+            layout_height="-2"
+            lines="1"
+            textAlignment="1"
+            layout_marginEnd="?attr/soma_spacing_inline_xxs"
+            style="@style/SomaXp.Filter.SearchView"/>
+        <com.google.android.material.chip.ChipGroup
+            layout_gravity="0x11"
+            id="@+id/chipGroupView"
+            layout_width="-1"
+            layout_height="-2"/>
+    </LinearLayout>
+</HorizontalScrollView>

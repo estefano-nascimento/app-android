@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<shape xmlns:android="http://schemas.android.com/apk/res/android" shape="0">
+    <stroke
+        width="1dp"
+        color="?attr/soma_color_neutral_dark_2"/>
+    <corners
+        topLeftRadius="?attr/soma_spacing_stack_xxxs"
+        topRightRadius="0dp"
+        bottomLeftRadius="0dp"
+        bottomRightRadius="?attr/soma_spacing_stack_xxxs"/>
+    <gradient
+        startColor="@android:color/transparent"
+        endColor="@android:color/transparent"
+        angle="90"/>
+</shape>

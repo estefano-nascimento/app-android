@@ -1,0 +1,21 @@
+syntax = "proto3";
+package rico.com.br.library.model;
+
+option java_package = "rico.com.br.library.model";
+
+message TradeEntity {
+  sint64 TradeTime = 1;
+  uint32 AgressorSide = 2;
+  string Buyer = 3;
+  double Price = 4;
+  double Qty = 5;
+  string Seller = 6;
+  string SellerDays = 7;
+  string TickDirection = 8;
+  string TradeCondiction = 9;
+  string TradeID = 10;
+  double TradeVolume = 11;
+  sfixed32 UpdateAction = 12;
+  double TradeDateTimeUnix = 13;
+  sfixed64 TradeTimeUnix = 14;
+}

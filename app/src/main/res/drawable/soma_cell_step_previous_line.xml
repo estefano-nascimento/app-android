@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<shape xmlns:android="http://schemas.android.com/apk/res/android" shape="0">
+    <solid color="?attr/soma_color_neutral_dark_pure"/>
+    <corners
+        bottomLeftRadius="2dp"
+        bottomRightRadius="2dp"/>
+</shape>

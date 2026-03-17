@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto"
+    tag="layout/webview_activity_0"
+    background="?attr/somaBackgroundColor"
+    layout_width="-1"
+    layout_height="-1">
+    <com.xpinc.soma.toolbar.SomaToolbar
+        id="@+id/toolbar"
+        layout_width="-1"
+        layout_height="-2"
+        NOT_FOUND_0xe="0"
+        NOT_FOUND_0xf="2"/>
+    <br.com.xpinc.mobile.commons.webview.component.WebView
+        id="@+id/webViewMain"
+        layout_width="-1"
+        layout_height="0dp"
+        NOT_FOUND_0xa="0"
+        NOT_FOUND_0xb="0"
+        NOT_FOUND_0xc="0"
+        NOT_FOUND_0xd="@+id/toolbar"/>
+    <com.xpinc.soma.progress.SomaProgressView
+        id="@+id/somaProgress"
+        layout_width="@dimen/xpwebview_progress_size"
+        layout_height="@dimen/xpwebview_progress_size"
+        NOT_FOUND_0xa="0"
+        NOT_FOUND_0xb="0"
+        NOT_FOUND_0xc="0"
+        NOT_FOUND_0xe="0"
+        style="@style/Soma.ProgressView"/>
+    <br.com.xpinc.mobile.soma.error.SomaXpErrorView
+        id="@+id/somaXPErrorView"
+        layout_width="-1"
+        layout_height="-2"
+        layout_marginTop="?attr/soma_spacing_stack_xxxl"
+        visible="false"
+        NOT_FOUND_0x7="true"
+        NOT_FOUND_0x8="@string/xpwebview_error_subtitle"
+        NOT_FOUND_0x9="@string/xpwebview_error_title"
+        NOT_FOUND_0xa="0"
+        NOT_FOUND_0xe="0"/>
+</androidx.constraintlayout.widget.ConstraintLayout>

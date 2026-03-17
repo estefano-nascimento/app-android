@@ -1,0 +1,76 @@
+<?xml version="1.0" encoding="utf-8"?>
+<MotionScene xmlns:android="http://schemas.android.com/apk/res/android" xmlns:motion="http://schemas.android.com/apk/res-auto">
+    <ConstraintSet android:id="@+id/base_state">
+        <Constraint android:id="@+id/barChart">
+            <PropertySet motion:visibilityMode="ignore"/>
+        </Constraint>
+        <Constraint android:id="@+id/chartViewFlipper">
+            <PropertySet motion:visibilityMode="ignore"/>
+        </Constraint>
+        <Constraint android:id="@+id/guideline">
+            <PropertySet motion:visibilityMode="ignore"/>
+        </Constraint>
+        <Constraint android:id="@+id/constraintError">
+            <PropertySet motion:visibilityMode="ignore"/>
+        </Constraint>
+        <Constraint android:id="@+id/imageView3">
+            <PropertySet motion:visibilityMode="ignore"/>
+        </Constraint>
+        <Constraint android:id="@+id/frameLayout">
+            <Layout
+                android:layout_width="0dp"
+                android:layout_height="300dp"
+                android:layout_marginTop="-16dp"
+                motion:layout_constraintEnd_toEndOf="parent"
+                motion:layout_constraintStart_toStartOf="parent"
+                motion:layout_constraintTop_toBottomOf="parent"/>
+        </Constraint>
+        <Constraint android:id="@+id/moreAboutQuote">
+            <Layout
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                motion:layout_constraintBottom_toTopOf="@+id/dealButton"
+                motion:layout_constraintEnd_toEndOf="parent"
+                motion:layout_constraintStart_toStartOf="parent"
+                motion:layout_constraintTop_toBottomOf="@+id/recyclerViewGraphTime"/>
+        </Constraint>
+    </ConstraintSet>
+    <ConstraintSet android:id="@+id/base_state_end">
+        <Constraint android:id="@+id/frameLayout">
+            <Layout
+                android:layout_width="0dp"
+                android:layout_height="match_parent"
+                motion:layout_constraintBottom_toBottomOf="parent"
+                motion:layout_constraintEnd_toEndOf="parent"
+                motion:layout_constraintStart_toStartOf="parent"
+                motion:layout_constraintTop_toBottomOf="@+id/moreAboutQuote"/>
+        </Constraint>
+        <Constraint android:id="@+id/guideline">
+            <Layout
+                android:layout_width="match_parent"
+                android:layout_height="300dp"
+                motion:layout_constraintBottom_toTopOf="@+id/recyclerViewGraphTime"
+                motion:layout_constraintEnd_toEndOf="@+id/barChart"
+                motion:layout_constraintStart_toStartOf="@+id/barChart"
+                motion:layout_constraintTop_toBottomOf="@+id/viewFlipperScrubContainer"/>
+        </Constraint>
+        <Constraint android:id="@+id/moreAboutQuote">
+            <Layout
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                motion:layout_constraintBottom_toTopOf="@+id/frameLayout"
+                motion:layout_constraintEnd_toEndOf="parent"
+                motion:layout_constraintStart_toStartOf="parent"
+                motion:layout_constraintTop_toBottomOf="@+id/recyclerViewGraphTime"/>
+        </Constraint>
+    </ConstraintSet>
+    <Transition
+        motion:constraintSetEnd="@+id/base_state_end"
+        motion:constraintSetStart="@+id/base_state"
+        motion:duration="1000">
+        <OnSwipe
+            motion:dragDirection="dragUp"
+            motion:touchAnchorId="@+id/frameLayout"
+            motion:touchAnchorSide="top"/>
+    </Transition>
+</MotionScene>

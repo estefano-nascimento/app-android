@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:height="40dp"
+    android:width="40dp"
+    android:viewportWidth="40"
+    android:viewportHeight="40">
+    <path
+        android:fillColor="?attr/somaXpListIconColorOutline"
+        android:pathData="M20,0L20,0A20,20 0,0 1,40 20L40,20A20,20 0,0 1,20 40L20,40A20,20 0,0 1,0 20L0,20A20,20 0,0 1,20 0z"/>
+    <path
+        android:fillColor="#00000000"
+        android:pathData="M24.6667,19.3333H15.3333C14.597,19.3333 14,19.9302 14,20.6666V25.3333C14,26.0696 14.597,26.6666 15.3333,26.6666H24.6667C25.403,26.6666 26,26.0696 26,25.3333V20.6666C26,19.9302 25.403,19.3333 24.6667,19.3333Z"
+        android:strokeColor="?attr/somaXpListIconColor"
+        android:strokeWidth="1.5"/>
+    <path
+        android:fillColor="#00000000"
+        android:pathData="M16.6666,19.3334V16.6668C16.6658,15.8401 16.9721,15.0427 17.5262,14.4292C18.0803,13.8157 18.8425,13.43 19.665,13.347C20.4874,13.2639 21.3114,13.4894 21.9769,13.9796C22.6425,14.4699 23.1021,15.19 23.2666,16.0001"
+        android:strokeColor="?attr/somaXpListIconColor"
+        android:strokeWidth="1.5"/>
+</vector>

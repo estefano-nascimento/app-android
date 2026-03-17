@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.cardview.widget.CardView xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto"
+    orientation="1"
+    id="@+id/cardView"
+    layout_width="-2"
+    layout_height="-2"
+    NOT_FOUND_0xb="?attr/somaCellTagBackgroundColor"
+    NOT_FOUND_0xc="?attr/somaCellTagBackgroundRadius"
+    NOT_FOUND_0xd="0dp"
+    style="@style/Base.CardView">
+    <com.xpinc.soma.typography.SomaTextView
+        textColor="?attr/somaCellTagTextTextColor"
+        id="@+id/somaTextView"
+        paddingLeft="?attr/somaCellTagTextPaddingHorizontal"
+        paddingTop="?attr/somaCellTagTextPaddingVertical"
+        paddingRight="?attr/somaCellTagTextPaddingHorizontal"
+        paddingBottom="?attr/somaCellTagTextPaddingVertical"
+        layout_width="-2"
+        layout_height="-2"
+        paddingHorizontal="?attr/somaCellTagTextPaddingHorizontal"
+        paddingVertical="?attr/somaCellTagTextPaddingVertical"
+        style="@style/Soma.Caption"/>
+</androidx.cardview.widget.CardView>

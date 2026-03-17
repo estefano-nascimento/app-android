@@ -1,0 +1,46 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.facebook.shimmer.ShimmerFrameLayout xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto"
+    id="@+id/layoutHotArticleSkeleton"
+    padding="?attr/soma_spacing_inline_xs"
+    layout_width="-1"
+    layout_height="-2"
+    NOT_FOUND_0x10="@dimen/soma_skeleton_shimmer_alpha">
+    <androidx.constraintlayout.widget.ConstraintLayout
+        layout_width="-1"
+        layout_height="-2">
+        <View
+            id="@+id/soma_cell_step_title"
+            background="?attr/soma_color_neutral_light_1"
+            layout_width="0dp"
+            layout_height="?attr/soma_spacing_inline_xs"
+            layout_marginRight="143dp"
+            layout_marginBottom="?attr/soma_spacing_inline_xs"
+            layout_marginEnd="143dp"
+            NOT_FOUND_0xb="@+id/soma_cell_step_description_first"
+            NOT_FOUND_0xc="0"
+            NOT_FOUND_0xd="0"
+            NOT_FOUND_0xf="0"/>
+        <View
+            id="@+id/soma_cell_step_description_first"
+            background="?attr/soma_color_neutral_light_1"
+            layout_width="0dp"
+            layout_height="?attr/soma_spacing_inline_xs"
+            layout_marginTop="?attr/soma_spacing_inline_xxs"
+            NOT_FOUND_0x9="5"
+            NOT_FOUND_0xb="@+id/soma_cell_step_description_second"
+            NOT_FOUND_0xc="0"
+            NOT_FOUND_0xd="0"
+            NOT_FOUND_0xe="@+id/soma_cell_step_title"/>
+        <View
+            id="@+id/soma_cell_step_description_second"
+            background="?attr/soma_color_neutral_light_1"
+            layout_width="0dp"
+            layout_height="?attr/soma_spacing_inline_xs"
+            layout_marginTop="?attr/soma_spacing_inline_xxs"
+            NOT_FOUND_0x9="5"
+            NOT_FOUND_0xa="0"
+            NOT_FOUND_0xc="0"
+            NOT_FOUND_0xd="0"
+            NOT_FOUND_0xe="@+id/soma_cell_step_description_first"/>
+    </androidx.constraintlayout.widget.ConstraintLayout>
+</com.facebook.shimmer.ShimmerFrameLayout>

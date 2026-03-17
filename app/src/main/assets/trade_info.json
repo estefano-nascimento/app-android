@@ -1,0 +1,15 @@
+{
+  "data": {
+    "hasFilter": false,
+    "disclaimer": "Neste aplicativo é possível apenas acompanhar seus investimentos em Renda variável, para investir você deve acessar o aplicativo XP Trader.",
+    "title": "Renda Variável",
+    "detail": "Seja sócio das maiores empresas do Brasil, diversifique seus investimentos e aumente suas possibilidades de ganho.",
+    "items": [],
+    "externalApp": {
+      "title": "Acessar XP Trader",
+      "app": "xpmobile://app",
+      "itunes": "itms-apps://itunes.apple.com/app/id525298259",
+      "site": "https://itunes.apple.com/us/app/xpmobile/id525298259?ls=1&mt=8"
+    }
+  }
+}

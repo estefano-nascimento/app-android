@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<selector xmlns:android="http://schemas.android.com/apk/res/android">
+    <item>
+        <shape shape="0">
+            <corners radius="?attr/soma_border_radius_large"/>
+            <solid color="?attr/somaXpCardStockBadgeColor"/>
+        </shape>
+    </item>
+</selector>

@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.facebook.shimmer.ShimmerFrameLayout xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto"
+    id="@+id/shimmer"
+    layout_width="-1"
+    layout_height="-2"
+    NOT_FOUND_0xc="true">
+    <androidx.constraintlayout.widget.ConstraintLayout
+        paddingTop="?attr/soma_spacing_stack_xxs"
+        paddingBottom="?attr/soma_spacing_stack_xxs"
+        layout_width="-1"
+        layout_height="-2">
+        <View
+            id="@+id/soma_stockitem_skeleton_ticker"
+            background="@drawable/soma_stock_skeleton_background"
+            layout_width="@dimen/soma_cell_stock_avatar_size"
+            layout_height="@dimen/soma_cell_stock_avatar_size"
+            layout_alignParentStart="true"
+            NOT_FOUND_0x8="0"
+            NOT_FOUND_0xa="0"
+            NOT_FOUND_0xb="0"/>
+        <View
+            id="@+id/soma_stockitem_skeleton_text"
+            background="@color/soma_color_neutral_light_2"
+            layout_width="@dimen/soma_cell_stock_text_width"
+            layout_height="@dimen/soma_cell_stock_text_height"
+            layout_marginStart="?attr/soma_spacing_inline_xs"
+            NOT_FOUND_0x8="0"
+            NOT_FOUND_0x9="@+id/soma_stockitem_skeleton_ticker"
+            NOT_FOUND_0xb="0"/>
+    </androidx.constraintlayout.widget.ConstraintLayout>
+</com.facebook.shimmer.ShimmerFrameLayout>

@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<animated-vector xmlns:android="http://schemas.android.com/apk/res/android" drawable="@drawable/facetec_unsuccess_foreground_vector_drawable">
+    <target
+        name="cross1Path"
+        animation="@anim/facetec_cross_1_animation"/>
+    <target
+        name="cross2Path"
+        animation="@anim/facetec_cross_2_animation"/>
+</animated-vector>

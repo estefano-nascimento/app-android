@@ -1,0 +1,127 @@
+package com.fasterxml.jackson.annotation;
+
+import java.io.Serializable;
+import java.lang.annotation.ElementType;
+import java.lang.annotation.Retention;
+import java.lang.annotation.RetentionPolicy;
+import java.lang.annotation.Target;
+
+/* JADX INFO: loaded from: classes2.dex */
+@JacksonAnnotation
+@Target({ElementType.ANNOTATION_TYPE, ElementType.METHOD, ElementType.FIELD, ElementType.PARAMETER})
+@Retention(RetentionPolicy.RUNTIME)
+public @interface JacksonInject {
+    OptBoolean useInput() default OptBoolean.DEFAULT;
+
+    String value() default "";
+
+    /* JADX INFO: loaded from: classes4.dex */
+    public static class Value implements JacksonAnnotationValue<JacksonInject>, Serializable {
+        protected static final Value EMPTY = new Value(null, null);
+        private static final long serialVersionUID = 1;
+        protected final Object _id;
+        protected final Boolean _useInput;
+
+        private static boolean _empty(Object obj, Boolean bool) {
+            return obj == null && bool == null;
+        }
+
+        protected Value(Object obj, Boolean bool) {
+            this._id = obj;
+            this._useInput = bool;
+        }
+
+        @Override // com.fasterxml.jackson.annotation.JacksonAnnotationValue
+        public Class<JacksonInject> valueFor() {
+            return JacksonInject.class;
+        }
+
+        public static Value construct(Object obj, Boolean bool) {
+            if ("".equals(obj)) {
+                obj = null;
+            }
+            return _empty(obj, bool) ? EMPTY : new Value(obj, bool);
+        }
+
+        public static Value from(JacksonInject jacksonInject) {
+            return jacksonInject == null ? EMPTY : construct(jacksonInject.value(), jacksonInject.useInput().asBoolean());
+        }
+
+        public static Value forId(Object obj) {
+            return construct(obj, null);
+        }
+
+        public Value withId(Object obj) {
+            Object obj2 = this._id;
+            if (obj == null) {
+                if (obj2 == null) {
+                    return this;
+                }
+            } else if (obj.equals(obj2)) {
+                return this;
+            }
+            return new Value(obj, this._useInput);
+        }
+
+        public Value withUseInput(Boolean bool) {
+            Boolean bool2 = this._useInput;
+            if (bool == null) {
+                if (bool2 == null) {
+                    return this;
+                }
+            } else if (bool.equals(bool2)) {
+                return this;
+            }
+            return new Value(this._id, bool);
+        }
+
+        public boolean willUseInput(boolean z) {
+            Boolean bool = this._useInput;
+            return bool != null ? bool.booleanValue() : z;
+        }
+
+        public String toString() {
+            return String.format("JacksonInject.Value(id=%s,useInput=%s)", this._id, this._useInput);
+        }
+
+        public int hashCode() {
+            Object obj = this._id;
+            int iHashCode = obj != null ? 1 + obj.hashCode() : 1;
+            Boolean bool = this._useInput;
+            return bool != null ? iHashCode + bool.hashCode() : iHashCode;
+        }
+
+        public boolean equals(Object obj) {
+            if (obj == this) {
+                return true;
+            }
+            if (obj != null && obj.getClass() == getClass()) {
+                Value value = (Value) obj;
+                if (OptBoolean.equals(this._useInput, value._useInput)) {
+                    Object obj2 = this._id;
+                    if (obj2 == null) {
+                        return value._id == null;
+                    }
+                    return obj2.equals(value._id);
+                }
+            }
+            return false;
+        }
+
+        public boolean hasId() {
+            return this._id != null;
+        }
+
+        public Boolean getUseInput() {
+            return this._useInput;
+        }
+
+        public Object getId() {
+            return this._id;
+        }
+
+        public static Value empty() {
+            return EMPTY;
+        }
+    }
+}

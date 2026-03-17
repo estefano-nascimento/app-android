@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<layer-list xmlns:android="http://schemas.android.com/apk/res/android">
+    <item top="-1dp">
+        <shape>
+            <solid color="?attr/actionItemBgPressedColor"/>
+            <corners
+                bottomLeftRadius="?attr/soma_border_radius_small"
+                bottomRightRadius="?attr/soma_border_radius_small"/>
+            <stroke
+                width="?attr/soma_border_width_thin"
+                color="?attr/actionItemBgStrokeColor"/>
+        </shape>
+    </item>
+</layer-list>

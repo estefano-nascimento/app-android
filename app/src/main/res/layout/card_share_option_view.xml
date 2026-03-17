@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto"
+    orientation="0"
+    tag="layout/card_share_option_view_0"
+    background="@drawable/pix_card_inverse_background"
+    padding="?attr/soma_spacing_inset_md"
+    layout_width="-1"
+    layout_height="-2"
+    weightSum="1"
+    style="@style/Soma.Card">
+    <com.xpinc.soma.typography.SomaTextView
+        textColor="@color/pix_card_inverse_color"
+        ellipsize="3"
+        layout_gravity="0x11"
+        id="@+id/soma_card_title"
+        layout_width="0dp"
+        layout_height="-2"
+        maxLines="2"
+        layout_weight="0.7"
+        style="@style/Soma.Description"/>
+    <androidx.appcompat.widget.AppCompatImageView
+        layout_gravity="0x800015"
+        id="@+id/soma_card_icon"
+        layout_width="0dp"
+        layout_height="-2"
+        scaleType="fitCenter"
+        layout_weight="0.3"
+        layout_marginStart="?attr/soma_spacing_inline_xs"
+        NOT_FOUND_0xf="@color/pix_card_inverse_color"/>
+</LinearLayout>

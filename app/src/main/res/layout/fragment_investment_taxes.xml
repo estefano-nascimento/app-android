@@ -1,0 +1,117 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto"
+    theme="@style/ProductOperationFlowTheme.Light"
+    orientation="1"
+    id="@+id/containerInvestmentBenefits"
+    layout_width="-1"
+    layout_height="@dimen/expandable_fragment_height"
+    animateLayoutChanges="true">
+    <View
+        background="@color/black_xp"
+        layout_width="-1"
+        layout_height="1dp"/>
+    <LinearLayout
+        orientation="0"
+        id="@+id/header"
+        background="?attr/selectableItemBackground"
+        layout_width="-1"
+        layout_height="@dimen/expandable_fragment_height"
+        paddingStart="@dimen/margin_32"
+        paddingEnd="@dimen/margin_32">
+        <TextView
+            layout_gravity="0x11"
+            layout_width="-1"
+            layout_height="-2"
+            text="Taxas"
+            layout_weight="9"
+            style="@style/XPTextAppearance.H2"/>
+        <ImageView
+            layout_gravity="0x11"
+            id="@+id/imageViewArrowExpandable"
+            layout_width="-2"
+            layout_height="32dp"
+            layout_weight="1"
+            NOT_FOUND_0xe="@drawable/ic_expand_more_black_24dp"
+            NOT_FOUND_0xf="@color/black_xp"/>
+    </LinearLayout>
+    <LinearLayout
+        orientation="1"
+        layout_width="-1"
+        layout_height="-2"
+        paddingStart="@dimen/margin_32"
+        paddingEnd="@dimen/margin_32">
+        <TextView
+            layout_width="-1"
+            layout_height="-2"
+            layout_marginTop="@dimen/margin_32"
+            text="1. Taxa de administração"
+            style="@style/XPTextAppearance.H4.Bold"/>
+        <TextView
+            layout_width="-1"
+            layout_height="-2"
+            layout_marginTop="@dimen/margin_8"
+            text="Percentual sobre patrimônio do Fundo, pago anualmente pelos cotistas, referente à prestação de serviço do gestor, do administrador e das demais instituições presentes na operacionalização do dia a dia. Pode variar de instituição para instituição e de produto para produto."
+            style="@style/XPTextAppearance.H4"/>
+        <TextView
+            layout_width="-1"
+            layout_height="-2"
+            layout_marginTop="@dimen/margin_24"
+            text="Para Fundos que podem comprar cotas de outros fundos, existe a taxa máxima de administração. Isso porque, ao se investir em outro fundo, o fundo inicial também estará pagando taxa de administração."
+            style="@style/XPTextAppearance.H4"/>
+        <TextView
+            layout_width="-1"
+            layout_height="-2"
+            layout_marginTop="@dimen/margin_32"
+            text="2. Taxa de performance"
+            style="@style/XPTextAppearance.H4.Bold"/>
+        <TextView
+            layout_width="-1"
+            layout_height="-2"
+            layout_marginTop="@dimen/margin_8"
+            text="Taxa cobrada do cotista semestralmente (desde que prevista em seu regulamento) se a rentabilidade do Fundo superar a de um indicador de referência (benchmark). Tem o objetivo de remunerar uma boa gestão."
+            style="@style/XPTextAppearance.H4"/>
+        <TextView
+            layout_width="-1"
+            layout_height="-2"
+            layout_marginTop="@dimen/margin_24"
+            text="Esta cobrança é realizada apenas sobre a rentabilidade que ultrapassar o benchmark, e se a rentabilidade for positiva. Caso a performance do Fundo seja negativa, não haverá cobrança da taxa de performance, mesmo se exceder o benchmark."
+            style="@style/XPTextAppearance.H4"/>
+        <TextView
+            layout_width="-1"
+            layout_height="-2"
+            layout_marginTop="@dimen/margin_32"
+            text="3. Taxa de saída"
+            style="@style/XPTextAppearance.H4.Bold"/>
+        <TextView
+            layout_width="-1"
+            layout_height="-2"
+            layout_marginTop="@dimen/margin_8"
+            text="Caso o cotista queira vender suas cotas com um prazo de liquidação e cotização inferior ao prazo de resgate padrão do fundo, o investidor paga uma taxa no momento do resgate. Esta incidirá sobre o montante total resgatado."
+            style="@style/XPTextAppearance.H4"/>
+        <TextView
+            layout_width="-1"
+            layout_height="-2"
+            layout_marginTop="@dimen/margin_32"
+            text="4. Assessibilidade"
+            style="@style/XPTextAppearance.H4.Bold"/>
+        <TextView
+            layout_width="-1"
+            layout_height="-2"
+            layout_marginTop="@dimen/margin_8"
+            text="Acesso a mais modalidades de investimento com menos recursos, para todo perfil de investidor."
+            style="@style/XPTextAppearance.H4"/>
+        <TextView
+            layout_width="-1"
+            layout_height="-2"
+            layout_marginTop="@dimen/margin_32"
+            text="5. Diluição de Custos"
+            style="@style/XPTextAppearance.H4.Bold"/>
+        <TextView
+            layout_width="-1"
+            layout_height="-2"
+            layout_marginTop="@dimen/margin_8"
+            layout_marginBottom="@dimen/margin_32"
+            text="Os custos com corretagem são divididos igualmente entre todos os cotistas."
+            style="@style/XPTextAppearance.H4"/>
+    </LinearLayout>
+</LinearLayout>

@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto"
+    orientation="1"
+    layout_width="-2"
+    layout_height="-2">
+    <TextView
+        textColor="@drawable/text_color_selection"
+        gravity="0x11"
+        id="@+id/textViewDate"
+        background="@drawable/background_selection"
+        paddingTop="@dimen/margin_8"
+        paddingBottom="@dimen/margin_8"
+        layout_width="-2"
+        layout_height="-2"
+        layout_margin="@dimen/margin_8"
+        text="@{vm.endDate}"
+        paddingStart="@dimen/margin_16"
+        paddingEnd="@dimen/margin_16"
+        NOT_FOUND_0xd="0"
+        NOT_FOUND_0xe="0"
+        NOT_FOUND_0xf="0"
+        NOT_FOUND_0x10="0"
+        style="@style/XPTextAppearance.H5"/>
+</androidx.constraintlayout.widget.ConstraintLayout>

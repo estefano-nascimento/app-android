@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto"
+    paddingTop="?attr/soma_spacing_inline_sm"
+    paddingBottom="?attr/soma_spacing_inline_sm"
+    layout_width="-2"
+    layout_height="-2"
+    paddingStart="?attr/soma_spacing_inline_xxs"
+    paddingEnd="?attr/soma_spacing_inline_xxs">
+    <androidx.cardview.widget.CardView
+        layout_width="-2"
+        layout_height="?attr/soma_spacing_inline_md"
+        NOT_FOUND_0xd="?attr/colorAccent"
+        NOT_FOUND_0xe="2dp"
+        NOT_FOUND_0xf="0"
+        NOT_FOUND_0x10="0"
+        NOT_FOUND_0x11="0">
+        <LinearLayout
+            orientation="0"
+            id="@+id/newSymbolContainer"
+            layout_width="-2"
+            layout_height="-1"
+            paddingStart="?attr/soma_spacing_inline_xxs"
+            paddingEnd="?attr/soma_spacing_inline_xxs">
+            <com.xpinc.soma.typography.SomaTextView
+                textColor="?attr/textColorLightPrimary"
+                gravity="0x10"
+                id="@+id/tvSymbolPickedName"
+                layout_width="-2"
+                layout_height="-1"
+                lines="1"
+                layout_marginStart="?attr/soma_spacing_inline_xxs"
+                layout_marginEnd="?attr/soma_spacing_inline_xxs"
+                style="@style/Soma.LinkText"/>
+            <ImageView
+                id="@+id/icClose"
+                layout_width="@dimen/ic_new_symbol_picked_close_width"
+                layout_height="-1"
+                layout_marginStart="?attr/soma_spacing_inline_xxs"
+                NOT_FOUND_0x12="@drawable/ic_cancelar_yellow"/>
+        </LinearLayout>
+    </androidx.cardview.widget.CardView>
+</androidx.constraintlayout.widget.ConstraintLayout>

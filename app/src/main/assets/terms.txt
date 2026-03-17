@@ -1,0 +1,67 @@
+O CLIENTE, já qualificado na Ficha Cadastral (“Cliente”), vem, através do presente termo, aderir ao sistema ORDEM TURBO (“Sistema”), da XP Investimentos CCTVM S/A (“XP”), que se regerá pelas seguintes condições:”);
+
+1. Objetivo. Permitir ao Cliente realizar operações de uma forma mais prática e ágil, no mercado à vista (ações e opções) do segmento BOVESPA e no segmento BM&F, da BM&FBOVESPA S/A (“Bolsa”), bem como acompanhar, em tempo real, o resultado das operações realizadas.
+
+1.1. O Sistema permite o envio de ordens à Bolsa sem a indicação do preço, sendo necessária somente a indicação da quantidade de ativos que o Cliente deseja ver negociado.
+
+2. Parametrização da Posição. O Sistema poderá ser parametrizado pelo Cliente para atuar sobre as posições do dia (“Posição do Dia”). A Posição do Dia será visualizada ao lado do texto “Pos” na Ordem Turbo.
+
+3. Resultado exibido pelo Sistema. O resultado das operações (o percentual de rentabilidade) que será exibido no Sistema demonstrará (i) o lucro ou prejuízo bruto do dia e (ii) será calculado com base no preço da melhor oferta contrária. O resultado da operação será exibido ao lado do texto “L/P” na Ordem Turbo
+
+3.1 Por lucro ou prejuízo bruto entende-se o resultado da operação em si, sem a dedução dos custos operacionais, como a corretagem, os emolumentos etc., além dos tributos.
+
+3.2 CONSIDERANDO A ALTÍSSIMA VELOCIDADE COM QUE AS ORDENS SÃO EXECUTADAS, A MELHOR OFERTA CONTRÁRIA, BASE PARA A APURAÇÃO DA RENTABILIDADE, PODERÁ NÃO SER A MELHOR OFERTA CONTRÁRIA NO MOMENTO DA EXECUÇÃO DA ORDEM, PODENDO O RESULTADO REAL DA OPERAÇÃO, POR ISSO, SER DIFERENTE DO EXIBIDO NO SISTEMA.
+
+3.3 O SISTEMA NÃO INFORMARÁ OS RESULTADOS (PERDAS OU GANHOS) ACUMULADOS DOS DIAS ANTERIORES, LIMITANDO-SE A INFORMAR O RESULTADO DO DIA, QUE TOMARÁ POR BASE O PREÇO DA MELHOR OFERTA CONTRÁRIA.
+
+4. Compras e Vendas. O Cliente, com a função “Destravar Turbo” habilitada, realizará as operações através do clique em um único botão, qual seja, “Compra”, para comprar a preço de mercado, ou “Venda”, para vender a preço mercado, conforme o spread indicado pelo Cliente (vide cláusulas 4.1. e 4.2. abaixo).
+
+4.1 AS ORDENS SERÃO ENVIADAS COM O SPREAD DE 1% (UM POR CENTO), QUE É O SPREAD QUE VEM PRÉ-PROGRAMADO NO SISTEMA. O spread corresponde ao percentual em relação a melhor oferta que definirá o preço da ordem que será enviada à Bolsa. Assim, tomando-se o exemplo de um spread de 1% (um por cento), na venda, a ordem será enviada com o preço 1% abaixo da melhor oferta de compra e, na compra, com o preço 1% acima da melhor oferta de venda. Esta cláusula não se aplica aos negócios realizados com contratos IND e WIN, no mercado Futuro, que serão tratados na próxima cláusula.
+
+4.2 PARA A NEGOCIAÇÃO DE CONTRATOS IND E WIN, AS ORDENS SERÃO ENVIADAS COM O SPREAD DE 100 PTS (CEM PONTOS), QUE É O SPREAD QUE VEM PRÉ-PROGRAMADO NO SISTEMA. O
+
+spread corresponde ao percentual em relação a melhor oferta que definirá o preço da ordem que será enviada à Bolsa. Assim, tomando-se o exemplo de um spread de 100 Pts (cem pontos), na venda, a ordem será enviada com o preço 100 Pts abaixo da melhor oferta de compra e, na compra, com o preço 100 Pts acima da melhor oferta de venda. Para a negociação de contratos DOL e WDO, as ordens serão enviadas com o spread de 10 Pts (dez pontos) e outros ativos como ações com um desconto de 1%.
+
+5. Formato da Ordem. As ordens serão enviadas no formato “Executa ou Cancela”, no qual a ordem poderá ser executada parcialmente, sendo cancelada a parte da ordem que não for executada.
+
+5.1 Para maior compreensão, segue exemplo, para o formato de ordem: Exemplo - “Executa ou Cancela”: o Cliente envia uma ordem de venda de 200 ações X. Na pedra, com o desconto padrão de 1%, o Cliente conseguiria vender apenas 100 ações. As 100 ações são vendidas, sendo o restante da ordem cancelado.
+
+5.2 RECOMENDA-SE QUE O CLIENTE, A CADA ENVIO DE ORDEM, CONSULTE O “HISTÓRICO DE ORDENS”, DO XP PRO E/OU HOME BROKER, DE FORMA A VERIFICAR A QUANTIDADE DE ATIVOS QUE FOI NEGOCIADA, EVITANDO, ASSIM, POSSÍVEIS ERROS OPERACIONAIS (COMO A POSSIBILIDADE DE ENVIAR OUTRA ORDEM SOBRE A MESMA POSIÇÃO ETC.).
+
+6. “Reverter” e “Zerar”. O Cliente poderá “Reverter” ou “Zerar” sua posição a qualquer momento mediante clique nos respectivos botões.
+
+6.1 Por Reversão entende-se a realização de operação que permita ao Cliente ir para a posição oposta a que ele se encontrava. Assim, por exemplo, se o Cliente encontrava-se comprado em 10 contratos, ele passa a ficar vendido em 10 contratos;
+
+6.2 Por Zeragem entende-se a liquidação da posição, ficando o Cliente sem os ativos que havia, através do referido Sistema, negociado.
+
+6.3 Também será utilizado o spread definido pelo Cliente para a realização dessas operações.
+
+6.4 O CLIENTE DEVE TER EXTREMO CUIDADO NO MANUSEIO DO SISTEMA PARA NÃO CLICAR NOS BOTÕES DE COMPRAR OU VENDER POR ENGANO. O simples clique implicará na imediata realização da ordem, o que, por exemplo, no mercado volátil de BM&F, PODERÁ GERAR RELEVANTES PERDAS FINANCEIRAS.
+
+7. Registro das Ordens Executadas. As ordens enviadas à Bolsa serão registradas e se encontrarão expostas no Histórico de Ordens do XP PRO e/ou do Home Broker. Tendo em vista que o tempo de resposta de uma ordem enviada à Bolsa de Valores depende de diversos fatores (como condições de mercado, conexão de internet, equipamento do Cliente etc.), recomenda-se que o Cliente, antes de prosseguir com as operações, consulte o Histórico de Ordens para verificar a execução da ordem.
+
+8. Validade da Ordem. A ordem (seja de compra, venda, reversão ou zeragem) terá validade apenas para o pregão no qual for inserida no Sistema.
+
+9. Integração com os demais sistemas operacionais da XP. A ORDEM TURBO, por estar integrado com os demais sistemas operacionais da XP, fornecerá a informação da posição geral do cliente na XP. Assim, o Cliente poderá negociar pela ORDEM TURBO não só os ativos comprados/vendidos pelo referido Sistema, como os ativos comprados ou vendidos pelo XP PRO, Home Broker etc.
+
+10. Quantidade - Campo “Quantidade”. O campo de “quantidade” vem pré-programado para a negociação de 1 (um) contrato no segmento BM&F e o lote mínimo de ativos para o segmento BOVESPA (o lote mínimo varia conforme o ativo).
+
+10.1 Posição Fracionária: O Sistema não permite a negociação de posições fracionárias. Caso o Cliente envie ordem de posição fracionária, a ordem será recusada. A impossibilidade se aplica, inclusive, à parte da ordem que corresponder ao lote mínimo. Por exemplo: caso o Cliente detenha 120 ações de Petrobrás e queira vendê-las, ele não conseguirá fazer pelo Sistema, ainda que envie ordem de venda de apenas 100 ações (que corresponde ao lote mínimo). Nessa situação, recomenda-se que o Cliente venda a parte fracionária pelo XP MOBILE, de forma a liberar o lote para ser vendido pelo Sistema.
+
+10.2 Caso o Cliente se desconecte do XP MOBILE (que são as ferramentas que o permitem acessar o Sistema) e volte a conectá-lo, o padrão de 1 (um) contrato para BM&F e o lote mínimo para ativos negociados na BOVESPA voltará a ser exibido.
+
+Por fim, DECLARA o Cliente ser único e exclusivo responsável:
+
+(i) PELO “LOG IN" E SENHA, BEM COMO PELO MANUSEIO OPERACIONAL DO SISTEMA, NÃO PODENDO ALEGAR O DESCONHECIMENTO DAS FUNCIONALIDADES PARA PLEITEAR QUALQUER RESSARCIMENTO;
+
+(ii) PELA SELEÇÃO, ESCOLHA E EXECUÇÃO DOS ATIVOS, NO MOMENTO E NA QUANTIDADE QUE ENTENDE SER ADEQUADA AOS SEUS OBJETIVOS DE INVESTIMENTOS, SENDO QUE NÃO HÁ QUALQUER GARANTIA DE RENTABILIDADE POR PARTE DA XP;
+
+(iii) A XP INVESTIMENTOS NÃO SE RESPONSABILIZA PELOS RESULTADOS DAS OPERAÇÕES SELECIONADAS PELO CLIENTE.
+
+(iv) A DECISÃO DE INVESTIMENTO, BEM COMO A AVALIAÇÃO DOS RISCOS DA OPERAÇÃO SÃO DE EXCLUSIVA RESPONSABILIDADE DO CLIENTE.
+
+(v) PELA ADEQUAÇÃO, AJUSTE E/OU ALTERAÇÃO DA ESTRATÉGIA, ACOMPANHAMENTO, REPARAMETRIZAÇÃO DURANTE O DIA, AO LONGO DO PREGÃO, SE NECESSÁRIO OU SE ASSIM DESEJAR, NÃO CABENDO À XP QUALQUER RESPONSABILIDADE DECORRENTE DAS EVENTUAIS PERDAS EXPERIMENTADAS EM DECORRÊNCIA DE TAIS AJUSTES FEITOS PELO CLIENTE;
+
+(vi) PELA MANUTENÇÃO DE AMBIENTE E EQUIPAMENTOS HÁBEIS A MANTER O CORRETO FUNCIONAMENTO DO SOFTWARE, TAIS COMO: CONECTIVIDADE, ENERGIA, ATUALIZAÇÕES DO SOFTWARE, CAPACIDADE DO TERMINAL UTILIZADO E ETC.
+
+DOCUMENTO ASSINADO ELETRONICAMENTE

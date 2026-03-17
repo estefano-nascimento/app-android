@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto"
+    background="?attr/soma_color_neutral_light_pure"
+    layout_width="-1"
+    layout_height="-1">
+    <com.xpinc.soma.toolbar.SomaToolbar
+        id="@+id/toolbar"
+        layout_width="-1"
+        layout_height="-2"
+        NOT_FOUND_0x6="0"
+        style="@style/Acquisition.FAQ.Toolbar"/>
+    <ViewFlipper
+        id="@+id/viewFlipper"
+        layout_width="-1"
+        layout_height="0dp"
+        NOT_FOUND_0x4="0"
+        NOT_FOUND_0x5="@+id/toolbar">
+        <include
+            id="@+id/skeleton"
+            layout="@layout/skeleton_acquisition_faq_list"/>
+        <include
+            id="@+id/content"
+            layout="@layout/content_acquisition_faq_list"/>
+        <br.com.xpinc.acquisition.base.error.presentation.AcquisitionErrorView
+            id="@+id/errorView"
+            layout_width="-1"
+            layout_height="-1"/>
+    </ViewFlipper>
+</androidx.constraintlayout.widget.ConstraintLayout>

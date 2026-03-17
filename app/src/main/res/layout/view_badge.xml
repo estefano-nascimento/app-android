@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    layout_gravity="0x11"
+    orientation="1"
+    layout_width="-2"
+    layout_height="-2">
+    <TextView
+        textColor="@color/black_xp"
+        layout_gravity="0x11"
+        id="@+id/textViewBadge"
+        background="@drawable/drawable_circle_yellow"
+        layout_width="-2"
+        layout_height="-2"
+        paddingStart="@dimen/margin_4"
+        paddingEnd="@dimen/margin_4"
+        style="@style/XPTextAppearance.H6.Bold"/>
+</LinearLayout>

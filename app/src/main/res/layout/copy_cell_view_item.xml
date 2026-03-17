@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto"
+    orientation="0"
+    id="@+id/header"
+    tag="layout/copy_cell_view_item_0"
+    layout_width="-1"
+    layout_height="-2"
+    weightSum="1">
+    <com.xpinc.soma.typography.SomaTextView
+        textColor="?attr/soma_color_neutral_dark_pure"
+        layout_gravity="0x11"
+        id="@+id/textView"
+        layout_width="0dp"
+        layout_height="-2"
+        layout_marginTop="?attr/soma_spacing_inline_xxs"
+        layout_marginBottom="?attr/soma_spacing_inline_xxs"
+        layout_weight="0.9"
+        layout_marginStart="?attr/soma_spacing_inline_xs"
+        layout_marginEnd="?attr/soma_spacing_inset_xxl"
+        style="@style/Soma.Paragraph"/>
+    <ImageView
+        layout_gravity="0x11"
+        layout_width="0dp"
+        layout_height="-2"
+        layout_marginTop="?attr/soma_spacing_inline_xxs"
+        layout_marginBottom="?attr/soma_spacing_inline_xxs"
+        layout_weight="0.1"
+        layout_marginEnd="?attr/soma_spacing_inline_xs"
+        NOT_FOUND_0xd="@drawable/ic_md_copy"
+        NOT_FOUND_0xe="?attr/soma_color_brand_pure"/>
+</LinearLayout>

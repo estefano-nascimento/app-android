@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto"
+    background="?attr/selectableItemBackground"
+    paddingTop="@dimen/margin_24"
+    paddingBottom="@dimen/margin_24"
+    layout_width="-1"
+    layout_height="-2"
+    paddingStart="@dimen/margin_24"
+    paddingEnd="@dimen/margin_24">
+    <ImageView
+        id="@+id/imageViewArrow"
+        layout_width="24dp"
+        layout_height="24dp"
+        contentDescription="@string/income_report_download_file"
+        NOT_FOUND_0xb="0"
+        NOT_FOUND_0xe="0"
+        NOT_FOUND_0xf="0"
+        NOT_FOUND_0x10="@drawable/ic_download"/>
+    <br.com.xp.components.XPUnderButton
+        id="@+id/buttonDownload"
+        layout_width="-2"
+        layout_height="44dp"
+        layout_marginStart="@dimen/margin_16"
+        NOT_FOUND_0xa="?android:attr/textColorSecondary"
+        NOT_FOUND_0xb="0"
+        NOT_FOUND_0xc="0.5"
+        NOT_FOUND_0xd="@+id/imageViewArrow"
+        NOT_FOUND_0xf="0"/>
+</androidx.constraintlayout.widget.ConstraintLayout>

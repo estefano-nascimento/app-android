@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<objectAnimator xmlns:android="http://schemas.android.com/apk/res/android" xmlns:aapt="http://schemas.android.com/aapt"
+    android:interpolator="@android:interpolator/fast_out_slow_in"
+    android:duration="300"
+    android:valueFrom="M 4.209 4.951 L 3.465 5.651 L 2.72 6.352 L 1.975 7.053 L 1.231 7.753 L 0.486 8.454 L 1.514 9.546 L 3.531 7.648 L 5.549 5.75 L 11 5.75 L 11 4.25 L 4.954 4.25 L 4.209 4.951"
+    android:valueTo="M 3.75 2 L 3.749 4 L 2.6 4 L 2.6 10 L 3.749 10 L 3.75 16 L 5.25 16 L 5.249 10 L 6.4 10 L 6.4 4 L 5.249 4 L 5.25 2 L 3.75 2"
+    android:valueType="pathType"
+    android:propertyName="pathData"/>

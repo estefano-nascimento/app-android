@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="utf-8"?>
+<selector xmlns:android="http://schemas.android.com/apk/res/android">
+    <item
+        state_enabled="false"
+        state_pressed="false">
+        <shape>
+            <solid color="?attr/somaButtonDisabledBorderColorSecondaryToken"/>
+            <stroke
+                width="?attr/soma_border_width_thick"
+                color="?attr/soma_color_feedback_error"/>
+            <corners radius="?attr/soma_border_radius_circular"/>
+        </shape>
+    </item>
+    <item state_pressed="true">
+        <shape>
+            <solid color="?attr/somaButtonDisabledBorderColorSecondaryToken"/>
+            <stroke
+                width="?attr/soma_border_width_thick"
+                color="?attr/soma_color_feedback_error"/>
+            <corners radius="?attr/soma_border_radius_circular"/>
+        </shape>
+    </item>
+    <item>
+        <shape>
+            <solid color="@android:color/transparent"/>
+            <stroke
+                width="?attr/soma_border_width_thick"
+                color="?attr/soma_color_feedback_error"/>
+            <corners radius="?attr/soma_border_radius_circular"/>
+        </shape>
+    </item>
+</selector>

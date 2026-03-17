@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="utf-8"?>
+<merge xmlns:android="http://schemas.android.com/apk/res/android"
+    layout_width="-1"
+    layout_height="-1">
+    <androidx.emoji2.widget.EmojiExtractEditText
+        gravity="0x30"
+        id="@android:id/inputExtractEditText"
+        scrollbars="0x200"
+        layout_width="0px"
+        layout_height="-1"
+        minLines="1"
+        layout_weight="1"
+        inputType="0x1"/>
+    <FrameLayout
+        id="@+id/inputExtractAccessories"
+        layout_width="-2"
+        layout_height="-1"
+        paddingStart="8dp"
+        paddingEnd="8dp">
+        <androidx.emoji2.widget.ExtractButtonCompat
+            layout_gravity="0x11"
+            id="@+id/inputExtractAction"
+            layout_width="-2"
+            layout_height="-2"/>
+    </FrameLayout>
+</merge>

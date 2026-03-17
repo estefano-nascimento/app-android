@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<selector xmlns:android="http://schemas.android.com/apk/res/android">
+    <item
+        state_checked="false"
+        drawable="@drawable/ic_xp_inactive"/>
+    <item
+        state_checked="true"
+        drawable="@drawable/ic_xp_check"/>
+    <item drawable="@drawable/ic_xp_inactive"/>
+</selector>

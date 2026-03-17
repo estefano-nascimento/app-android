@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    layout_width="-1"
+    layout_height="-2">
+    <TextView
+        textColor="?android:attr/textColorPrimary"
+        id="@+id/tvStatistics"
+        layout_width="-1"
+        layout_height="-2"
+        layout_marginTop="?attr/soma_spacing_inset_lg"
+        layout_marginBottom="?attr/soma_spacing_inset_md"
+        text="@{vo.title}"
+        layout_marginStart="?attr/soma_spacing_inset_md"
+        layout_marginEnd="?attr/soma_spacing_inset_md"
+        style="@style/XPTextAppearance.H4"/>
+</LinearLayout>

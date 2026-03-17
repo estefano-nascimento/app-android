@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto"
+    gravity="0x11"
+    orientation="0"
+    background="?attr/soma_color_neutral_light_1"
+    layout_width="-1"
+    layout_height="48dp">
+    <View
+        id="@+id/view_description_skeleton"
+        background="?attr/soma_color_neutral_light_2"
+        layout_width="20dp"
+        layout_height="20dp"
+        layout_marginStart="16dp"
+        NOT_FOUND_0x8="0"
+        NOT_FOUND_0xb="0"
+        NOT_FOUND_0xc="0"/>
+    <View
+        id="@+id/view_price_value_skeleton"
+        background="?attr/soma_color_neutral_light_2"
+        layout_width="120dp"
+        layout_height="8dp"
+        layout_marginStart="16dp"
+        layout_marginEnd="32dp"
+        NOT_FOUND_0x8="0"
+        NOT_FOUND_0x9="0"
+        NOT_FOUND_0xa="@+id/view_description_skeleton"
+        NOT_FOUND_0xc="0"/>
+</androidx.constraintlayout.widget.ConstraintLayout>

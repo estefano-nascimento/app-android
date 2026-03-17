@@ -1,0 +1,13 @@
+syntax = "proto3";
+package rico.com.br.library.model;
+
+option java_package = "rico.com.br.library.model";
+
+message GenioSimulateRequest {
+    int32 AccountId = 1;
+    string Product = 2;
+    double Ammount = 3;
+    double Delta = 4;
+    string TermId = 5;
+}
+

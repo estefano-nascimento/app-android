@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.facebook.shimmer.ShimmerFrameLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    orientation="1"
+    layout_width="-1"
+    layout_height="-2">
+    <LinearLayout
+        orientation="1"
+        layout_width="-1"
+        layout_height="-2">
+        <View
+            background="@drawable/soma_skeleton_rounded_text"
+            layout_width="-1"
+            layout_height="@dimen/soma_spacing_inset_lg"/>
+        <RelativeLayout
+            layout_width="-1"
+            layout_height="-2"
+            layout_marginTop="@dimen/soma_spacing_inset_lg">
+            <View
+                id="@+id/somaChartSkeletonIcon"
+                background="@drawable/soma_skeleton_rounded_text"
+                layout_width="@dimen/soma_spacing_stack_xs"
+                layout_height="@dimen/soma_spacing_stack_xxs"/>
+            <View
+                background="@drawable/soma_skeleton_rounded_text"
+                layout_width="90dp"
+                layout_height="@dimen/soma_spacing_stack_xxs"
+                layout_toRightOf="@+id/somaChartSkeletonIcon"
+                layout_marginStart="@dimen/soma_spacing_stack_xs"/>
+            <View
+                background="@drawable/soma_skeleton_rounded_text"
+                layout_width="96dp"
+                layout_height="@dimen/soma_spacing_stack_xxs"
+                layout_alignParentRight="true"/>
+        </RelativeLayout>
+    </LinearLayout>
+</com.facebook.shimmer.ShimmerFrameLayout>

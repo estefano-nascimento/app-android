@@ -1,0 +1,61 @@
+<?xml version="1.0" encoding="utf-8"?>
+<navigation xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto"
+    id="@+id/main_graph"
+    NOT_FOUND_0x7="@+id/homeFlutterFragment">
+    <include NOT_FOUND_0x6="@navigation/exchange_nav_graph"/>
+    <include NOT_FOUND_0x6="@navigation/digital_account_navigation"/>
+    <include NOT_FOUND_0x6="@navigation/investments_graph"/>
+    <include NOT_FOUND_0x6="@navigation/stock_tabbar_watchlist_navigation"/>
+    <include NOT_FOUND_0x6="@navigation/stock_tabbar_position_navigation"/>
+    <include NOT_FOUND_0x6="@navigation/stock_tabbar_home_navigation"/>
+    <include NOT_FOUND_0x6="@navigation/stock_tabbar_order_history_navigation"/>
+    <include NOT_FOUND_0x6="@navigation/stock_tabbar_menu_navigation"/>
+    <action
+        id="@+id/to_investment"
+        NOT_FOUND_0x5="@+id/investments_graph"/>
+    <action
+        id="@+id/to_account"
+        NOT_FOUND_0x5="@+id/digital_account_graph"/>
+    <action
+        id="@+id/to_exchange"
+        NOT_FOUND_0x5="@+id/stock_tabbar_home_graph"/>
+    <action
+        id="@+id/to_flutter_fragment_products"
+        NOT_FOUND_0x5="@+id/tabFlutterFragment"/>
+    <action
+        id="@+id/to_flutter_fragment_home"
+        NOT_FOUND_0x5="@+id/homeFlutterFragment"/>
+    <action
+        id="@+id/to_stocks_home"
+        NOT_FOUND_0x5="@+id/stock_tabbar_home_graph"/>
+    <action
+        id="@+id/to_stocks_watchlist"
+        NOT_FOUND_0x5="@+id/stock_tabbar_watchlist_graph"/>
+    <action
+        id="@+id/to_stocks_position"
+        NOT_FOUND_0x5="@+id/stock_tabbar_position_graph"/>
+    <action
+        id="@+id/to_stocks_order_history"
+        NOT_FOUND_0x5="@+id/stock_tabbar_order_history_graph"/>
+    <action
+        id="@+id/to_menu"
+        NOT_FOUND_0x5="@+id/stock_tabbar_menu_graph"/>
+    <fragment
+        label="Produtos"
+        name="br.com.xp.main.v2.main.presentation.ProductsFlutterFragment"
+        id="@+id/tabFlutterFragment">
+        <argument
+            name="flutter_route"
+            defaultValue="/global_experience/products"
+            NOT_FOUND_0x4="string"/>
+    </fragment>
+    <fragment
+        label="Home"
+        name="br.com.xp.main.v2.main.dashboard.presentation.HomeFlutterFragment"
+        id="@+id/homeFlutterFragment">
+        <argument
+            name="flutter_route"
+            defaultValue="/global_experience/bifrost"
+            NOT_FOUND_0x4="string"/>
+    </fragment>
+</navigation>

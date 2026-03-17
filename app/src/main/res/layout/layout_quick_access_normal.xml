@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<br.com.xpinc.commons.xpuzzle.view.collectionshortcut.CollectionShortcutsView xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto"
+    id="@+id/quickAccessWidget"
+    layout_width="-1"
+    layout_height="-2"
+    NOT_FOUND_0x3="Acesso Rápido - XP"/>

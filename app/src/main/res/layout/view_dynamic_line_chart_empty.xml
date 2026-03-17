@@ -1,0 +1,47 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto"
+    paddingTop="@dimen/margin_16"
+    paddingBottom="@dimen/margin_16"
+    layout_width="-1"
+    layout_height="-2"
+    foreground="?attr/selectableItemBackground"
+    minHeight="145dp"
+    paddingStart="@dimen/margin_24"
+    paddingEnd="@dimen/margin_24">
+    <View
+        id="@+id/view"
+        background="@color/black_touch"
+        layout_width="-1"
+        layout_height="@dimen/oneDP"
+        NOT_FOUND_0xe="0"
+        NOT_FOUND_0x10="0"
+        NOT_FOUND_0x12="0"/>
+    <ImageView
+        id="@+id/imageViewInvest"
+        layout_width="24dp"
+        layout_height="@dimen/margin_24"
+        layout_marginTop="@dimen/margin_16"
+        NOT_FOUND_0xf="0.5"
+        NOT_FOUND_0x10="0"
+        NOT_FOUND_0x11="@+id/view"
+        NOT_FOUND_0x12="0"
+        NOT_FOUND_0x13="@drawable/ic_invest"/>
+    <TextView
+        textColor="@color/deprecated_gray_17"
+        id="@+id/textViewDynamicTitle"
+        layout_width="0dp"
+        layout_height="-2"
+        layout_marginTop="@dimen/margin_16"
+        NOT_FOUND_0xf="0.5"
+        NOT_FOUND_0x10="0"
+        NOT_FOUND_0x11="@+id/imageViewInvest"
+        style="@style/XPTextAppearance.H5"/>
+    <br.com.xp.components.XPUnderButton
+        id="@+id/buttonInvest"
+        layout_width="-2"
+        layout_height="@dimen/button_regular_height"
+        NOT_FOUND_0xc="@string/value_show_investment"
+        NOT_FOUND_0xd="@color/white_xp"
+        NOT_FOUND_0x10="0"
+        NOT_FOUND_0x11="@+id/textViewDynamicTitle"/>
+</androidx.constraintlayout.widget.ConstraintLayout>

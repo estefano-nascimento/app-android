@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<selector xmlns:android="http://schemas.android.com/apk/res/android">
+    <item
+        state_checked="true"
+        drawable="@drawable/somaxp_caetgory_filter_counter_active_bg"/>
+    <item drawable="@drawable/somaxp_caetgory_filter_counter_bg"/>
+</selector>

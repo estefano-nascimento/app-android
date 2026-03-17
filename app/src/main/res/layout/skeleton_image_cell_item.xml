@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.facebook.shimmer.ShimmerFrameLayout xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto"
+    layout_width="-1"
+    layout_height="-1"
+    NOT_FOUND_0xc="true">
+    <androidx.constraintlayout.widget.ConstraintLayout
+        layout_width="-1"
+        layout_height="-2"
+        importantForAccessibility="1">
+        <ImageView
+            id="@+id/pending_icon"
+            layout_width="@dimen/soma_cardpending_icon_size"
+            layout_height="@dimen/soma_cardpending_icon_size"
+            src="@drawable/soma_skeleton_circle"
+            importantForAccessibility="2"
+            layout_marginStart="?attr/soma_spacing_stack_xs"
+            NOT_FOUND_0x9="0"
+            NOT_FOUND_0xb="0"
+            NOT_FOUND_0xd="?attr/soma_color_neutral_dark_1"/>
+        <View
+            id="@+id/skeleton_title"
+            background="?attr/soma_color_neutral_dark_2"
+            layout_width="@dimen/soma_skeleton_medium_text"
+            layout_height="@dimen/skeleton_title_height"
+            layout_marginTop="?attr/soma_spacing_inline_xxxs"
+            importantForAccessibility="2"
+            layout_marginStart="?attr/soma_spacing_inline_xs"
+            NOT_FOUND_0x8="@+id/pending_icon"
+            NOT_FOUND_0xb="@+id/pending_icon"/>
+        <View
+            id="@+id/skeleton_description"
+            background="?attr/soma_color_neutral_dark_2"
+            layout_width="@dimen/soma_skeleton_long_text"
+            layout_height="@dimen/skeleton_text_height"
+            layout_marginTop="?attr/soma_spacing_inline_xxxs"
+            importantForAccessibility="2"
+            layout_marginStart="?attr/soma_spacing_inline_xs"
+            NOT_FOUND_0x8="@+id/pending_icon"
+            NOT_FOUND_0xa="@+id/skeleton_title"/>
+    </androidx.constraintlayout.widget.ConstraintLayout>
+</com.facebook.shimmer.ShimmerFrameLayout>

@@ -1,0 +1,43 @@
+package io.ktor.http.cio.internals;
+
+import com.appsamurai.storyly.exoplayer2.extractor.text.ttml.TtmlNode;
+import io.ktor.util.InternalAPI;
+import kotlin.Metadata;
+
+/* JADX INFO: loaded from: classes11.dex */
+@InternalAPI
+@Metadata(bv = {1, 0, 3}, d1 = {"\u0000\u0018\n\u0002\u0018\u0002\n\u0002\u0010\u0000\n\u0002\u0010\b\n\u0002\b\u0004\n\u0002\u0010\u000e\n\u0002\b\t\b\u0007\u0018\u00002\u00020\u0001B\u0017\u0012\u0006\u0010\u0003\u001a\u00020\u0002\u0012\u0006\u0010\u0004\u001a\u00020\u0002¢\u0006\u0004\b\u0005\u0010\u0006J\u000f\u0010\b\u001a\u00020\u0007H\u0016¢\u0006\u0004\b\b\u0010\tR\"\u0010\u0004\u001a\u00020\u00028\u0007@\u0007X\u0086\u000e¢\u0006\u0012\n\u0004\b\u0004\u0010\n\u001a\u0004\b\u000b\u0010\f\"\u0004\b\r\u0010\u000eR\"\u0010\u0003\u001a\u00020\u00028\u0007@\u0007X\u0087\u000e¢\u0006\u0012\n\u0004\b\u0003\u0010\n\u001a\u0004\b\u000f\u0010\f\"\u0004\b\u0010\u0010\u000e"}, d2 = {"Lio/ktor/http/cio/internals/MutableRange;", "", "", "start", TtmlNode.END, "<init>", "(II)V", "", "toString", "()Ljava/lang/String;", "I", "getEnd", "()I", "setEnd", "(I)V", "getStart", "setStart"}, k = 1, mv = {1, 4, 1})
+public final class MutableRange {
+    private int end;
+    private int start;
+
+    public MutableRange(int i, int i2) {
+        this.start = i;
+        this.end = i2;
+    }
+
+    public final String toString() {
+        StringBuilder sb = new StringBuilder("MutableRange(start=");
+        sb.append(this.start);
+        sb.append(", end=");
+        sb.append(this.end);
+        sb.append(')');
+        return sb.toString();
+    }
+
+    public final void setStart(int i) {
+        this.start = i;
+    }
+
+    public final void setEnd(int i) {
+        this.end = i;
+    }
+
+    public final int getStart() {
+        return this.start;
+    }
+
+    public final int getEnd() {
+        return this.end;
+    }
+}

@@ -1,0 +1,11 @@
+package com.facetec.sdk;
+
+/* JADX INFO: loaded from: classes4.dex */
+enum cm {
+    ZOOM_CLOSE,
+    ZOOM_FAR,
+    PROCESSING_COMPLETE_TIMED_OUT,
+    PROCESSING_COMPLETE_SUCCESS,
+    PROCESSING_COMPLETE_RETRY,
+    PROCESSING_COMPLETE_STILL_COMPUTING
+}

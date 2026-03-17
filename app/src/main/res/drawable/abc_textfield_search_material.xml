@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<selector xmlns:android="http://schemas.android.com/apk/res/android">
+    <item
+        state_focused="true"
+        state_enabled="true"
+        drawable="0x7f080082"/>
+    <item
+        state_enabled="true"
+        drawable="0x7f080082"
+        state_activated="true"/>
+    <item
+        state_enabled="true"
+        drawable="0x7f080083"/>
+    <item drawable="0x7f080083"/>
+</selector>

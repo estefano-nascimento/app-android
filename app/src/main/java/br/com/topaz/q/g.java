@@ -1,0 +1,18 @@
+package br.com.topaz.q;
+
+/* JADX INFO: loaded from: classes2.dex */
+public class g implements d {
+    private br.com.topaz.c.a a;
+
+    @Override // br.com.topaz.q.d
+    public String a() {
+        return this.a.b();
+    }
+
+    public g(br.com.topaz.c.a aVar) {
+        if (aVar == null) {
+            throw new IllegalArgumentException("'build' parameter can`t be null");
+        }
+        this.a = aVar;
+    }
+}

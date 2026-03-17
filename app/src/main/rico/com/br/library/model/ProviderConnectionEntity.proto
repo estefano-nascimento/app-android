@@ -1,0 +1,31 @@
+syntax = "proto3";
+package rico.com.br.library.model;
+
+option java_package = "rico.com.br.library.model";
+
+message ProviderConnectionEntity {
+    int32 Id = 1;
+    bool IsOperator = 2;
+    repeated string UrlLite = 3;
+    int32 Brand = 4;
+    string Name = 5;
+    repeated bytes Icon = 6;
+    double IconHeight = 7;
+    double IconWeight = 8;
+    string AuthorizeUrl = 9;
+    string AccessTokenUrl = 10;
+    string RevokeUrl = 11;
+    string RedirectUrl = 12;
+    string ClientId = 13;
+    string ClientSecret = 14;
+    repeated string Scopes = 15;
+    bool IncludeStateInAuthorize = 16;
+    bool IncludeRedirectUrlInTokenRequest = 17;
+    bool IncludeRedirectUrlInRefreshTokenRequest = 18;
+    bool ExcludeClientSecretInTokenRequest = 19;
+    bool ExcludeClientIdInTokenRequest = 20;
+    bool ExcludeClientIdAndSecretInTokenRefresh = 21;
+    bool TokenAuthorizationBasicAuthHeader = 22;
+    bool RefreshAuthorizationBasicAuthHeader = 23;
+    string Separator = 24;
+}

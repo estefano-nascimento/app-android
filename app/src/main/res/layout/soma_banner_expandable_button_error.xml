@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="utf-8"?>
+<merge xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto"
+    layout_width="-1"
+    layout_height="-2">
+    <androidx.cardview.widget.CardView
+        id="@+id/banner_error_card"
+        layout_width="-1"
+        layout_height="-2"
+        NOT_FOUND_0x5="?attr/soma_border_radius_medium">
+        <androidx.constraintlayout.motion.widget.MotionLayout
+            id="@+id/banner_error_motion_container"
+            layout_width="-1"
+            layout_height="-1"
+            NOT_FOUND_0x6="@xml/soma_banner_expandable_button_error_scene">
+            <androidx.appcompat.widget.AppCompatImageView
+                id="@+id/banner_error_icon"
+                layout_width="-2"
+                layout_height="-2"
+                layout_marginTop="?attr/soma_spacing_stack_lg"
+                NOT_FOUND_0x8="0"
+                NOT_FOUND_0x9="0"
+                NOT_FOUND_0xb="0"
+                NOT_FOUND_0xc="?attr/soma_color_brand_pure"/>
+            <com.xpinc.soma.typography.SomaTextView
+                id="@+id/banner_error_message"
+                layout_width="-2"
+                layout_height="-2"
+                layout_marginTop="?attr/soma_spacing_inset_sm"
+                layout_marginBottom="?attr/soma_spacing_stack_lg"
+                NOT_FOUND_0x7="0"
+                NOT_FOUND_0x8="0"
+                NOT_FOUND_0x9="0"
+                NOT_FOUND_0xa="@+id/banner_error_icon"
+                style="@style/Soma.Caption"/>
+        </androidx.constraintlayout.motion.widget.MotionLayout>
+    </androidx.cardview.widget.CardView>
+</merge>

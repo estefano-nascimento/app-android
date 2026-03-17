@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto"
+    orientation="1"
+    background="?attr/somaBackgroundColor"
+    layout_width="-1"
+    layout_height="-1">
+    <com.xpinc.soma.toolbar.SomaToolbar
+        id="@+id/toolbar"
+        NOT_FOUND_0x7="@drawable/ic_sm_close"
+        style="@style/Soma.Toolbar"/>
+    <FrameLayout
+        layout_width="-1"
+        layout_height="-1">
+        <fragment
+            name="androidx.navigation.fragment.NavHostFragment"
+            id="@+id/nav_host_fragment"
+            layout_width="-1"
+            layout_height="-1"
+            NOT_FOUND_0x6="true"/>
+    </FrameLayout>
+</LinearLayout>

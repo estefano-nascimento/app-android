@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<merge xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <androidx.constraintlayout.widget.ConstraintLayout
+        gravity="0x11"
+        layout_gravity="0x11"
+        id="@+id/root"
+        layout_width="-1"
+        layout_height="-1">
+        <androidx.cardview.widget.CardView
+            id="@+id/soma_shortcut_icon"
+            layout_width="50dp"
+            layout_height="50dp"
+            NOT_FOUND_0x7="@color/soma_color_neutral_dark_pure"
+            NOT_FOUND_0x8="0"
+            NOT_FOUND_0xa="0"
+            NOT_FOUND_0xb="0"/>
+        <com.xpinc.soma.typography.SomaTextView
+            id="@+id/soma_shortcut_title"
+            layout_width="-1"
+            layout_height="-2"
+            importantForAccessibility="2"
+            layout_marginStart="@dimen/soma_spacing_inline_xxs"
+            NOT_FOUND_0x8="@+id/soma_shortcut_icon"
+            NOT_FOUND_0x9="@+id/soma_shortcut_icon"
+            NOT_FOUND_0xb="@+id/soma_shortcut_icon"/>
+    </androidx.constraintlayout.widget.ConstraintLayout>
+</merge>

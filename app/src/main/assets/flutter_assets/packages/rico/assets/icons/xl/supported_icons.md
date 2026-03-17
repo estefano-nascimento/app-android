@@ -1,0 +1,15 @@
+alert_triangle
+check_circle
+clock
+empty
+error_circle
+facial_id
+file_text
+info
+lock
+map_pin
+notification
+schedule_check
+search
+touch_id
+user

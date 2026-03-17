@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto"
+    orientation="1"
+    background="?attr/somaBackgroundColor"
+    layout_width="-1"
+    layout_height="-1">
+    <com.xpinc.soma.toolbar.SomaToolbar
+        id="@+id/toolbar"
+        style="@style/Soma.Toolbar"/>
+    <com.xpinc.soma.toolbar.SomaProgressBar
+        id="@+id/toolbarProgress"
+        layout_width="-1"
+        layout_height="?attr/soma_spacing_stack_xxxs"
+        layout_marginLeft="?attr/soma_spacing_stack_xs"
+        layout_marginRight="?attr/soma_spacing_stack_xs"
+        layout_marginHorizontal="?attr/soma_spacing_stack_xs"
+        style="@style/Soma.ProgressBar"/>
+    <FrameLayout
+        layout_width="-1"
+        layout_height="-1">
+        <fragment
+            name="androidx.navigation.fragment.NavHostFragment"
+            id="@+id/survey_nav_host_fragment"
+            layout_width="-1"
+            layout_height="-1"
+            NOT_FOUND_0x9="true"/>
+    </FrameLayout>
+</LinearLayout>

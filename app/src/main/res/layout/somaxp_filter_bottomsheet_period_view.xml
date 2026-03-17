@@ -1,0 +1,55 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto"
+    id="@+id/constraintLayoutContainer"
+    layout_width="-1"
+    layout_height="-2">
+    <com.xpinc.soma.toggles.SomaRadioButton
+        gravity="0x800013"
+        id="@+id/radioButtonPeriod"
+        paddingTop="?attr/soma_spacing_stack_xs"
+        paddingBottom="?attr/soma_spacing_stack_xs"
+        layout_width="0dp"
+        layout_height="-2"
+        drawablePadding="?attr/soma_spacing_inset_md"
+        layoutDirection="1"
+        NOT_FOUND_0xc="0"
+        NOT_FOUND_0x10="0"
+        NOT_FOUND_0x11="0"
+        style="@style/SomaXp.Filter.BottomSheet.Label"/>
+    <com.xpinc.soma.textfield.SomaInputLayout
+        id="@+id/somaInputLayoutInitialDate"
+        focusable="false"
+        layout_width="0dp"
+        layout_height="-2"
+        hint="Data inicial"
+        layout_marginEnd="?attr/soma_spacing_stack_xs"
+        NOT_FOUND_0xb="0x3"
+        NOT_FOUND_0xd="@+id/somaInputLayoutFinalDate"
+        NOT_FOUND_0xe="2"
+        NOT_FOUND_0x10="0"
+        NOT_FOUND_0x11="0"
+        style="@style/Soma.TextInput">
+        <com.xpinc.soma.textfield.SomaEditText
+            id="@+id/somaEditTextInitialDate"
+            focusable="false"
+            layout_width="-1"
+            layout_height="-2"/>
+    </com.xpinc.soma.textfield.SomaInputLayout>
+    <com.xpinc.soma.textfield.SomaInputLayout
+        id="@+id/somaInputLayoutFinalDate"
+        focusable="false"
+        layout_width="0dp"
+        layout_height="-2"
+        hint="Data final"
+        NOT_FOUND_0xb="0x3"
+        NOT_FOUND_0xc="0"
+        NOT_FOUND_0xf="@+id/somaInputLayoutInitialDate"
+        NOT_FOUND_0x11="0"
+        style="@style/Soma.TextInput">
+        <com.xpinc.soma.textfield.SomaEditText
+            id="@+id/somaEditTextFinalDate"
+            focusable="false"
+            layout_width="-1"
+            layout_height="-2"/>
+    </com.xpinc.soma.textfield.SomaInputLayout>
+</androidx.constraintlayout.widget.ConstraintLayout>

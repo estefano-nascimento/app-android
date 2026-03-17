@@ -1,0 +1,47 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto"
+    background="@drawable/soma_cell_status_bg"
+    paddingLeft="?attr/soma_spacing_inline_xs"
+    paddingTop="?attr/soma_spacing_inline_xs"
+    paddingRight="?attr/soma_spacing_stack_xs"
+    paddingBottom="?attr/soma_spacing_inline_xs"
+    layout_width="-1"
+    layout_height="-2"
+    minHeight="72dp"
+    paddingStart="?attr/soma_spacing_inline_xs"
+    paddingEnd="?attr/soma_spacing_stack_xs">
+    <com.xpinc.soma.typography.SomaTextView
+        id="@+id/soma_cell_status_title"
+        layout_width="-2"
+        layout_height="-2"
+        NOT_FOUND_0x12="0"
+        NOT_FOUND_0x14="0"
+        style="@style/Soma.Description"/>
+    <androidx.appcompat.widget.AppCompatImageView
+        id="@+id/soma_cell_status_description_icon"
+        visibility="2"
+        layout_width="@dimen/icon_small"
+        layout_height="@dimen/icon_small"
+        layout_marginTop="?attr/soma_spacing_stack_xxs"
+        NOT_FOUND_0x12="@+id/soma_cell_status_title"
+        NOT_FOUND_0x13="@+id/soma_cell_status_title"/>
+    <com.xpinc.soma.typography.SomaTextView
+        id="@+id/soma_cell_status_description"
+        layout_width="-2"
+        layout_height="-2"
+        layout_marginLeft="?attr/soma_spacing_stack_xxs"
+        layout_marginTop="?attr/soma_spacing_stack_xxs"
+        layout_marginStart="?attr/soma_spacing_stack_xxs"
+        NOT_FOUND_0x11="@+id/soma_cell_status_description_icon"
+        NOT_FOUND_0x13="@+id/soma_cell_status_title"
+        NOT_FOUND_0x15="0dp"/>
+    <androidx.appcompat.widget.AppCompatImageView
+        id="@+id/soma_cell_status_action_icon"
+        visibility="2"
+        layout_width="@dimen/icon_default"
+        layout_height="@dimen/icon_default"
+        NOT_FOUND_0xf="0"
+        NOT_FOUND_0x10="0"
+        NOT_FOUND_0x14="0"
+        NOT_FOUND_0x16="@drawable/ic_md_chevron_right"/>
+</androidx.constraintlayout.widget.ConstraintLayout>

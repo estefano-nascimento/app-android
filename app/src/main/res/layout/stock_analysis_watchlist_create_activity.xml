@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto"
+    background="?attr/somaBackgroundColor"
+    layout_width="-1"
+    layout_height="-1">
+    <com.xpinc.soma.toolbar.SomaToolbar
+        id="@+id/toolbar"
+        NOT_FOUND_0xc="0"
+        NOT_FOUND_0xf="0"
+        NOT_FOUND_0x11="0"
+        style="@style/Soma.Toolbar"/>
+    <ProgressBar
+        id="@+id/progress_bar"
+        layout_width="-1"
+        layout_height="?attr/soma_spacing_inset_xxs"
+        max="100"
+        progress="0"
+        NOT_FOUND_0x10="@+id/toolbar"
+        style="@style/Widget.AppCompat.ProgressBar.Horizontal"/>
+    <fragment
+        name="androidx.navigation.fragment.NavHostFragment"
+        id="@+id/create_watchlist_nav_host_fragment"
+        layout_width="0dp"
+        layout_height="0dp"
+        NOT_FOUND_0xb="@+id/create_watchlist_button"
+        NOT_FOUND_0xc="0"
+        NOT_FOUND_0xf="0"
+        NOT_FOUND_0x10="@+id/progress_bar"
+        NOT_FOUND_0x12="@navigation/create_watchlist_navigation"/>
+    <com.xpinc.soma.buttons.SomaLoadingButton
+        enabled="false"
+        id="@+id/create_watchlist_button"
+        text="@string/next"
+        textAllCaps="true"
+        NOT_FOUND_0xa="0"
+        NOT_FOUND_0xd="0"
+        NOT_FOUND_0xe="0"
+        style="@style/Soma.Button.Primary.Blocked.MD"/>
+</androidx.constraintlayout.widget.ConstraintLayout>

@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    gravity="0x11"
+    orientation="0"
+    background="?attr/soma_color_neutral_light_1"
+    layout_width="-1"
+    layout_height="48dp">
+    <View
+        id="@+id/view_description_skeleton"
+        background="?attr/soma_color_neutral_light_2"
+        layout_width="300dp"
+        layout_height="16dp"/>
+</LinearLayout>

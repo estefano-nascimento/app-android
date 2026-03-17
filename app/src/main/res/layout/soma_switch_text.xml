@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto"
+    id="@+id/switch_stroke_container"
+    layout_width="-1"
+    layout_height="-1"
+    minWidth="?attr/somaSwitchTextSwitchWidthToken">
+    <androidx.constraintlayout.widget.Guideline
+        orientation="1"
+        id="@+id/vertical_guideline"
+        layout_width="0dp"
+        layout_height="0dp"
+        NOT_FOUND_0xa="0.5"/>
+    <FrameLayout
+        id="@+id/switch_thumb"
+        layout_width="0dp"
+        layout_height="0dp"
+        NOT_FOUND_0x8="0"
+        NOT_FOUND_0xb="0"
+        NOT_FOUND_0xc="0"
+        NOT_FOUND_0xd="2"
+        NOT_FOUND_0xe="0.5"/>
+    <com.xpinc.soma.typography.SomaTextView
+        gravity="0x11"
+        id="@+id/switch_left_label"
+        layout_width="-2"
+        layout_height="0dp"
+        maxLines="1"
+        importantForAccessibility="2"
+        NOT_FOUND_0x8="0"
+        NOT_FOUND_0x9="@+id/vertical_guideline"
+        NOT_FOUND_0xb="0"
+        NOT_FOUND_0xc="0"/>
+    <com.xpinc.soma.typography.SomaTextView
+        gravity="0x11"
+        id="@+id/switch_right_label"
+        layout_width="-2"
+        layout_height="0dp"
+        maxLines="1"
+        importantForAccessibility="2"
+        NOT_FOUND_0x8="0"
+        NOT_FOUND_0x9="0"
+        NOT_FOUND_0xb="@+id/vertical_guideline"
+        NOT_FOUND_0xc="0"/>
+</androidx.constraintlayout.widget.ConstraintLayout>

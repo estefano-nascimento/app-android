@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<navigation xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto"
+    id="@+id/pix_charge_nav_graph.xml"
+    NOT_FOUND_0x8="@+id/flow_step_amount">
+    <fragment
+        label="@string/pix_charge_title_toolbar"
+        name="br.com.xpinc.pix.pix_charge.steps.amount.presentation.PixChargeAmountFragment"
+        id="@+id/flow_step_amount">
+        <action
+            id="@+id/action_flow_step_amount_to_flow_step_summary"
+            NOT_FOUND_0x3="@+id/flow_step_summary"
+            NOT_FOUND_0x4="@anim/fragment_stepper_open_enter"
+            NOT_FOUND_0x5="@anim/fragment_stepper_open_exit"
+            NOT_FOUND_0x6="@anim/fragment_stepper_close_enter"
+            NOT_FOUND_0x7="@anim/fragment_stepper_close_exit"/>
+    </fragment>
+    <fragment
+        label="@string/pix_charge_summary_title_toolbar"
+        name="br.com.xpinc.pix.pix_charge.steps.summary.presentation.PixChargeSummaryFragment"
+        id="@+id/flow_step_summary"/>
+</navigation>

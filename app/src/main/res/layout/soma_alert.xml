@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto"
+    gravity="0x10"
+    orientation="0"
+    id="@+id/soma_alert_container"
+    layout_width="-1"
+    layout_height="-2"
+    layout_margin="?attr/soma_spacing_stack_xxxs"
+    importantForAccessibility="2">
+    <androidx.appcompat.widget.AppCompatImageView
+        id="@+id/soma_alert_icon"
+        layout_width="-2"
+        layout_height="-2"
+        importantForAccessibility="2"
+        layout_marginStart="?attr/soma_spacing_stack_xs"
+        layout_marginEnd="?attr/soma_spacing_stack_xs"/>
+    <com.xpinc.soma.typography.SomaTextView
+        textSize="?attr/soma_font_size_xxxs"
+        gravity="0x10"
+        id="@+id/soma_alert_text"
+        paddingTop="?attr/soma_spacing_inline_xxxs"
+        paddingBottom="?attr/soma_spacing_inline_xxxs"
+        layout_width="0dp"
+        layout_height="-2"
+        layout_weight="1"
+        importantForAccessibility="1"/>
+    <FrameLayout
+        layout_width="@dimen/soma_alert_close_size"
+        layout_height="@dimen/soma_alert_close_size"
+        importantForAccessibility="2">
+        <androidx.appcompat.widget.AppCompatImageView
+            layout_gravity="0x11"
+            id="@+id/soma_alert_close"
+            layout_width="-2"
+            layout_height="-2"
+            importantForAccessibility="1"
+            layout_marginStart="?attr/soma_spacing_stack_xs"
+            layout_marginEnd="?attr/soma_spacing_stack_xs"/>
+    </FrameLayout>
+</LinearLayout>

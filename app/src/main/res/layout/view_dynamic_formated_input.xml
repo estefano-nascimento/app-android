@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto"
+    orientation="1"
+    layout_width="-1"
+    layout_height="-2"
+    layout_marginStart="@dimen/margin_24"
+    layout_marginEnd="@dimen/margin_24">
+    <com.google.android.material.textfield.TextInputLayout
+        id="@+id/inputLayoutValue"
+        layout_width="-1"
+        layout_height="-2"
+        layout_centerInParent="true"
+        style="@style/Widget.Design.TextInputLayout">
+        <EditText
+            ellipsize="3"
+            id="@+id/editTextValue"
+            layout_width="-1"
+            layout_height="-2"
+            maxLines="1"
+            inputType="0x2"/>
+    </com.google.android.material.textfield.TextInputLayout>
+</RelativeLayout>

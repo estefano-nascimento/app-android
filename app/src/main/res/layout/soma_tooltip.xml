@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto"
+    orientation="1"
+    id="@+id/root"
+    layout_width="-1"
+    layout_height="-1">
+    <androidx.cardview.widget.CardView
+        id="@+id/card"
+        layout_width="0dp"
+        layout_height="-2"
+        NOT_FOUND_0x5="0dp"
+        NOT_FOUND_0x6="0"
+        NOT_FOUND_0x7="0"
+        NOT_FOUND_0x8="0"
+        NOT_FOUND_0xa="0"
+        NOT_FOUND_0xb="1">
+        <FrameLayout
+            id="@+id/container"
+            layout_width="-1"
+            layout_height="-2">
+            <com.xpinc.soma.typography.SomaTextView
+                id="@+id/textView"
+                padding="@dimen/soma_tooltip_padding"
+                layout_width="-2"
+                layout_height="-2"
+                style="@style/Soma.Description"/>
+        </FrameLayout>
+    </androidx.cardview.widget.CardView>
+    <androidx.appcompat.widget.AppCompatImageView
+        id="@+id/imageView"
+        layout_width="-2"
+        layout_height="-2"
+        NOT_FOUND_0x8="@+id/card"
+        NOT_FOUND_0x9="@+id/card"/>
+</androidx.constraintlayout.widget.ConstraintLayout>

@@ -1,0 +1,17 @@
+syntax = "proto3";
+package rico.com.br.library.model;
+
+option java_package = "rico.com.br.library.model";
+
+message HistoricalByPeriodEntity {
+    string Stock = 1;
+    int64 startDate = 2;
+    int64 endDate = 3;
+    bool Execution = 4;
+    bool Inclusion = 5;
+    bool ByAdvisor = 6;
+    fixed32 OrdStatus = 7;
+    int64 StatUnix = 8;
+    int64 EndUnix = 9;
+}
+

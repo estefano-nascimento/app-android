@@ -1,0 +1,10 @@
+{
+  "title": "Autorização de operação",
+  "subtitle": "Prezado Cliente, esta operação está em desacordo com o seu atual perfil de investimento Certificado de Operação Estruturada ou seu questionário de perfil não está declarado. Caso conheça os riscos associados a este negócio e queira realizar a operação escolha a opção abaixo.",
+  "options": [
+    {
+      "title": "Sim, desejo executar esta operação, ciente dos riscos envolvidos",
+      "key": "podeAutorizarUmaOperacao"
+    }
+  ]
+}

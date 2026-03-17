@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto"
+    id="@+id/container"
+    layout_width="-1"
+    layout_height="-1">
+    <androidx.fragment.app.FragmentContainerView
+        name="androidx.navigation.fragment.NavHostFragment"
+        id="@+id/fragNavHost"
+        layout_width="-1"
+        layout_height="0dp"
+        NOT_FOUND_0x5="true"
+        NOT_FOUND_0x6="0"
+        NOT_FOUND_0x7="0"
+        NOT_FOUND_0x8="0"
+        NOT_FOUND_0x9="0"/>
+    <com.xpinc.soma.bottomnavigation.SomaBottomNavigation
+        id="@+id/bottomNav"
+        visibility="0"
+        NOT_FOUND_0x6="0"
+        NOT_FOUND_0x7="0"
+        NOT_FOUND_0x8="0"
+        style="@style/Soma.BottomNavigation"/>
+</androidx.constraintlayout.widget.ConstraintLayout>

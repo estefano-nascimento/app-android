@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto"
+    orientation="0"
+    paddingTop="@dimen/margin_4"
+    layout_width="-2"
+    layout_height="-1"
+    layout_marginStart="@dimen/margin_8"
+    layout_marginEnd="@dimen/margin_8">
+    <TextView
+        textColor="?android:attr/textColorSecondary"
+        gravity="0x800005"
+        id="@+id/titleRow"
+        layout_width="-2"
+        layout_height="-2"
+        maxLines="1"
+        layout_weight="1"
+        layout_marginEnd="@dimen/margin_4"
+        style="@style/XPTextAppearance.H7"/>
+    <TextView
+        textSize="@dimen/text_h7"
+        textColor="?android:attr/textColorPrimary"
+        gravity="0x800003"
+        id="@+id/descriptionRow"
+        layout_width="-2"
+        layout_height="-2"
+        maxLines="1"
+        layout_weight="1"
+        layout_marginStart="@dimen/margin_4"
+        layout_marginEnd="@dimen/margin_4"
+        style="@style/XPTextAppearance.H6"/>
+</LinearLayout>

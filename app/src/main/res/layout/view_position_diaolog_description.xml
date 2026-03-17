@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto"
+    tag="layout/view_position_diaolog_description_0"
+    background="?attr/colorControlNormal"
+    layout_width="-1"
+    layout_height="-2"
+    layout_marginStart="?attr/soma_spacing_inline_sm"
+    layout_marginEnd="?attr/soma_spacing_inline_sm"
+    NOT_FOUND_0xd="@+id/viewFlipper"
+    NOT_FOUND_0x11="@+id/include_stock_position_header">
+    <com.xpinc.soma.typography.SomaTextView
+        textColor="?android:attr/textColorSecondary"
+        tag="binding_1"
+        padding="?attr/soma_spacing_inline_xs"
+        layout_width="0dp"
+        layout_height="-2"
+        NOT_FOUND_0xc="0"
+        NOT_FOUND_0xf="@+id/close"
+        NOT_FOUND_0x10="0"
+        NOT_FOUND_0x12="0"/>
+    <ImageView
+        id="@+id/close"
+        tag="binding_2"
+        layout_width="?attr/soma_spacing_inline_xs"
+        layout_height="?attr/soma_spacing_inline_xs"
+        layout_marginTop="?attr/soma_spacing_inline_xxs"
+        tint="?attr/colorNavigationIcon"
+        contentDescription="@null"
+        layout_marginEnd="?attr/soma_spacing_inline_xxs"
+        NOT_FOUND_0xe="0"
+        NOT_FOUND_0x12="0"
+        NOT_FOUND_0x13="@drawable/ic_md_close"/>
+</androidx.constraintlayout.widget.ConstraintLayout>

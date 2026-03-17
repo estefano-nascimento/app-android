@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto"
+    id="@+id/container"
+    focusable="true"
+    focusableInTouchMode="true"
+    clickable="true"
+    layout_width="-1"
+    layout_height="-1">
+    <com.pichillilorenzo.flutter_inappwebview_android.pull_to_refresh.PullToRefreshLayout
+        id="@+id/pullToRefresh"
+        layout_width="-1"
+        layout_height="-1">
+        <com.pichillilorenzo.flutter_inappwebview_android.webview.in_app_webview.InAppWebView
+            id="@+id/webView"
+            layout_width="-1"
+            layout_height="-1"/>
+    </com.pichillilorenzo.flutter_inappwebview_android.pull_to_refresh.PullToRefreshLayout>
+    <ProgressBar
+        id="@+id/progressBar"
+        layout_width="-1"
+        layout_height="5dp"
+        max="100"
+        progress="0"
+        style="@android:style/Widget.Holo.ProgressBar.Horizontal"/>
+</RelativeLayout>

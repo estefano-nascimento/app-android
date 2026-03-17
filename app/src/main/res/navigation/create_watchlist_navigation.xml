@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<navigation xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto" NOT_FOUND_0x9="@+id/watchlist_create_name">
+    <fragment
+        label="NameWatchlistFragment"
+        name="br.com.xpinc.stock.analysis.watchlist.create.presentation.fragment.StockAnalysisWatchlistCreateNameFragment"
+        id="@+id/watchlist_create_name">
+        <action
+            id="@+id/action_symbol_search"
+            NOT_FOUND_0x3="@+id/watchlist_symbol_search"
+            NOT_FOUND_0x4="@anim/enter_from_right"
+            NOT_FOUND_0x5="@anim/exit_to_left"
+            NOT_FOUND_0x6="@anim/enter_from_left"
+            NOT_FOUND_0x7="@anim/exit_to_right"
+            NOT_FOUND_0x8="false"/>
+    </fragment>
+    <fragment
+        label="SymbolSearchFragment"
+        name="br.com.xpinc.stock.analysis.watchlist.create.presentation.fragment.StockAnalysisWatchlistSymbolSearchFragment"
+        id="@+id/watchlist_symbol_search"/>
+</navigation>

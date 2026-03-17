@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<shape xmlns:android="http://schemas.android.com/apk/res/android"
+    shape="3"
+    innerRadiusRatio="4.5"
+    useLevel="false"
+    thickness="5dp">
+    <solid color="#ccc"/>
+</shape>

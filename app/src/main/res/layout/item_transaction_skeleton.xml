@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.facebook.shimmer.ShimmerFrameLayout xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto"
+    tag="layout/item_transaction_skeleton_0"
+    layout_width="-1"
+    layout_height="-2"
+    NOT_FOUND_0xb="true"
+    NOT_FOUND_0xc="0.5">
+    <LinearLayout
+        orientation="1"
+        tag="binding_1"
+        background="?attr/soma_color_neutral_light_pure"
+        paddingLeft="?attr/soma_spacing_inline_xs"
+        paddingTop="?attr/soma_spacing_inline_xs"
+        paddingRight="?attr/soma_spacing_inline_xs"
+        paddingBottom="?attr/soma_spacing_inline_xxs"
+        layout_width="-1"
+        layout_height="-2"
+        paddingHorizontal="?attr/soma_spacing_inline_xs">
+        <View
+            background="?attr/soma_color_neutral_light_1"
+            layout_width="117dp"
+            layout_height="16dp"
+            layout_marginBottom="?attr/soma_spacing_inline_sm"/>
+        <include layout="@layout/item_cell_transaction_skeleton"/>
+        <include layout="@layout/item_cell_transaction_skeleton"/>
+        <include layout="@layout/item_cell_transaction_skeleton"/>
+    </LinearLayout>
+</com.facebook.shimmer.ShimmerFrameLayout>

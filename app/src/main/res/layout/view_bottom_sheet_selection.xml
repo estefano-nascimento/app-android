@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto"
+    orientation="1"
+    background="?android:attr/colorPrimaryDark"
+    paddingTop="14dp"
+    fitsSystemWindows="false"
+    layout_width="-1"
+    layout_height="-2">
+    <TextView
+        textColor="?android:attr/textColorPrimary"
+        gravity="0x11"
+        id="@+id/textViewBiometricBottomSheetTitle"
+        layout_width="0dp"
+        layout_height="-2"
+        text="@string/digital_signature_dialog_title"
+        NOT_FOUND_0xd="0"
+        NOT_FOUND_0xe="0"
+        NOT_FOUND_0x10="0"
+        style="@style/XPTextAppearance.H6"/>
+    <View
+        id="@+id/view4"
+        background="?attr/separatorList"
+        layout_width="0dp"
+        layout_height="1dp"
+        layout_marginTop="@dimen/margin_16"
+        NOT_FOUND_0xd="0"
+        NOT_FOUND_0xe="0"
+        NOT_FOUND_0xf="@+id/textViewBiometricBottomSheetTitle"/>
+    <androidx.recyclerview.widget.RecyclerView
+        id="@+id/recyclerViewDynamic"
+        layout_width="-1"
+        layout_height="-2"
+        NOT_FOUND_0xc="@+id/buttonSearch"
+        NOT_FOUND_0xf="@+id/view4"/>
+    <com.xpinc.soma.buttons.SomaLoadingButton
+        id="@+id/buttonSearch"
+        layout_width="-1"
+        layout_height="-2"
+        text="@string/yield_selection_view_default_button"
+        NOT_FOUND_0xb="0"
+        NOT_FOUND_0xd="0"
+        NOT_FOUND_0xe="0"
+        style="@style/Soma.Button.Primary.Blocked.LG"/>
+</androidx.constraintlayout.widget.ConstraintLayout>

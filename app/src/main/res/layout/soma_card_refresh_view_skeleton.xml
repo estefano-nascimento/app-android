@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.facebook.shimmer.ShimmerFrameLayout xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto"
+    background="?attr/somaCardBackground"
+    layout_width="-1"
+    layout_height="-2"
+    NOT_FOUND_0xd="true"
+    style="@style/Soma.Card">
+    <androidx.constraintlayout.widget.ConstraintLayout
+        id="@+id/soma_card_container"
+        padding="?attr/soma_spacing_inset_md"
+        layout_width="-1"
+        layout_height="-2"
+        minHeight="50dp">
+        <View
+            id="@+id/soma_card_icon_skeleton"
+            background="@drawable/soma_skeleton_circle"
+            layout_width="@dimen/icon_small"
+            layout_height="@dimen/icon_small"
+            NOT_FOUND_0x8="0"
+            NOT_FOUND_0xb="0"
+            NOT_FOUND_0xc="0"/>
+        <View
+            id="@+id/soma_card_title_skeleton"
+            background="@drawable/soma_skeleton_text"
+            layout_width="0dp"
+            layout_height="0dp"
+            layout_marginStart="?attr/soma_spacing_inline_xs"
+            layout_marginEnd="?attr/soma_spacing_stack_xxl"
+            NOT_FOUND_0x8="0"
+            NOT_FOUND_0x9="0"
+            NOT_FOUND_0xa="@+id/soma_card_icon_skeleton"
+            NOT_FOUND_0xc="0"/>
+    </androidx.constraintlayout.widget.ConstraintLayout>
+</com.facebook.shimmer.ShimmerFrameLayout>

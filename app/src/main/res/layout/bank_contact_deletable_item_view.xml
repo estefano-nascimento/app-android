@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto"
+    tag="layout/bank_contact_deletable_item_view_0"
+    layout_width="-1"
+    layout_height="-2">
+    <com.xpinc.soma.cells.SomaCellItemView
+        id="@+id/soma_cell_item"
+        layout_width="-1"
+        layout_height="-2"
+        NOT_FOUND_0xc="true"
+        NOT_FOUND_0xd="true"
+        NOT_FOUND_0xe="?attr/soma_color_brand_pure"/>
+    <androidx.appcompat.widget.AppCompatImageView
+        id="@+id/item_delete_option"
+        background="?attr/selectableItemBackgroundBorderless"
+        visibility="2"
+        layout_width="?attr/soma_spacing_inset_xxl"
+        layout_height="?attr/soma_spacing_inset_xxl"
+        src="@drawable/ic_md_trash_2"
+        scaleType="fitEnd"
+        layout_alignBottom="@+id/soma_cell_item"
+        layout_alignParentTop="true"
+        layout_marginEnd="?attr/soma_spacing_inline_xxxs"
+        layout_alignParentEnd="true"
+        NOT_FOUND_0xf="?attr/soma_color_feedback_error"/>
+</RelativeLayout>

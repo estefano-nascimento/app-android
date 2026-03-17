@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="utf-8"?>
+<navigation xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto"
+    id="@+id/to_same_ownership_transference_using_agency_and_account"
+    NOT_FOUND_0x8="@+id/step1SelectTransferenceBank">
+    <fragment
+        label="@string/toolbar_title_default"
+        name="br.com.xpinc.finance.transference.ted.presentation.steps.select_bank.presentation.StepSelectTransferenceBankFragment"
+        id="@+id/step1SelectTransferenceBank">
+        <action
+            id="@+id/action_stepSelectTransferenceBank_to_stepInputTransferenceDataFragment"
+            NOT_FOUND_0x3="@+id/step2InputTransferenceDataFragment"
+            NOT_FOUND_0x4="@anim/nav_default_enter_anim"
+            NOT_FOUND_0x5="@anim/nav_default_exit_anim"
+            NOT_FOUND_0x6="@anim/nav_default_pop_enter_anim"
+            NOT_FOUND_0x7="@anim/nav_default_pop_exit_anim"/>
+    </fragment>
+    <fragment
+        label="@string/toolbar_title_default"
+        name="br.com.xpinc.finance.transference.ted.presentation.steps.input_data.presentation.StepInputTransferenceDataFragment"
+        id="@+id/step2InputTransferenceDataFragment">
+        <action
+            id="@+id/action_stepInputTransferenceDataFragment_to_stepInputTransferenceValueFragment"
+            NOT_FOUND_0x3="@+id/step3InputTransferenceValueFragment"
+            NOT_FOUND_0x4="@anim/nav_default_enter_anim"
+            NOT_FOUND_0x5="@anim/nav_default_exit_anim"
+            NOT_FOUND_0x6="@anim/nav_default_pop_enter_anim"
+            NOT_FOUND_0x7="@anim/nav_default_pop_exit_anim"/>
+    </fragment>
+    <fragment
+        label="@string/toolbar_title_default"
+        name="br.com.xpinc.finance.transference.ted.presentation.steps.input_value.presentation.StepInputTransferenceValueFragment"
+        id="@+id/step3InputTransferenceValueFragment">
+        <action
+            id="@+id/action_stepInputTransferenceValueFragment_to_stepTransferenceSummaryFragment"
+            NOT_FOUND_0x3="@+id/step4TransferenceSummaryFragment"
+            NOT_FOUND_0x4="@anim/nav_default_enter_anim"
+            NOT_FOUND_0x5="@anim/nav_default_exit_anim"
+            NOT_FOUND_0x6="@anim/nav_default_pop_enter_anim"
+            NOT_FOUND_0x7="@anim/nav_default_pop_exit_anim"/>
+    </fragment>
+    <fragment
+        label="@string/toolbar_summary_step"
+        name="br.com.xpinc.finance.transference.ted.presentation.steps.summary.presentation.StepTransferenceSummaryFragment"
+        id="@+id/step4TransferenceSummaryFragment"/>
+</navigation>

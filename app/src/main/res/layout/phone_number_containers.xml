@@ -1,0 +1,72 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto"
+    layout_width="-1"
+    layout_height="-1">
+    <TextView
+        textColor="@color/deprecated_gray_17"
+        id="@+id/textView3"
+        layout_width="-1"
+        layout_height="-2"
+        text="Capitais e regiões metropolitanas"
+        NOT_FOUND_0x7="0"
+        NOT_FOUND_0x8="0"
+        NOT_FOUND_0xa="0"
+        style="@style/XPTextAppearance.H5.Bold"/>
+    <TextView
+        id="@+id/textViewPhoneNumber1"
+        layout_width="-1"
+        layout_height="-2"
+        layout_marginTop="@dimen/margin_4"
+        layout_marginBottom="@dimen/margin_8"
+        text="11 4003 - 3710"
+        NOT_FOUND_0x7="0"
+        NOT_FOUND_0x8="0"
+        NOT_FOUND_0x9="@+id/textView3"
+        NOT_FOUND_0xb="0"
+        style="@style/XPTextAppearance.H4"/>
+    <TextView
+        textColor="@color/deprecated_gray_17"
+        id="@+id/textView4"
+        layout_width="-1"
+        layout_height="-2"
+        layout_marginTop="@dimen/margin_24"
+        text="Demais localidades"
+        NOT_FOUND_0x7="0"
+        NOT_FOUND_0x8="0"
+        NOT_FOUND_0x9="@+id/textViewPhoneNumber1"
+        style="@style/XPTextAppearance.H5.Bold"/>
+    <TextView
+        id="@+id/textViewPhoneNumber2"
+        layout_width="-1"
+        layout_height="-2"
+        layout_marginTop="@dimen/margin_4"
+        layout_marginBottom="@dimen/margin_8"
+        text="0800 880 3710"
+        NOT_FOUND_0x7="0"
+        NOT_FOUND_0x8="0"
+        NOT_FOUND_0x9="@+id/textView4"
+        NOT_FOUND_0xb="0"
+        style="@style/XPTextAppearance.H4"/>
+    <TextView
+        textColor="@color/deprecated_gray_17"
+        id="@+id/textView5"
+        layout_width="-1"
+        layout_height="-2"
+        layout_marginTop="@dimen/margin_24"
+        text="SAC"
+        NOT_FOUND_0x7="0"
+        NOT_FOUND_0x8="0"
+        NOT_FOUND_0x9="@+id/textViewPhoneNumber2"
+        style="@style/XPTextAppearance.H5.Bold"/>
+    <TextView
+        layout_width="-1"
+        layout_height="-2"
+        layout_marginTop="@dimen/margin_4"
+        layout_marginBottom="@dimen/margin_8"
+        text="0800-772-0202"
+        NOT_FOUND_0x7="0"
+        NOT_FOUND_0x8="0"
+        NOT_FOUND_0x9="@+id/textView5"
+        NOT_FOUND_0xb="0"
+        style="@style/XPTextAppearance.H4"/>
+</androidx.constraintlayout.widget.ConstraintLayout>

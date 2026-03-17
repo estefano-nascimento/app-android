@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.facebook.shimmer.ShimmerFrameLayout xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto"
+    theme="?attr/somaXpListTheme"
+    id="@+id/shimmer"
+    layout_width="-1"
+    layout_height="?attr/soma_spacing_inline_lg"
+    NOT_FOUND_0x5="@dimen/soma_step_tracking_radius">
+    <androidx.constraintlayout.widget.ConstraintLayout
+        background="?attr/somaXpListHighlightBackground"
+        layout_width="-1"
+        layout_height="48dp"/>
+</com.facebook.shimmer.ShimmerFrameLayout>

@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto"
+    background="@color/white_xp"
+    layout_width="-1"
+    layout_height="-2">
+    <com.xpinc.soma.textfield.SomaEditText
+        gravity="0x30"
+        id="@+id/editTextDescription"
+        background="@null"
+        paddingTop="?attr/soma_spacing_inline_xs"
+        layout_width="-1"
+        layout_height="-2"
+        hint="@string/custom_description_dialog_hint"
+        maxLines="8"
+        minLines="3"
+        imeOptions="0x6"
+        paddingStart="?attr/soma_spacing_inline_sm"
+        paddingEnd="?attr/soma_spacing_inline_sm"
+        NOT_FOUND_0xe="0"
+        NOT_FOUND_0xf="0"
+        NOT_FOUND_0x11="0"/>
+    <com.xpinc.soma.buttons.SomaButton
+        id="@+id/xpButtonConfirm"
+        layout_width="-1"
+        layout_height="-2"
+        layout_marginTop="?attr/soma_spacing_inline_xs"
+        text="@string/custom_description_dialog_confirm_button"
+        NOT_FOUND_0xe="0"
+        NOT_FOUND_0xf="0"
+        NOT_FOUND_0x10="@+id/editTextDescription"
+        style="@style/Soma.Button.Primary.MD"/>
+</androidx.constraintlayout.widget.ConstraintLayout>

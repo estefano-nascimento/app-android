@@ -1,0 +1,11 @@
+syntax = "proto3";
+package rico.com.br.library.model;
+
+option java_package = "rico.com.br.library.model";
+
+message ReversePositionRequest {
+    int32 ClientCode = 1;
+    fixed32 Module = 2;
+    repeated string Stock = 3;
+    fixed32 TimeInForce = 4;
+}

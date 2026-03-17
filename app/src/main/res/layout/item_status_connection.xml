@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    layout_width="-1"
+    layout_height="-2"
+    animateLayoutChanges="true">
+    <TextView
+        textSize="@dimen/text_h6"
+        gravity="0x11"
+        layout_gravity="0x11"
+        id="@+id/textConnectionStatus"
+        layout_width="-1"
+        layout_height="-1"
+        maxLines="1"/>
+</LinearLayout>

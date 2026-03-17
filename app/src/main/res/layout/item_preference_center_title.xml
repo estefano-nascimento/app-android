@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto"
+    tag="layout/item_preference_center_title_0"
+    layout_width="-1"
+    layout_height="-2">
+    <com.xpinc.soma.typography.SomaTextView
+        id="@+id/titleTextView"
+        layout_width="-2"
+        layout_height="-2"
+        layout_marginTop="?attr/soma_spacing_inline_sm"
+        layout_marginBottom="?attr/soma_spacing_stack_xxxs"
+        layout_marginStart="?attr/soma_spacing_inline_xs"
+        layout_marginEnd="?attr/soma_spacing_inline_xs"
+        NOT_FOUND_0x8="0"
+        NOT_FOUND_0x9="0"
+        NOT_FOUND_0xa="0"
+        style="@style/Soma.Heading4"/>
+</FrameLayout>

@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto"
+    id="@+id/contract_item_body"
+    tag="layout/view_contract_item_body_0"
+    background="?attr/contractItemBodyInfoBackground"
+    layout_width="-1"
+    layout_height="-2"
+    layout_marginTop="?attr/soma_spacing_stack_xxs"
+    layout_marginBottom="?attr/soma_spacing_stack_xxs">
+    <androidx.recyclerview.widget.RecyclerView
+        id="@+id/contract_item_body_list"
+        layout_width="-1"
+        layout_height="-2"
+        NOT_FOUND_0x7="androidx.recyclerview.widget.LinearLayoutManager"
+        NOT_FOUND_0x8="0"
+        NOT_FOUND_0x9="0"
+        NOT_FOUND_0xa="0"/>
+</androidx.constraintlayout.widget.ConstraintLayout>

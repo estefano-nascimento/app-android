@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    orientation="0"
+    id="@+id/toastRoot"
+    layout_width="-1"
+    layout_height="-2">
+    <androidx.cardview.widget.CardView
+        layout_gravity="0x11"
+        id="@+id/toastCard"
+        layout_width="-2"
+        layout_height="-2"
+        layout_margin="?attr/soma_spacing_inline_xxxs">
+        <LinearLayout
+            orientation="0"
+            id="@+id/toastContainer"
+            layout_width="-1"
+            layout_height="-2"
+            layout_marginStart="?attr/soma_spacing_inline_sm"
+            layout_marginEnd="?attr/soma_spacing_inline_sm">
+            <com.xpinc.soma.typography.SomaTextView
+                id="@+id/toastTextView"
+                padding="?attr/soma_spacing_inset_sm"
+                layout_width="-2"
+                layout_height="-2"
+                style="@style/Soma.Caption"/>
+            <ImageView
+                layout_gravity="0x11"
+                id="@+id/toastIcon"
+                layout_width="-2"
+                layout_height="-2"
+                src="@drawable/ic_sm_arrow_down"
+                tint="?attr/soma_color_brand_pure"/>
+        </LinearLayout>
+    </androidx.cardview.widget.CardView>
+</LinearLayout>

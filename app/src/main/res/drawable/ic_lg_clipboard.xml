@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:height="32dp"
+    android:width="32dp"
+    android:viewportWidth="32"
+    android:viewportHeight="32">
+    <path
+        android:fillColor="#00000000"
+        android:pathData="M21.3334 5.33331H24C24.7073 5.33331 25.3856 5.61426 25.8857 6.11436C26.3858 6.61446 26.6667 7.29274 26.6667 7.99998V26.6666C26.6667 27.3739 26.3858 28.0522 25.8857 28.5523C25.3856 29.0524 24.7073 29.3333 24 29.3333H8.00004C7.2928 29.3333 6.61452 29.0524 6.11442 28.5523C5.61433 28.0522 5.33337 27.3739 5.33337 26.6666V7.99998C5.33337 7.29274 5.61433 6.61446 6.11442 6.11436C6.61452 5.61426 7.2928 5.33331 8.00004 5.33331H10.6667"
+        android:strokeColor="#000000"
+        android:strokeWidth="1.5"/>
+    <path
+        android:fillColor="#00000000"
+        android:pathData="M20 2.66669H12C11.2636 2.66669 10.6666 3.26364 10.6666 4.00002V6.66669C10.6666 7.40307 11.2636 8.00002 12 8.00002H20C20.7363 8.00002 21.3333 7.40307 21.3333 6.66669V4.00002C21.3333 3.26364 20.7363 2.66669 20 2.66669Z"
+        android:strokeColor="#000000"
+        android:strokeWidth="1.5"/>
+</vector>

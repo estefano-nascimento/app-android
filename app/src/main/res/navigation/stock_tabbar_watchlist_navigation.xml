@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="utf-8"?>
+<navigation xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto"
+    id="@+id/stock_tabbar_watchlist_graph"
+    NOT_FOUND_0x8="@+id/stocks_tabbar_host">
+    <fragment
+        label="StockTabBarHostFragment"
+        name="br.com.xpinc.stock.tabbar.StockTabBarHostFragment"
+        id="@+id/stocks_tabbar_host">
+        <argument
+            name="stockPage"
+            defaultValue="stocks_watchlist"
+            NOT_FOUND_0x4="string"/>
+        <action
+            id="@+id/to_stocks_native_watchlist"
+            NOT_FOUND_0x5="@+id/stocks_native_watchlist"
+            NOT_FOUND_0x6="@+id/stock_tabbar_watchlist_graph"
+            NOT_FOUND_0x7="true"/>
+        <action
+            id="@+id/to_stocks_flutter_watchlist"
+            NOT_FOUND_0x5="@+id/stocks_flutter_watchlist"
+            NOT_FOUND_0x6="@+id/stock_tabbar_watchlist_graph"
+            NOT_FOUND_0x7="true"/>
+    </fragment>
+    <fragment
+        label="WatchlistFragment"
+        name="br.com.xpinc.stock.analysis.watchlist.list.presentation.WatchlistFragment"
+        id="@+id/stocks_native_watchlist">
+        <argument
+            name="isBottomNavBarMode"
+            defaultValue="true"
+            NOT_FOUND_0x4="boolean"/>
+    </fragment>
+    <fragment
+        label="StockTabBarWatchlistFlutterFragment"
+        name="br.com.xpinc.stock.tabbar.tabs.StockTabBarWatchlistFlutterFragment"
+        id="@+id/stocks_flutter_watchlist"/>
+</navigation>

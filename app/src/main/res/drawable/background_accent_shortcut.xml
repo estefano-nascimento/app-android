@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<selector xmlns:android="http://schemas.android.com/apk/res/android">
+    <item state_pressed="true">
+        <shape shape="0">
+            <solid color="?attr/soma_color_neutral_dark_2"/>
+            <corners radius="?attr/soma_border_radius_small"/>
+        </shape>
+    </item>
+    <item>
+        <shape shape="0">
+            <solid color="?attr/soma_color_brand_pure"/>
+            <corners radius="?attr/soma_border_radius_small"/>
+        </shape>
+    </item>
+</selector>

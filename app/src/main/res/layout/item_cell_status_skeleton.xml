@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto"
+    gravity="0x11"
+    orientation="0"
+    layout_width="-1"
+    layout_height="-2">
+    <View
+        id="@+id/view_description_skeleton"
+        background="?attr/soma_color_neutral_light_1"
+        layout_width="112dp"
+        layout_height="8dp"
+        layout_marginTop="?attr/soma_spacing_inline_sm"
+        layout_weight="1"
+        layout_marginStart="16dp"
+        NOT_FOUND_0xd="@+id/view_description_skeleton2"
+        NOT_FOUND_0x11="0"
+        NOT_FOUND_0x13="0"/>
+    <View
+        id="@+id/view_description_skeleton2"
+        background="?attr/soma_color_neutral_light_1"
+        layout_width="57dp"
+        layout_height="8dp"
+        layout_marginTop="8dp"
+        layout_marginBottom="?attr/soma_spacing_inline_sm"
+        layout_weight="1"
+        layout_marginStart="16dp"
+        layout_marginEnd="100dp"
+        NOT_FOUND_0xc="0"
+        NOT_FOUND_0xf="@+id/view_price_value_skeleton"
+        NOT_FOUND_0x10="0"
+        NOT_FOUND_0x11="0"
+        NOT_FOUND_0x12="@+id/view_description_skeleton"
+        NOT_FOUND_0x14="0.636"/>
+    <View
+        id="@+id/view_price_value_skeleton"
+        background="@drawable/soma_skeleton_circle"
+        layout_width="24dp"
+        layout_height="24dp"
+        layout_weight="0.5"
+        layout_marginEnd="16dp"
+        backgroundTint="?attr/soma_color_neutral_light_1"
+        NOT_FOUND_0xc="@+id/view_description_skeleton2"
+        NOT_FOUND_0xe="0"
+        NOT_FOUND_0x13="@+id/view_description_skeleton"/>
+</androidx.constraintlayout.widget.ConstraintLayout>

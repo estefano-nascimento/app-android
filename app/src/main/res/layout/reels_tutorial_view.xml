@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto"
+    background="#b3000000"
+    layout_width="-1"
+    layout_height="-1">
+    <com.appsamurai.storyly.util.ui.STRCardView
+        layout_width="40dp"
+        layout_height="12dp"
+        NOT_FOUND_0x9="@android:color/white"
+        NOT_FOUND_0xa="6dp"
+        NOT_FOUND_0xc="@+id/phone_bg"
+        NOT_FOUND_0xd="@+id/phone_bg"
+        NOT_FOUND_0xe="@+id/phone_bg"/>
+    <ImageView
+        id="@+id/phone_bg"
+        layout_width="120dp"
+        layout_height="220dp"
+        NOT_FOUND_0xb="0"
+        NOT_FOUND_0xc="0"
+        NOT_FOUND_0xd="0"
+        NOT_FOUND_0xe="0"/>
+    <ImageView
+        id="@+id/play_image"
+        layout_width="80dp"
+        layout_height="80dp"
+        src="@drawable/play_tutorial"
+        scaleType="fitStart"
+        alpha="0.7"
+        NOT_FOUND_0xb="0"
+        NOT_FOUND_0xc="0"
+        NOT_FOUND_0xd="0"
+        NOT_FOUND_0xe="0"/>
+    <ImageView
+        id="@+id/hand_image"
+        layout_width="120dp"
+        layout_height="120dp"
+        layout_marginTop="75dp"
+        src="@drawable/hand_tutorial"
+        scaleType="fitStart"
+        layout_marginStart="150dp"
+        NOT_FOUND_0xb="0"
+        NOT_FOUND_0xc="0"
+        NOT_FOUND_0xd="0"
+        NOT_FOUND_0xe="0"/>
+</androidx.constraintlayout.widget.ConstraintLayout>

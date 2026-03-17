@@ -1,0 +1,90 @@
+<?xml version="1.0" encoding="utf-8"?>
+<layer-list xmlns:android="http://schemas.android.com/apk/res/android">
+    <item>
+        <shape>
+            <padding top="1dp"/>
+            <stroke
+                width="1dp"
+                color="#01000000"/>
+            <corners
+                topLeftRadius="?attr/soma_border_radius_large"
+                topRightRadius="?attr/soma_border_radius_large"/>
+        </shape>
+    </item>
+    <item>
+        <shape>
+            <padding top="1dp"/>
+            <stroke
+                width="1dp"
+                color="#03000000"/>
+            <corners
+                topLeftRadius="?attr/soma_border_radius_large"
+                topRightRadius="?attr/soma_border_radius_large"/>
+        </shape>
+    </item>
+    <item>
+        <shape>
+            <padding top="1dp"/>
+            <stroke
+                width="1dp"
+                color="#08000000"/>
+            <corners
+                topLeftRadius="?attr/soma_border_radius_large"
+                topRightRadius="?attr/soma_border_radius_large"/>
+        </shape>
+    </item>
+    <item>
+        <shape>
+            <padding top="1dp"/>
+            <stroke
+                width="1dp"
+                color="#13000000"/>
+            <corners
+                topLeftRadius="?attr/soma_border_radius_large"
+                topRightRadius="?attr/soma_border_radius_large"/>
+        </shape>
+    </item>
+    <item>
+        <shape>
+            <padding top="1dp"/>
+            <stroke
+                width="1dp"
+                color="#16000000"/>
+            <corners
+                topLeftRadius="?attr/soma_border_radius_large"
+                topRightRadius="?attr/soma_border_radius_large"/>
+        </shape>
+    </item>
+    <item>
+        <shape>
+            <padding top="1dp"/>
+            <stroke
+                width="1dp"
+                color="#20000000"/>
+            <corners
+                topLeftRadius="?attr/soma_border_radius_large"
+                topRightRadius="?attr/soma_border_radius_large"/>
+        </shape>
+    </item>
+    <item>
+        <shape>
+            <padding top="1dp"/>
+            <stroke
+                width="1dp"
+                color="#25000000"/>
+            <corners
+                topLeftRadius="?attr/soma_border_radius_large"
+                topRightRadius="?attr/soma_border_radius_large"/>
+        </shape>
+    </item>
+    <item
+        id="@android:id/background"
+        top="1dp">
+        <shape shape="0">
+            <solid color="?attr/backgroundColor"/>
+            <corners
+                topLeftRadius="?attr/soma_border_radius_large"
+                topRightRadius="?attr/soma_border_radius_large"/>
+        </shape>
+    </item>
+</layer-list>

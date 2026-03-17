@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto"
+    orientation="1"
+    layout_width="-1"
+    layout_height="-2">
+    <TextView
+        textColor="@color/black_xp"
+        id="@+id/textViewSummaryTitle"
+        layout_width="-1"
+        layout_height="-2"
+        layout_marginTop="@dimen/margin_32"
+        NOT_FOUND_0x6="0"
+        NOT_FOUND_0x7="0"
+        NOT_FOUND_0x8="@+id/textViewOrderTitle"/>
+    <androidx.recyclerview.widget.RecyclerView
+        orientation="1"
+        id="@+id/layoutDataItems"
+        layout_width="-1"
+        layout_height="-2"
+        NOT_FOUND_0x6="0"
+        NOT_FOUND_0x7="0"
+        NOT_FOUND_0x8="@+id/textViewSummaryTitle"/>
+</LinearLayout>

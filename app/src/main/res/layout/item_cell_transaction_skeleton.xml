@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto"
+    paddingBottom="?attr/soma_spacing_inline_xs"
+    layout_width="-1"
+    layout_height="-2">
+    <View
+        id="@+id/itemTransactionCircle"
+        background="@drawable/circle_skeleton"
+        layout_width="24dp"
+        layout_height="24dp"
+        NOT_FOUND_0x8="@+id/itemTransactionDivider"
+        NOT_FOUND_0xa="@+id/itemTransactionSquare"
+        NOT_FOUND_0xc="0"
+        NOT_FOUND_0xe="0"/>
+    <View
+        id="@+id/itemTransactionSquare"
+        background="?attr/soma_color_neutral_light_1"
+        layout_width="218dp"
+        layout_height="16dp"
+        layout_marginStart="?attr/soma_spacing_inline_sm"
+        NOT_FOUND_0x7="@+id/itemTransactionCircle"
+        NOT_FOUND_0xb="@+id/itemTransactionCircle"
+        NOT_FOUND_0xe="@+id/itemTransactionCircle"/>
+    <View
+        id="@+id/itemTransactionDivider"
+        background="?attr/soma_color_neutral_light_1"
+        layout_width="0dp"
+        layout_height="1dp"
+        layout_marginTop="?attr/soma_spacing_inline_xs"
+        NOT_FOUND_0x9="0"
+        NOT_FOUND_0xc="0"
+        NOT_FOUND_0xd="@+id/itemTransactionCircle"/>
+</androidx.constraintlayout.widget.ConstraintLayout>

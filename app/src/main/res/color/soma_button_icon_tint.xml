@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<selector xmlns:android="http://schemas.android.com/apk/res/android">
+    <item
+        state_enabled="false"
+        state_pressed="false"
+        drawable="@drawable/soma_icon_button_disabled_icon_tint"
+        color="?attr/somaIconButtonDisabledIconTintToken"/>
+    <item
+        state_pressed="true"
+        drawable="@drawable/soma_icon_button_selected_icon_tint"
+        color="?attr/somaIconButtonSelectedIconTintToken"/>
+    <item
+        drawable="@drawable/soma_icon_button_icon_tint"
+        color="?attr/somaIconButtonIconTintToken"/>
+</selector>

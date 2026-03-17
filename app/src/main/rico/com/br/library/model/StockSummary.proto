@@ -1,0 +1,9 @@
+syntax = "proto3";
+package rico.com.br.library.model;
+
+option java_package = "rico.com.br.library.model";
+
+message StockSummary {
+    string Stock = 1;
+    string Description = 2;
+}

@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="utf-8"?>
+<merge xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto"
+    orientation="1"
+    layout_width="-1"
+    layout_height="-2"
+    weightSum="2">
+    <LinearLayout
+        gravity="0x11"
+        orientation="0"
+        layout_width="-1"
+        layout_height="-2">
+        <com.xpinc.soma.typography.SomaTextView
+            id="@+id/soma_asset_card_header_label"
+            layout_width="0dp"
+            layout_height="-2"
+            layout_weight="1"
+            style="@style/Soma.Description"/>
+        <androidx.appcompat.widget.AppCompatImageView
+            id="@+id/soma_asset_card_header_share_button"
+            focusable="true"
+            visibility="2"
+            layout_width="-2"
+            layout_height="-2"
+            NOT_FOUND_0xa="@drawable/ic_md_share_2"/>
+    </LinearLayout>
+    <br.com.xpinc.soma.assetcard.components.SomaAssetCardTitleView
+        id="@+id/soma_asset_card_title"
+        layout_width="-1"
+        layout_height="-2"
+        layout_marginTop="?attr/soma_spacing_stack_xxs"/>
+</merge>

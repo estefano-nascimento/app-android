@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<layer-list xmlns:android="http://schemas.android.com/apk/res/android">
+    <item>
+        <shape
+            shape="3"
+            useLevel="false"
+            innerRadius="0dp"
+            thickness="2dp">
+            <solid color="?attr/soma_color_neutral_dark_pure"/>
+        </shape>
+    </item>
+</layer-list>

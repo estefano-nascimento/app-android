@@ -1,0 +1,280 @@
+package br.com.xpinc.stock.services.list.presentation.viewmodel;
+
+import br.com.xpinc.stock.services.list.data.model.NewServicesTabLandingPageResponse;
+import kotlin.Metadata;
+import kotlin.jvm.internal.DefaultConstructorMarker;
+import kotlin.jvm.internal.Intrinsics;
+
+/* JADX INFO: loaded from: classes4.dex */
+@Metadata(d1 = {"\u0000\u001c\n\u0002\u0018\u0002\n\u0002\u0010\u0000\n\u0002\u0010\b\n\u0002\b\u000b\n\u0002\u0018\u0002\n\u0002\u0018\u0002\n\u0002\u0018\u0002\b6\u0018\u0000 \n2\u00020\u0001:\u0004\u000b\f\r\nB\u0011\b\u0004\u0012\u0006\u0010\u0003\u001a\u00020\u0002¢\u0006\u0004\b\u0004\u0010\u0005R\u0017\u0010\t\u001a\u00020\u00028\u0007¢\u0006\f\n\u0004\b\u0006\u0010\u0007\u001a\u0004\b\u0006\u0010\b\u0082\u0001\u0003\u000e\u000f\u0010"}, d2 = {"Lbr/com/xpinc/stock/services/list/presentation/viewmodel/ScreenState;", "", "", "p0", "<init>", "(I)V", "IsEnabledMessageCompanion", "I", "()I", "ColorUtilsCompanion", "Companion", "Loading", "Success", "Error", "Lbr/com/xpinc/stock/services/list/presentation/viewmodel/ScreenState$Error;", "Lbr/com/xpinc/stock/services/list/presentation/viewmodel/ScreenState$Loading;", "Lbr/com/xpinc/stock/services/list/presentation/viewmodel/ScreenState$Success;"}, k = 1, mv = {2, 0, 0}, xi = 48)
+public abstract class ScreenState {
+    private static int ColorUtils = 0;
+    private static int ColorUtilsCompanion = 1;
+
+    /* JADX INFO: renamed from: Companion, reason: from kotlin metadata */
+    public static final Companion INSTANCE = new Companion(null);
+    private static int FlutterError = 0;
+    private static int IsEnabledMessage = 1;
+
+    /* JADX INFO: renamed from: IsEnabledMessageCompanion, reason: from kotlin metadata */
+    private final int ColorUtilsCompanion;
+
+    @Metadata(d1 = {"\u0000\f\n\u0002\u0018\u0002\n\u0002\u0018\u0002\n\u0002\b\u0002\bÆ\u0002\u0018\u00002\u00020\u0001B\t\b\u0002¢\u0006\u0004\b\u0002\u0010\u0003"}, d2 = {"Lbr/com/xpinc/stock/services/list/presentation/viewmodel/ScreenState$Loading;", "Lbr/com/xpinc/stock/services/list/presentation/viewmodel/ScreenState;", "<init>", "()V"}, k = 1, mv = {2, 0, 0}, xi = 48)
+    public static final class Loading extends ScreenState {
+        public static final Loading INSTANCE = new Loading();
+        private static int IsEnabledMessage = 1;
+        private static int IsEnabledMessageCompanion;
+
+        private Loading() {
+            super(0, null);
+        }
+
+        static {
+            int i = IsEnabledMessageCompanion + 85;
+            IsEnabledMessage = i % 128;
+            int i2 = i % 2;
+        }
+    }
+
+    private ScreenState(int i) {
+        this.ColorUtilsCompanion = i;
+    }
+
+    @Metadata(d1 = {"\u0000,\n\u0002\u0018\u0002\n\u0002\u0018\u0002\n\u0002\u0018\u0002\n\u0002\b\u0003\n\u0002\u0010\u0000\n\u0002\u0010\u000b\n\u0002\b\u0002\n\u0002\u0010\b\n\u0002\b\u0002\n\u0002\u0010\u000e\n\u0002\b\u0006\b\u0086\b\u0018\u00002\u00020\u0001B\u000f\u0012\u0006\u0010\u0003\u001a\u00020\u0002¢\u0006\u0004\b\u0004\u0010\u0005J\u001a\u0010\b\u001a\u00020\u00072\b\u0010\u0003\u001a\u0004\u0018\u00010\u0006HÖ\u0003¢\u0006\u0004\b\b\u0010\tJ\u0010\u0010\u000b\u001a\u00020\nHÖ\u0001¢\u0006\u0004\b\u000b\u0010\fJ\u0010\u0010\u000e\u001a\u00020\rHÖ\u0001¢\u0006\u0004\b\u000e\u0010\u000fR\u0017\u0010\u0012\u001a\u00020\u00028\u0007¢\u0006\f\n\u0004\b\u0010\u0010\u0011\u001a\u0004\b\u0012\u0010\u0013"}, d2 = {"Lbr/com/xpinc/stock/services/list/presentation/viewmodel/ScreenState$Success;", "Lbr/com/xpinc/stock/services/list/presentation/viewmodel/ScreenState;", "Lbr/com/xpinc/stock/services/list/data/model/NewServicesTabLandingPageResponse;", "p0", "<init>", "(Lbr/com/xpinc/stock/services/list/data/model/NewServicesTabLandingPageResponse;)V", "", "", "equals", "(Ljava/lang/Object;)Z", "", "hashCode", "()I", "", "toString", "()Ljava/lang/String;", "FlutterError", "Lbr/com/xpinc/stock/services/list/data/model/NewServicesTabLandingPageResponse;", "ColorUtils", "()Lbr/com/xpinc/stock/services/list/data/model/NewServicesTabLandingPageResponse;"}, k = 1, mv = {2, 0, 0}, xi = 48)
+    public static final /* data */ class Success extends ScreenState {
+        private static int ColorUtils = 0;
+        private static int ColorUtilsCompanion = 1;
+
+        /* JADX INFO: renamed from: FlutterError, reason: from kotlin metadata */
+        private final NewServicesTabLandingPageResponse ColorUtils;
+
+        /* JADX WARN: 'super' call moved to the top of the method (can break code semantics) */
+        public Success(NewServicesTabLandingPageResponse newServicesTabLandingPageResponse) {
+            super(1, null);
+            Intrinsics.checkNotNullParameter(newServicesTabLandingPageResponse, "");
+            this.ColorUtils = newServicesTabLandingPageResponse;
+        }
+
+        public final String toString() {
+            int i = 2 % 2;
+            NewServicesTabLandingPageResponse newServicesTabLandingPageResponse = this.ColorUtils;
+            StringBuilder sb = new StringBuilder("Success(ColorUtils=");
+            sb.append(newServicesTabLandingPageResponse);
+            sb.append(")");
+            String string = sb.toString();
+            int i2 = ColorUtils + 17;
+            ColorUtilsCompanion = i2 % 128;
+            if (i2 % 2 == 0) {
+                int i3 = 53 / 0;
+            }
+            return string;
+        }
+
+        public final int hashCode() {
+            int i = 2 % 2;
+            int i2 = ColorUtils + 31;
+            ColorUtilsCompanion = i2 % 128;
+            int i3 = i2 % 2;
+            int iHashCode = this.ColorUtils.hashCode();
+            int i4 = ColorUtils + 97;
+            ColorUtilsCompanion = i4 % 128;
+            if (i4 % 2 != 0) {
+                return iHashCode;
+            }
+            Object obj = null;
+            obj.hashCode();
+            throw null;
+        }
+
+        public final NewServicesTabLandingPageResponse ColorUtils() {
+            int i = 2 % 2;
+            int i2 = ColorUtilsCompanion + 107;
+            ColorUtils = i2 % 128;
+            int i3 = i2 % 2;
+            NewServicesTabLandingPageResponse newServicesTabLandingPageResponse = this.ColorUtils;
+            if (i3 != 0) {
+                int i4 = 39 / 0;
+            }
+            return newServicesTabLandingPageResponse;
+        }
+
+        public final boolean equals(Object p0) {
+            int i = 2 % 2;
+            int i2 = ColorUtilsCompanion + 103;
+            int i3 = i2 % 128;
+            ColorUtils = i3;
+            int i4 = i2 % 2;
+            if (this == p0) {
+                return true;
+            }
+            if (!(p0 instanceof Success)) {
+                int i5 = i3 + 95;
+                ColorUtilsCompanion = i5 % 128;
+                return i5 % 2 == 0;
+            }
+            if (!Intrinsics.areEqual(this.ColorUtils, ((Success) p0).ColorUtils)) {
+                int i6 = ColorUtils + 79;
+                ColorUtilsCompanion = i6 % 128;
+                int i7 = i6 % 2;
+                return false;
+            }
+            int i8 = ColorUtils + 7;
+            ColorUtilsCompanion = i8 % 128;
+            if (i8 % 2 == 0) {
+                int i9 = 57 / 0;
+            }
+            return true;
+        }
+    }
+
+    @Metadata(d1 = {"\u0000$\n\u0002\u0018\u0002\n\u0002\u0018\u0002\n\u0002\u0010\u000e\n\u0002\b\u0004\n\u0002\u0010\u0000\n\u0002\u0010\u000b\n\u0002\b\u0002\n\u0002\u0010\b\n\u0002\b\b\b\u0086\b\u0018\u00002\u00020\u0001B\u0017\u0012\u0006\u0010\u0003\u001a\u00020\u0002\u0012\u0006\u0010\u0004\u001a\u00020\u0002¢\u0006\u0004\b\u0005\u0010\u0006J\u001a\u0010\t\u001a\u00020\b2\b\u0010\u0003\u001a\u0004\u0018\u00010\u0007HÖ\u0003¢\u0006\u0004\b\t\u0010\nJ\u0010\u0010\f\u001a\u00020\u000bHÖ\u0001¢\u0006\u0004\b\f\u0010\rJ\u0010\u0010\u000e\u001a\u00020\u0002HÖ\u0001¢\u0006\u0004\b\u000e\u0010\u000fR\u0017\u0010\u0013\u001a\u00020\u00028\u0007¢\u0006\f\n\u0004\b\u0010\u0010\u0011\u001a\u0004\b\u0012\u0010\u000fR\u001a\u0010\u0012\u001a\u00020\u00028\u0007X\u0087\u0004¢\u0006\f\n\u0004\b\u0012\u0010\u0011\u001a\u0004\b\u0010\u0010\u000f"}, d2 = {"Lbr/com/xpinc/stock/services/list/presentation/viewmodel/ScreenState$Error;", "Lbr/com/xpinc/stock/services/list/presentation/viewmodel/ScreenState;", "", "p0", "p1", "<init>", "(Ljava/lang/String;Ljava/lang/String;)V", "", "", "equals", "(Ljava/lang/Object;)Z", "", "hashCode", "()I", "toString", "()Ljava/lang/String;", "ColorUtils", "Ljava/lang/String;", "FlutterError", "IsEnabledMessage"}, k = 1, mv = {2, 0, 0}, xi = 48)
+    public static final /* data */ class Error extends ScreenState {
+        private static int IsEnabledMessage = 1;
+        private static int IsEnabledMessageCompanion;
+
+        /* JADX INFO: renamed from: ColorUtils, reason: from kotlin metadata */
+        private final String IsEnabledMessage;
+        private final String FlutterError;
+
+        /* JADX WARN: 'super' call moved to the top of the method (can break code semantics) */
+        public Error(String str, String str2) {
+            super(2, null);
+            Intrinsics.checkNotNullParameter(str, "");
+            Intrinsics.checkNotNullParameter(str2, "");
+            this.IsEnabledMessage = str;
+            this.FlutterError = str2;
+        }
+
+        public final String toString() {
+            int i = 2 % 2;
+            String str = this.IsEnabledMessage;
+            String str2 = this.FlutterError;
+            StringBuilder sb = new StringBuilder("Error(IsEnabledMessage=");
+            sb.append(str);
+            sb.append(", FlutterError=");
+            sb.append(str2);
+            sb.append(")");
+            String string = sb.toString();
+            int i2 = IsEnabledMessageCompanion + 9;
+            IsEnabledMessage = i2 % 128;
+            int i3 = i2 % 2;
+            return string;
+        }
+
+        public final int hashCode() {
+            int iHashCode;
+            String str;
+            int i = 2 % 2;
+            int i2 = IsEnabledMessageCompanion + 65;
+            IsEnabledMessage = i2 % 128;
+            if (i2 % 2 == 0) {
+                iHashCode = this.IsEnabledMessage.hashCode() / 30;
+                str = this.FlutterError;
+            } else {
+                iHashCode = this.IsEnabledMessage.hashCode() * 31;
+                str = this.FlutterError;
+            }
+            int iHashCode2 = iHashCode + str.hashCode();
+            int i3 = IsEnabledMessage + 87;
+            IsEnabledMessageCompanion = i3 % 128;
+            int i4 = i3 % 2;
+            return iHashCode2;
+        }
+
+        public final String FlutterError() {
+            int i = 2 % 2;
+            int i2 = IsEnabledMessageCompanion;
+            int i3 = i2 + 31;
+            IsEnabledMessage = i3 % 128;
+            if (i3 % 2 == 0) {
+                throw null;
+            }
+            String str = this.IsEnabledMessage;
+            int i4 = i2 + 27;
+            IsEnabledMessage = i4 % 128;
+            if (i4 % 2 != 0) {
+                return str;
+            }
+            throw null;
+        }
+
+        public final String ColorUtils() {
+            int i = 2 % 2;
+            int i2 = IsEnabledMessage + 109;
+            int i3 = i2 % 128;
+            IsEnabledMessageCompanion = i3;
+            int i4 = i2 % 2;
+            String str = this.FlutterError;
+            int i5 = i3 + 39;
+            IsEnabledMessage = i5 % 128;
+            if (i5 % 2 != 0) {
+                return str;
+            }
+            Object obj = null;
+            obj.hashCode();
+            throw null;
+        }
+
+        public final boolean equals(Object p0) {
+            int i = 2 % 2;
+            int i2 = IsEnabledMessageCompanion + 103;
+            int i3 = i2 % 128;
+            IsEnabledMessage = i3;
+            int i4 = i2 % 2;
+            if (this == p0) {
+                int i5 = i3 + 33;
+                IsEnabledMessageCompanion = i5 % 128;
+                int i6 = i5 % 2;
+                return true;
+            }
+            if (!(p0 instanceof Error)) {
+                return false;
+            }
+            Error error = (Error) p0;
+            if (!Intrinsics.areEqual(this.IsEnabledMessage, error.IsEnabledMessage)) {
+                return false;
+            }
+            if (Intrinsics.areEqual(this.FlutterError, error.FlutterError)) {
+                return true;
+            }
+            int i7 = IsEnabledMessage + 55;
+            IsEnabledMessageCompanion = i7 % 128;
+            int i8 = i7 % 2;
+            return false;
+        }
+    }
+
+    @Metadata(d1 = {"\u0000\f\n\u0002\u0018\u0002\n\u0002\u0010\u0000\n\u0002\b\u0002\b\u0086\u0003\u0018\u00002\u00020\u0001B\t\b\u0002¢\u0006\u0004\b\u0002\u0010\u0003"}, d2 = {"Lbr/com/xpinc/stock/services/list/presentation/viewmodel/ScreenState$Companion;", "", "<init>", "()V"}, k = 1, mv = {2, 0, 0}, xi = 48)
+    public static final class Companion {
+        private Companion() {
+        }
+
+        public /* synthetic */ Companion(DefaultConstructorMarker defaultConstructorMarker) {
+            this();
+        }
+    }
+
+    public final int IsEnabledMessageCompanion() {
+        int i = 2 % 2;
+        int i2 = FlutterError + 71;
+        IsEnabledMessage = i2 % 128;
+        int i3 = i2 % 2;
+        int i4 = this.ColorUtilsCompanion;
+        if (i3 == 0) {
+            int i5 = 33 / 0;
+        }
+        return i4;
+    }
+
+    public /* synthetic */ ScreenState(int i, DefaultConstructorMarker defaultConstructorMarker) {
+        this(i);
+    }
+
+    static {
+        int i = ColorUtilsCompanion + 57;
+        ColorUtils = i % 128;
+        if (i % 2 != 0) {
+            throw null;
+        }
+    }
+}

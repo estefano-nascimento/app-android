@@ -1,0 +1,128 @@
+syntax = "proto3";
+package rico.com.br.library.model;
+
+option java_package = "rico.com.br.library.model";
+
+message QuoteEntity {
+    string Stock = 1;
+
+    oneof LastPrice {
+        double LastPriceReal = 2;
+    }
+
+    oneof LastQty {
+        int64 LastQtyReal = 3;
+    }
+
+    oneof NetChange {
+        double NetChangeReal = 4;
+    }
+
+    oneof TickDirection {
+        fixed32 TickDirectionReal = 5;
+    }
+
+    oneof TradeTime {
+        sfixed64 TradeTimeReal = 6;
+    }
+
+    oneof BestBuyQty {
+        double BestBuyQtyReal = 7;
+    }
+
+    oneof BestBuyPrice {
+        double BestBuyPriceReal = 8;
+    }
+
+    oneof BestSellQty {
+        double BestSellQtyReal = 9;
+    }
+
+    oneof BestSellPrice {
+        double BestSellPriceReal = 10;
+    }
+
+    oneof FinancialVolume {
+        double FinancialVolumeReal = 12;
+    }
+
+    oneof NumberOfTrades {
+        double NumberOfTradesReal = 13;
+    }
+
+    oneof Status {
+        fixed32 StatusReal = 14;
+    }
+
+    oneof TheoreticalOpeningPrice {
+        double TheoreticalOpeningPriceReal = 15;
+    }
+
+    oneof TheoreticalOpeningQty {
+        double TheoreticalOpeningQtyReal = 16;
+    }
+
+    oneof TradeDate {
+        fixed64 TradeDateReal = 17;
+    }
+
+    oneof PreviousClosing {
+        double PreviousClosingReal = 18;
+    }
+
+    oneof Opening {
+        double OpeningReal = 19;
+    }
+
+    oneof Low {
+        double LowReal = 20;
+    }
+
+    oneof VWAP {
+        double VWAPReal = 21;
+    }
+
+    oneof High {
+        double HighReal = 22;
+    }
+
+    oneof Closing {
+        double ClosingReal = 24;
+    }
+
+    oneof Description {
+        string DescriptionReal = 25;
+    }
+
+    oneof OptionMaturityDate {
+        fixed64 OptionMaturityDateReal = 27;
+    }
+
+    oneof UpdatedFields {
+        fixed64 UpdatedFieldsReal = 28;
+    }
+
+    oneof TradSesOpenTime {
+        sfixed64 TradSesOpenTimeReal = 31;
+    }
+
+    oneof TradeDateTimeUnix {
+        double TradeDateTimeUnixReal = 32;
+    }
+
+    oneof TradSesOpenTimeUnix {
+        double TradSesOpenTimeUnixReal = 33;
+    }
+
+    oneof TradeTimeUnix {
+        fixed64 TradeTimeUnixReal = 36;
+    }
+
+    oneof OptionMaturityDateUnix {
+        fixed64 OptionMaturityDateUnixReal = 38;
+    }
+
+    oneof TradeSesOpenTimeUnix {
+        fixed64 TradeSesOpenTimeUnixReal = 39;
+    }
+}

@@ -1,0 +1,47 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto"
+    layout_width="-1"
+    layout_height="-2"
+    foreground="?android:attr/selectableItemBackground"
+    paddingStart="@dimen/margin_24"
+    paddingEnd="@dimen/margin_24">
+    <TextView
+        textColor="@color/deprecated_gray_5"
+        id="@+id/textViewApprovalsItemHeader"
+        visibility="0"
+        layout_width="0dp"
+        layout_height="-2"
+        layout_marginTop="@dimen/margin_24"
+        layout_marginEnd="@dimen/margin_8"
+        NOT_FOUND_0xe="@+id/iconArrow"
+        NOT_FOUND_0xf="0"
+        NOT_FOUND_0x11="0"
+        style="@style/XPTextAppearance.H5"/>
+    <TextView
+        id="@+id/textViewApprovalsItemTitle"
+        layout_width="0dp"
+        layout_height="-2"
+        layout_marginBottom="@dimen/margin_24"
+        layout_marginEnd="@dimen/margin_8"
+        NOT_FOUND_0xc="0"
+        NOT_FOUND_0xe="@+id/iconArrow"
+        NOT_FOUND_0xf="0"
+        NOT_FOUND_0x10="@+id/textViewApprovalsItemHeader"
+        style="@style/XPTextAppearance.H4"/>
+    <View
+        background="@color/deprecated_gray_11"
+        layout_width="-1"
+        layout_height="1dp"
+        NOT_FOUND_0xc="0"
+        NOT_FOUND_0xd="0"
+        NOT_FOUND_0xf="0"/>
+    <ImageView
+        id="@+id/iconArrow"
+        layout_width="24dp"
+        layout_height="-2"
+        NOT_FOUND_0xc="0"
+        NOT_FOUND_0xd="0"
+        NOT_FOUND_0x11="0"
+        NOT_FOUND_0x12="0.49"
+        NOT_FOUND_0x13="@drawable/ic_arrow_right_grey"/>
+</androidx.constraintlayout.widget.ConstraintLayout>

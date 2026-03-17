@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="utf-8"?>
+<layer-list xmlns:android="http://schemas.android.com/apk/res/android">
+    <item
+        id="@android:id/background"
+        drawable="0x7f080070"/>
+    <item id="@android:id/secondaryProgress">
+        <scale android:scaleWidth="100%">
+            <selector>
+                <item state_enabled="false">
+                    <color color="@android:color/transparent"/>
+                </item>
+                <item drawable="0x7f08006f"/>
+            </selector>
+        </scale>
+    </item>
+    <item id="@android:id/progress">
+        <scale android:scaleWidth="100%">
+            <selector>
+                <item state_enabled="false">
+                    <color color="@android:color/transparent"/>
+                </item>
+                <item drawable="0x7f08006f"/>
+            </selector>
+        </scale>
+    </item>
+</layer-list>

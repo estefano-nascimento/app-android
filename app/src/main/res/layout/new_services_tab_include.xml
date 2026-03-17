@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    orientation="1"
+    id="@+id/shimmer"
+    paddingLeft="?attr/soma_spacing_inline_xs"
+    paddingRight="?attr/soma_spacing_inline_xs"
+    layout_width="-1"
+    layout_height="-1"
+    paddingHorizontal="?attr/soma_spacing_inline_xs">
+    <com.xpinc.soma.cards.SomaCardRecommendation
+        id="@+id/cardRecommendationShimmer"
+        layout_width="-1"
+        layout_height="-2"
+        layout_marginTop="?attr/soma_spacing_inline_sm"
+        backgroundTint="?attr/productSectionBackground"/>
+    <com.xpinc.soma.cards.SomaCardRecommendation
+        id="@+id/cardRecommendationShimmerSecond"
+        layout_width="-1"
+        layout_height="-2"
+        layout_marginTop="?attr/soma_spacing_inline_sm"
+        backgroundTint="?attr/productSectionBackground"/>
+</LinearLayout>

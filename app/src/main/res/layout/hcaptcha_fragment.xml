@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    layout_width="-1"
+    layout_height="-1">
+    <WebView
+        id="@+id/webView"
+        layout_width="-1"
+        layout_height="-1"/>
+    <LinearLayout
+        gravity="0x11"
+        orientation="1"
+        id="@+id/loadingContainer"
+        background="@android:color/white"
+        padding="20dp"
+        layout_width="-2"
+        layout_height="-2"
+        layout_centerInParent="true">
+        <ImageView
+            layout_width="150dp"
+            layout_height="-2"
+            src="0x7f080395"
+            adjustViewBounds="true"
+            contentDescription="@string/logo_description"/>
+        <ProgressBar
+            layout_gravity="0x11"
+            paddingTop="20dp"
+            paddingBottom="20dp"
+            layout_width="-2"
+            layout_height="-2"
+            indeterminate="true"/>
+        <TextView
+            layout_gravity="0x11"
+            layout_width="-2"
+            layout_height="-2"
+            text="@string/loading_text"/>
+    </LinearLayout>
+</RelativeLayout>

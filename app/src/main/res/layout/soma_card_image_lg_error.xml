@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.cardview.widget.CardView xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto"
+    id="@+id/container"
+    layout_width="@dimen/soma_card_image_lg_width"
+    layout_height="@dimen/soma_card_image_lg_height"
+    style="@style/Soma.Card">
+    <androidx.constraintlayout.widget.ConstraintLayout
+        layout_gravity="0x11"
+        layout_width="-1"
+        layout_height="-2">
+        <ImageView
+            layout_gravity="0x11"
+            id="@+id/icon"
+            layout_width="-2"
+            layout_height="-2"
+            src="@drawable/ic_md_refresh_cw"
+            contentDescription="@string/soma_border_style_default"
+            NOT_FOUND_0xa="0"
+            NOT_FOUND_0xb="0"
+            NOT_FOUND_0xd="0"
+            NOT_FOUND_0xe="?attr/colorAccent"/>
+        <com.xpinc.soma.typography.SomaTextView
+            textColor="?attr/soma_color_neutral_light_pure"
+            gravity="0x11"
+            id="@+id/text"
+            layout_width="0dp"
+            layout_height="-2"
+            layout_marginTop="?attr/soma_spacing_stack_xs"
+            text="@string/soma_card_error_default"
+            NOT_FOUND_0xa="0"
+            NOT_FOUND_0xb="0"
+            NOT_FOUND_0xc="@+id/icon"
+            style="@style/Soma.Caption"/>
+    </androidx.constraintlayout.widget.ConstraintLayout>
+</androidx.cardview.widget.CardView>

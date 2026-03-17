@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    id="@+id/tp_progress_container"
+    background="?attr/backgroundColor"
+    padding="24dp"
+    layout_width="-1"
+    layout_height="-1">
+    <ImageView
+        id="@+id/tp_progress"
+        layout_width="100dp"
+        layout_height="100dp"
+        src="@drawable/tp_issuer_progress_animated"
+        scaleType="fitStart"
+        layout_centerHorizontal="true"
+        layout_centerVertical="true"/>
+</RelativeLayout>

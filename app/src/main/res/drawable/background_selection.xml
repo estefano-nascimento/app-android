@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<selector xmlns:android="http://schemas.android.com/apk/res/android">
+    <item
+        state_selected="true"
+        drawable="@drawable/background_shape_radius_color_accent"/>
+    <item
+        state_selected="false"
+        drawable="@drawable/background_shape_radius_color_control"/>
+</selector>

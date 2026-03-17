@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.facebook.shimmer.ShimmerFrameLayout xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto"
+    layout_width="-2"
+    layout_height="-2">
+    <androidx.cardview.widget.CardView
+        orientation="1"
+        layout_width="?attr/somaCellTagTextWidthSkeleton"
+        layout_height="?attr/somaCellTagTextHeightSkeleton"
+        NOT_FOUND_0x3="?attr/somaCellTagBackgroundColorSkeleton"
+        NOT_FOUND_0x4="?attr/somaCellTagBackgroundRadiusSkeleton"
+        NOT_FOUND_0x5="0dp"
+        style="@style/Base.CardView"/>
+</com.facebook.shimmer.ShimmerFrameLayout>

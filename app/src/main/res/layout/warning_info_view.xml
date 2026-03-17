@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto"
+    tag="layout/warning_info_view_0"
+    layout_width="-1"
+    layout_height="-2">
+    <ImageView
+        id="@+id/warningIcon"
+        layout_width="18dp"
+        layout_height="18dp"
+        layout_alignTop="@+id/textViewWarningMessage"
+        layout_alignBottom="@+id/textViewWarningMessage"
+        layout_alignParentEnd="true"
+        NOT_FOUND_0x9="0"
+        NOT_FOUND_0xa="0"
+        NOT_FOUND_0xd="0"
+        NOT_FOUND_0xe="@drawable/ic_lg_alert_circle"
+        NOT_FOUND_0xf="?attr/soma_color_feedback_error"/>
+    <com.xpinc.soma.typography.SomaTextView
+        textColor="?attr/soma_color_feedback_error"
+        id="@+id/textViewWarningMessage"
+        layout_width="-1"
+        layout_height="-2"
+        layout_marginEnd="?attr/soma_spacing_inline_xxxs"
+        NOT_FOUND_0x9="0"
+        NOT_FOUND_0xb="@+id/warningIcon"
+        NOT_FOUND_0xc="0"
+        NOT_FOUND_0xd="0"
+        style="@style/Soma.Caption"/>
+</androidx.constraintlayout.widget.ConstraintLayout>

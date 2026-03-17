@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<layer-list xmlns:android="http://schemas.android.com/apk/res/android">
+    <item id="@android:id/background">
+        <shape shape="0">
+            <solid color="@color/soma_color_neutral_light_pure"/>
+            <corners radius="@dimen/soma_border_radius_small"/>
+        </shape>
+    </item>
+    <item id="@android:id/progress">
+        <scale android:scaleWidth="100%">
+            <shape shape="0">
+                <solid color="@color/soma_color_neutral_light_pure"/>
+                <corners radius="@dimen/soma_border_radius_small"/>
+            </shape>
+        </scale>
+    </item>
+</layer-list>

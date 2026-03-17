@@ -1,0 +1,12 @@
+syntax = "proto3";
+package rico.com.br.library.model;
+
+option java_package = "rico.com.br.library.model";
+
+message InformationEntity {
+    string UserName = 1;
+    repeated bytes Photo = 2;
+    string TradingUser = 3;
+    int32 UserType = 4;
+    string UserLogin = 5;
+}

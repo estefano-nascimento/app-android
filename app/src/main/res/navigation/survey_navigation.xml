@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<navigation xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto"
+    id="@+id/nav_survey"
+    NOT_FOUND_0x9="@+id/survey_question">
+    <fragment
+        label="SurveyQuestionFragment"
+        name="br.com.xpinc.stock.services.survey.presentation.view.SurveyQuestionFragment"
+        id="@+id/survey_question">
+        <action
+            id="@+id/action_question"
+            NOT_FOUND_0x3="@+id/survey_question"
+            NOT_FOUND_0x4="@anim/enter_from_right"
+            NOT_FOUND_0x5="@anim/exit_to_left"
+            NOT_FOUND_0x6="@anim/enter_from_left"
+            NOT_FOUND_0x7="@anim/exit_to_right"
+            NOT_FOUND_0x8="false"/>
+    </fragment>
+</navigation>

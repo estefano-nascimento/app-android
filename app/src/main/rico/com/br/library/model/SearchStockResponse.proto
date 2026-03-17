@@ -1,0 +1,12 @@
+syntax = "proto3";
+package rico.com.br.library.model;
+
+option java_package = "rico.com.br.library.model";
+
+import "rico/com/br/library/model/StockSummary.proto";
+
+message SearchStockResponse {
+    repeated StockSummary Stocks = 1;
+    int32 CurrentPage = 2;
+    int32 NumberOfPages = 3;
+}

@@ -1,0 +1,14 @@
+syntax = "proto3";
+package rico.com.br.library.model;
+
+option java_package = "rico.com.br.library.model";
+import "rico/com/br/library/model/HistoricalByPeriodEntity.proto";
+
+message ListOrdersRequest {
+    int64 ClientCode = 1;
+    fixed32 OrderTicketEnums = 2;
+    string SenderModule = 3;
+    HistoricalByPeriodEntity SearchParameters = 4;
+    string ComponentId = 5;
+}
+

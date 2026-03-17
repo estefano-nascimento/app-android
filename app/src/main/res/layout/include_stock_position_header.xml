@@ -1,0 +1,46 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto"
+    tag="layout/include_stock_position_header_0"
+    layout_width="-1"
+    layout_height="-2">
+    <br.com.xpinc.stock.widget.xpviewcomponents.XPSimpleFilter
+        id="@+id/filterMode"
+        tag="binding_1"
+        paddingBottom="?attr/soma_spacing_inline_xxxs"
+        layout_width="-2"
+        layout_height="-2"
+        NOT_FOUND_0xb="@+id/custom"
+        NOT_FOUND_0xd="1"
+        NOT_FOUND_0xf="0"
+        NOT_FOUND_0x10="0"/>
+    <ImageView
+        id="@+id/custom"
+        tag="binding_2"
+        layout_width="-2"
+        layout_height="-2"
+        scaleType="fitEnd"
+        tint="?attr/colorPrimaryLight"
+        contentDescription="@string/stock_management_edit_custom_list_cd"
+        layout_marginEnd="?attr/soma_spacing_inline_xxs"
+        NOT_FOUND_0x9="@+id/filterMode"
+        NOT_FOUND_0xb="@+id/faq"
+        NOT_FOUND_0xe="@+id/filterMode"
+        NOT_FOUND_0x10="@+id/filterMode"
+        NOT_FOUND_0x11="1"
+        NOT_FOUND_0x12="@drawable/ic_md_edit"/>
+    <ImageView
+        id="@+id/faq"
+        tag="binding_3"
+        layout_width="?attr/soma_spacing_inline_xl"
+        layout_height="?attr/soma_spacing_inline_xl"
+        scaleType="fitEnd"
+        tint="?attr/colorPrimaryLight"
+        contentDescription="@string/stock_management_open_faq_cd"
+        layout_marginEnd="?attr/soma_spacing_inline_sm"
+        NOT_FOUND_0x9="@+id/custom"
+        NOT_FOUND_0xa="0"
+        NOT_FOUND_0xc="1"
+        NOT_FOUND_0xf="0"
+        NOT_FOUND_0x10="@+id/custom"
+        NOT_FOUND_0x12="@drawable/ic_md_help_circle"/>
+</androidx.constraintlayout.widget.ConstraintLayout>

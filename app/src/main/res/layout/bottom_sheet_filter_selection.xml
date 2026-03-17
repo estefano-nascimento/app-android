@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto"
+    gravity="0x1"
+    orientation="1"
+    tag="layout/bottom_sheet_filter_selection_0"
+    layout_width="-1"
+    layout_height="-2">
+    <ImageView
+        layout_gravity="0x11"
+        layout_width="-1"
+        layout_height="-2"
+        layout_marginTop="?attr/soma_spacing_inline_xs"
+        NOT_FOUND_0xd="@drawable/ic_handle"/>
+    <com.xpinc.soma.typography.SomaTextView
+        id="@+id/somaTextViewTitle"
+        layout_width="-1"
+        layout_height="-2"
+        layout_marginTop="?attr/soma_spacing_inline_md"
+        layout_marginStart="?attr/soma_spacing_inline_xs"
+        style="@style/Soma.Heading3"/>
+    <RadioGroup
+        id="@+id/radioGroup"
+        layout_width="-1"
+        layout_height="-2"
+        layout_marginLeft="?attr/soma_spacing_inline_xs"
+        layout_marginTop="?attr/soma_spacing_inline_xs"
+        layout_marginRight="?attr/soma_spacing_inline_xs"
+        layout_marginHorizontal="?attr/soma_spacing_inline_xs"/>
+    <com.xpinc.soma.buttons.SomaButton
+        id="@+id/somaButtonFilter"
+        layout_width="-1"
+        layout_height="-2"
+        layout_marginTop="?attr/soma_spacing_inline_md"
+        text="@string/filter"
+        style="@style/Soma.Button.Primary.Blocked.MD"/>
+</LinearLayout>

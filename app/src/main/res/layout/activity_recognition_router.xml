@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto"
+    tag="layout/activity_recognition_router_0"
+    background="?attr/soma_color_neutral_light_pure"
+    layout_width="-1"
+    layout_height="-1">
+    <com.xpinc.soma.toolbar.SomaToolbar
+        id="@+id/toolbar"
+        layout_width="-1"
+        layout_height="-2"
+        NOT_FOUND_0x9="0"
+        NOT_FOUND_0xa="0"
+        NOT_FOUND_0xc="0"
+        style="@style/Soma.Toolbar"/>
+    <br.com.xpinc.mobile.soma.feedbackmessage.SomaXpFeedbackMessageView
+        id="@+id/feedbackmessageLoading"
+        layout_width="-1"
+        layout_height="-2"
+        layout_marginTop="?attr/soma_spacing_inline_md"
+        NOT_FOUND_0x6="4"
+        NOT_FOUND_0x7="@string/loading_info"
+        NOT_FOUND_0x8="@string/loading_heading"
+        NOT_FOUND_0xb="@+id/toolbar"
+        style="@style/SomaXp.FeedbackMessage"/>
+</androidx.constraintlayout.widget.ConstraintLayout>

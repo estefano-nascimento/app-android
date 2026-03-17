@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.facebook.shimmer.ShimmerFrameLayout xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto"
+    layout_width="-1"
+    layout_height="-2"
+    NOT_FOUND_0xc="@dimen/soma_skeleton_shimmer_alpha">
+    <LinearLayout
+        theme="?attr/somaXpCardAlertTheme"
+        gravity="0x11"
+        orientation="1"
+        id="@+id/root"
+        background="@drawable/bg_banner"
+        layout_width="-1"
+        layout_height="-2">
+        <androidx.appcompat.widget.AppCompatImageView
+            id="@+id/imageViewIcon"
+            layout_width="-2"
+            layout_height="@dimen/info_logo_height"
+            layout_marginTop="?attr/soma_spacing_stack_sm"
+            layout_marginBottom="?attr/soma_spacing_stack_xs"
+            src="@drawable/soma_skeleton_circle"/>
+        <com.xpinc.soma.typography.SomaTextView
+            id="@+id/textViewTitle"
+            background="@drawable/soma_skeleton_text"
+            layout_width="-2"
+            layout_height="-2"
+            layout_marginBottom="?attr/soma_spacing_stack_xs"
+            style="@style/Soma.Heading4"/>
+        <com.xpinc.soma.typography.SomaTextView
+            gravity="0x11"
+            id="@+id/textViewsubTitle"
+            background="@drawable/soma_skeleton_text"
+            layout_width="-1"
+            layout_height="-2"
+            layout_marginBottom="?attr/soma_spacing_stack_xs"
+            layout_marginStart="?attr/soma_spacing_stack_xs"
+            layout_marginEnd="?attr/soma_spacing_stack_xs"
+            style="@style/Soma.Caption"/>
+    </LinearLayout>
+</com.facebook.shimmer.ShimmerFrameLayout>

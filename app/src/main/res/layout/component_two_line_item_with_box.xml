@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto"
+    layout_width="-1"
+    layout_height="-2">
+    <TextView
+        textColor="?android:attr/textColorSecondary"
+        ellipsize="3"
+        id="@+id/title"
+        layout_width="-2"
+        layout_height="-2"
+        layout_marginTop="@dimen/margin_16"
+        maxLines="1"
+        NOT_FOUND_0xe="@+id/description"
+        NOT_FOUND_0x10="0"
+        NOT_FOUND_0x12="0"
+        style="@style/XPTextAppearance.H5"/>
+    <EditText
+        textColor="?android:attr/textColorSecondary"
+        ellipsize="3"
+        id="@+id/description"
+        background="?attr/colorControlNormal"
+        paddingTop="@dimen/margin_8"
+        paddingBottom="@dimen/margin_8"
+        layout_width="0dp"
+        layout_height="-2"
+        layout_marginTop="@dimen/margin_8"
+        maxLines="1"
+        inputType="0x2"
+        paddingStart="@dimen/margin_16"
+        paddingEnd="@dimen/margin_16"
+        NOT_FOUND_0xd="0"
+        NOT_FOUND_0xf="0"
+        NOT_FOUND_0x10="0"
+        NOT_FOUND_0x11="@+id/title"
+        style="@style/XPTextAppearance.H4"/>
+</androidx.constraintlayout.widget.ConstraintLayout>

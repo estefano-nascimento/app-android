@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.cardview.widget.CardView xmlns:android="http://schemas.android.com/apk/res/android"
+    layout_width="-1"
+    layout_height="-2">
+    <androidx.recyclerview.widget.RecyclerView
+        id="@+id/listViewPopupWindowCustomerList"
+        layout_width="-1"
+        layout_height="-1"/>
+</androidx.cardview.widget.CardView>

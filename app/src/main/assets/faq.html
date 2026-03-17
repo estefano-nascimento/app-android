@@ -1,0 +1,641 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="utf-8" />
+    <title></title>
+    <link href="https://fonts.googleapis.com/css?family=Roboto:300,400,700" rel="stylesheet">
+    <style>
+      * {
+        font-family: 'Roboto', sans-serif;
+        margin: 0;
+        padding: 0;
+        box-sizing: border-box;
+        color: rgb(24, 25, 26);
+        -webkit-font-smoothing: antialiased;
+	      -moz-osx-font-smoothing: grayscale;
+	      font-smoothing: antialiased;
+      }
+
+      h2 {
+        font-size: 24px;
+        line-height: 40px;
+        font-weight: 300;
+        margin-bottom: 24px;
+      }
+
+      h4,
+      p,
+      li {
+        font-size: 16px;
+        line-height: 24px;
+      }
+
+      h4 {
+        margin-bottom: 8px;
+      }
+
+      p {
+        margin-bottom: 24px;
+      }
+
+      p:last-child {
+        margin-bottom: 0;
+      }
+
+      ul,
+      ol {
+        padding-left: 20px;
+        margin-bottom: 24px;
+      }
+
+      ul {
+        list-style: square;
+      }
+
+      li {
+        margin-bottom: 16px;
+      }
+
+      li.no-bullet {
+        list-style: none;
+      }
+
+      li.more-space {
+        margin-bottom: 40px;
+      }
+
+      li:last-child {
+        margin-bottom: 0;
+      }
+
+      span {
+        font-size: 14px;
+        line-height: 20px;
+        color: #999;
+      }
+
+      a {
+        text-decoration: none;
+        position: relative;
+        padding-bottom: 4px;
+      }
+
+      a::after {
+        content: '';
+        width: 100%;
+        height: 2px;
+        display: block;
+        position: absolute;
+        left: 0;
+        bottom: 0;
+        background-color: rgb(255, 199, 9);
+      }
+
+      #content {
+        padding: 40px 44px;
+      }
+    </style>
+</head>
+
+<body>
+<div id="content"></div>
+
+<script>
+      var categories = [
+        {
+          categoryId: 1,
+          name: 'Conta XP',
+          questions: [
+            {
+              questionId: 1,
+              name: 'Existe algum custo em manter a conta na XP?',
+              answer: {
+                html: function() {
+                  return '<p>A XP Investimentos não cobra taxa de manutenção, independente se o cliente possui ou não aplicações na corretora</p>';
+                }
+              }
+            },
+            {
+              questionId: 2,
+              name: 'Existe custo para abertura de conta?',
+              answer: {
+                html: function() {
+                  return '<p>Não! A abertura de conta na XP Investimentos é gratuita.</p>';
+                }
+              }
+            },
+            {
+              questionId: 3,
+              name: 'Como alterar/atualizar meus dados cadastrais em minha Conta XP?',
+              answer: {
+                html: function() {
+                  html = '';
+                  html += '<p>Você poderá solicitar a alteração/atualização diretamente de seu Portal XP. Para isso, siga os passos abaixo:</p>';
+                  html += '<ol><li>Na área logada do site clique em seu nome, localizado no canto superiordireito da página;</li>'
+                  html += '<li>Em seguida, selecione a opção “Dados Cadastrais”.</li>';
+                  html += '<li>No menu superior Selecione a aba com a alteração desejada (E-mail, telefone, endereço,...) e siga o passo a passo.</li></ol>';
+                  html += '<p>Ao selecionar a informação que deseja alterar/atualizar, basta seguir os passos descritos no próprio site e enviar a sua solicitação</p>';
+
+                  return html;
+                }
+              }
+            },
+            {
+              questionId: 4,
+              name: 'Como realizar uma transferência financeira para minha Conta XP?',
+              answer: {
+                html: function() {
+                  html = '';
+                  html += '<p>A transferência financeira para sua Conta XP deve ser realizada via TED com os dados abaixo:</p>';
+                  html += '<p>Banco: 102</p>';
+                  html += '<p>Agência: 0001</p>';
+                  html += '<p>Conta Corrente: será o seu código de Conta XP (login) utilizando o último número como o dígito da conta. Exemplo: código de cliente XP: 123456. Conta Corrente: 12345-6.</p>';
+                  html += '<p>Favorecido: o seu nome</p>';
+                  html += '<p>CPF/CNPJ do Favorecido: o seu CPF</p>';
+                  html += '<p>ISPB, se necessário: 2332886</p>';
+                  html += '<p>Lembramos que TODA transferência de recursos para a sua conta XP deverá partir, necessariamente, de uma conta bancária registrada no mesmo CPF do titular da conta XP</p>';
+
+                  return html;
+                }
+              }
+            },
+            {
+              questionId: 5,
+              name: 'Como cadastrar uma conta bancária conjunta na XP Investimentos?',
+              answer: {
+                html: function() {
+                  html = '';
+                  html += '<p>É possível realizar transferências financeiras apenas da conta bancária do titular da conta XP. Caso a conta for conjunta, é necessário cadastra-la de tal forma.</p>';
+                  html += '<p>Para isso, siga os passos abaixo:</p>';
+                  html += '<ol><li>Encaminhe um e-mail pelo seu Portal de Cliente XP, acessando: Atendimento > Enviar e-mail > Solicitação > Dados Bancários;</li>';
+                  html += '<li>No corpo do e-mail informe sua agência, conta e banco;</li>';
+                  html += '<li>Anexe um comprovante que sua conta bancária é conjunta. São aceitos: foto dos cartões, foto do talão de cheque ou declaração de seu banco.</li></ol>';
+                  html += '<p>O prazo para alteração é de 1 dia útil.</p>';
+                  html += '<p>[ ! ] Caso ambos correntistas sejam clientes XP, o sistema irá optar pelo CPF que está enviando o valor e não somente pelo titular da conta.</p>';
+
+                  return html;
+                }
+              }
+            },
+            {
+              questionId: 6,
+              name: 'Como efetuar uma retirada financeira?',
+              answer: {
+                html: function() {
+                  var html = '';
+                  html += '<p>É possível solicitar a retirada do saldo disponível em sua Conta XP para a sua conta bancária diretamente via Portal XP ou app Minha Carteira. Pelo app, siga os passos abaixo: </p>';
+                  html += '<ol><li>Entre no app Minha Carteira;</li>';
+                  html += '<li>Selecione o menu "...";</li>';
+                  html += '<li>Selecione “Extrato”;</li>';
+                  html += '<li>Clique em “Fazer transferência”;</li>';
+                  html += '<li>Insira o valor escolhido para a retirada;</li>';
+                  html += '<li>Selecione "Transferência"</li></ol>';
+                  html += '<p>A TED de retirada não é automática!</p>';
+                  html += '<p>As retiradas são processadas em dias úteis de hora em hora a partir das 11hrs. Para solicitações feitas após às 17h o processamento ocorre no dia útil seguinte.</p>';
+                  html += '<p>[!] Caso selecione a opção "Agendar Retirada", necessariamente deverá escolher uma data futura.</p>';
+
+                  return html;
+                }
+              }
+            },
+            {
+              questionId: 7,
+              name: 'Como funciona a Assessoria de Investimentos XP?',
+              answer: {
+                html: function() {
+                  var html = '';
+                  html += '<p>A XP possui 4 modalides de assessoria, baseadas no Investimento do cliente:</p>';
+                  html += '<h4>Atendimento Digital – até R$50 mil em investimentos</h4>';
+                  html += '<p>A porta de entrada para uma nova relação com os seus investimentos. No atendimento digital, você tem acesso à nossa plataforma completa de produtos financeiros e pode acompanhar seus investimentos por meio do site ou aplicativo, com todo o suporte da Central de Atendimento XP.</p>';
+                  html == '<h4>Assessoria on Demand – entre R$50 e R$300 mil em investimentos</h4>';
+                  html += '<p>O melhor da experiência XP em um formato ágil e dinâmico. Você conta com o suporte passivo de nossa equipe de assessoria para compreender seus objetivos e montar uma carteira de investimentos inicial. Depois, sempre que precisar, você terá à disposição um canal direto para tirar dúvidas e solicitar informações, além do suporte da Central de Atendimento XP.</p>';
+                  html += '<h4>Assessoria Exclusiva – a partir de R$300 mil em investimentos</h4>';
+                  html += '<p>Relacionamento próximo, acompanhamento individual e carteira de investimentos personalizada. Se você busca proximidade e acompanhamento constante, aqui você conta com um assessor exclusivo que compreende seus objetivos, indica os produtos mais adequados e monitora seus investimentos de maneira recorrente.</p>';
+                  html += '<h4>Assessoria Private – a partir de R$5 milhões em investimentos</h4>';
+                  html += '<p>Equipe altamente especializada e soluções patrimoniais únicas. Conte com o acompanhamento de uma equipe com anos de experiência realizando gestão de patrimônios através de fundos exclusivos, carteiras administradas e planejamento sucessório.</p>';
+                  html += '<p>Ainda, a XP Investimentos conta com mais de 660 Escritórios de Assessoria credenciados à corretora. Para contatar um deles, <a href="https://www.xpi.com.br/sobre-a-xp/encontre-um-escritorio/default.aspx">clique aqui</a>.</p>';
+
+                  return html;
+                }
+              }
+            },
+            {
+              questionId: 8,
+              name: 'Minha conta está insolvente, o que eu faço?',
+              answer: {
+                html: function() {
+                  return '<p>Para regularizar sua conta será necessário realizar o resgate de um investimento ou enviar um TED com o valor suficiente para cobrir o saldo devedor de sua conta XP. Após a regularização do saldo, por favor entre em contato com seu assessor de investimentos para atualização de sua conta na bolsa.</p>';
+                }
+              }
+            },
+            {
+              questionId: 9,
+              name: 'Qual a multa cobrada sobre saldo devedor?',
+              answer: {
+                html: function() {
+                  var html = '';
+                  html += '<p>O cliente que ao final do dia estiver com o saldo negativo em conta corrente será penalizado com a cobrança da multa sobre o saldo devedor, no dia útil subsequente. Independente se houver a provisão de entrada de capital.</p>';
+                  html += '<p>A cobrança da multa sobre saldo devedor ocorre da seguinte maneira:</p>';
+                  html += '<ul><li>Saldo de R$ -0,01 a R$ 200,00 - ISENTO;</li>';
+                  html += '<li>Saldo de - R$ 200,01 a R$ 999,99 - Multa fixa de R$ 9,90;</li>';
+                  html += '<li>Saldo devedor maior que R$ 1.000,00 - Multa de 1% ao dia.</li></ul>';
+
+                  return html;
+                }
+              }
+            }
+          ]
+        },
+        {
+          categoryId: 2,
+          name: 'Transferência de Custódia',
+          questions: [
+            {
+              questionId: 1,
+              name: 'A XP cobra alguma taxa para transferir custódia de minhas ações para a corretora?',
+              answer: {
+                html: function() {
+                  return '<p>A XP Investimentos não cobra nenhuma taxa para realizar transferência de custódia dos seus investimentos para a corretora ou de sua conta XP para outra instituição.</p>';
+                }
+              }
+            },
+            {
+              questionId: 2,
+              name: 'Como posso fazer a doação de meus Ativos Financeiros a outra pessoa?',
+              answer: {
+                html: function() {
+                  var html = '';
+                  html += '<p>A transferência de titularidade de ativos financeiros deve ocorrer através de uma doação, a qual deve ser solicitada por meio do documento conhecido como STA - Solicitação de Transferência de Ativos. Pra realizar a doação, siga os passos abaixo:</p>';
+                  html += '<ol><li>Preencha a <a href="https://www.xpi.com.br/documentos/transferencias/Formulario%20STA%20-%20Final%20-%20OK_Final.pdf">STA</a> com os dados do doador no campo "Cedente" e os dados daquele que receberá os ativos no campo " Cessionário";</li>';
+                  html += '<li>O motivo da Transferência de Custódia dos ativos financeiros deverá ser preenchido como "Doação";</li>';
+                  html += '<li>Imprimi uma via, assine o documento conforme a assinatura do seu cadastro e reconheça firma por autenticidade;</li>';
+                  html += '<li>Encaminha juntamento com a STVM uma escritura pública de doação. Este documento deve ser, necessiariamente, elaborado em cartório e assinado por um tabelião;</li>';
+                  html += '<li>Envie os documentos por carta registrada ou Sedex* para:</li>';
+                  html += '<ul><li><h4>A/C: Departamento de Custódia - XP Investimentos</h4>';
+                  html += '<p>A/C: Departamento de Portabilidade de Investimentos Av. Presidente Juscelino Kubitschek, nº 1.909 - Torre Sul – 20º Andar - São Paulo Corporate Towers - São Paulo - SP - CEP: 04543-907</p>';
+                  html += '<p><span>*A XP não se responsabiliza pelo extravio da correspondência caso a documentação não seja direcionada aos cuidados do Departamento de Custódia, via carta registrada ou Sedex</span></p></li></ul>';
+
+                  return html;
+                }
+              }
+            },
+            {
+              questionId: 3,
+              name: 'Como realizar a Transferência de Custódia da XP para outra instituição financeira?',
+              answer: {
+                html: function() {
+                  var html = '';
+                  html += '<p>Para transferência de sua custodia da XP para outra Instituição Financeira, siga os passos abaixo:</p>';
+                  html += '<ol><li>Para iniciar a transferência, é necessário que você já esteja ativo na corretora de destino e que o saldo na XP esteja positivo;</li>';
+                  html += '<li>Faça o <a href="https://www.xpi.com.br/documentos/transferencias/Formulario%20STA%20-%20Final%20-%20OK_Final.pdf">download</a> do documento de solicitação de transferência;</li>';
+                  html += '<li>Preencha o documento com os seus dados de cliente na XP (cedente) e os dados da corretora de destino (cessionário);</li>';
+                  html += '<li>Imprima uma via, assine o documento conforme seu documento de identidade e reconheça firma da assinatura por autenticidade.</li>';
+                  html += '<li>Envie a cópia autenticada do documento por carta registrada ou Sedex* para:</li>';
+                  html += '<ul><li><h4>A/C: Departamento de Custódia - XP Investimentos</h4>';
+                  html += '<p>A/C: Departamento de Portabilidade de Investimentos Av. Presidente Juscelino Kubitschek, nº 1.909 - Torre Sul – 20º Andar - São Paulo Corporate Towers - São Paulo - SP - CEP: 04543-907</p>';
+                  html += '<p><span>*A XP não se responsabiliza pelo extravio da correspondência caso a documentação não seja direcionada aos cuidados do Departamento de Custódia, via carta registrada ou Sedex</span></p></li></ul></ol>';
+
+                  return html;
+                }
+              }
+            },
+            {
+              questionId: 4,
+              name: 'Qual a alíquota de imposto incidente sobre a doação de ativos?',
+              answer: {
+                html: function() {
+                  var html = '';
+                  html += '<p>Toda transferência de titularidade de ativos através de doação está sujeita à incidência ITCMD - Imposto sob Transmissão Causa Mortis e Doação.</p>';
+                  html += '<p>Este é um tributo estadual e pode chegar à alíquota de 8%, sendo que na maioria dos estados varia entre 4% e 5%. A base de cálculo é o valor de mercado dos ativos objeto da transferência/doação.</p>';
+
+                  return html;
+                }
+              }
+            }
+          ]
+        },
+        {
+          categoryId: 3,
+          name: 'XP Token',
+          questions: [
+            {
+              questionId: 1,
+              name: 'Como ativar o XP Token?',
+              answer: {
+                html: function() {
+                  var html = '';
+                  html += '<p>Ativação do Token via app Minha Carteira</p>';
+                  html += '<ol><li>Baixe o aplicativo Minha Carteira em seu celular;</li>';
+                  html += '<li>Clique em “XP Token”. Você será redirecionado para a tela de login;</li>';
+                  html += '<li>Realize o login:</li>';
+                  html += '<ul><li>Insira o número da sua conta XP;</li>';
+                  html += '<li>Insira a sua senha pelo teclado exposto na tela;</li>';
+                  html += '<li>Caso o celular cadastrado esteja correto, clique em "CONFIRMAR";</li>';
+                  html += '<li>Digite o código de confirmação enviado para seu celular via SMS e clique em “ATIVAR TOKEN”;</li>';
+                  html += '<li class="more-space">Na tela de confirmação de ativação, clique em "CONTINUAR"</li>';
+                  html += '<li class="no-bullet"><p>Se o número cadastrado estiver incorreto, você pode trocá-lo pelo app seguindo os passos abaixo:</p></li>';
+                  html += '<li>Clicar em "Mudei meu número";</li>';
+                  html += '<li>Prosseguir para as perguntas de segurança, clicando em "INICIAR";</li>';
+                  html += '<li>Responda as perguntas corretamente dentro do tempo de resposta;</li>';
+                  html += '<li>Após as perguntas validadas corretamente, insira um número novo de celular e a sua assinatura eletrônica XP. Em caso de esquecimento da assinatura, basta clicar em "Esqueci minha assinatura eletrônica" que a mesma será enviada por e-mail. </li></ul></ol>';
+                  html += '<p>Pronto, o Token já está ativado e deverá ser utilizado em seus acessos à sua conta XP!</p>';
+
+                  return html;
+                }
+              }
+            },
+            {
+              questionId: 2,
+              name: 'Por que utilizar o XP Token?',
+              answer: {
+                html: function() {
+                  return '<p>O Token XP foi elaborado para maximizar a segurança de sua Conta XP. Através dele também é possível realizar alterações de dados cadastrais diretamente pela área logada de seu Portal. </p>';
+                }
+              }
+            }
+          ]
+        },
+        {
+          categoryId: 4,
+          name: 'Imposto de Renda',
+          questions: [
+            {
+              questionId: 1,
+              name: 'O que preciso incluir na minha Declaração do Imposto de Renda?',
+              answer: {
+                html: function() {
+                  return '<p>Todos os investimentos precisam ser detalhados na Declaração de Ajuste Anual, a '
+                          + 'Declaração do Imposto de Renda Pessoa Física - DIRPF, sejam ativos de Renda Fixa, '
+                          + 'Renda Variável ou Fundos de Investimento. Precisam ser informados os saldos das '
+                          + 'posições, bem como os valores financeiros de aquisições ou alienações ocorridas ao '
+                          + 'longo do ano calendário anterior, o chamado Ano-Base, independentemente de o '
+                          + 'recolhimento ter ocorrido via DARF, retenção na fonte (IRRF) ou se tratar de ativo isento '
+                          + 'de Imposto de Renda. Pra declarar os principais investimentos custodiados na XP, você '
+                          + 'precisará do seu Informe de Rendimentos. Você poderá acessá-lo dentro do ambiente '
+                          + 'exclusivo para clientes XP em nosso site. Basta clicar no Menu principal em “Minha '
+                          + 'Conta” e em seguida selecionar a opção “Imposto de Renda”. Você será direcionado '
+                          + 'automaticamente para a aba “Informe de Rendimentos”. Selecione o Ano-base '
+                          + 'correspondente. Além disso, neste mesmo ambiente (Minha Conta > Imposto de Renda), '
+                          + 'você poderá ter acesso aos “Relatórios Auxiliares”. São documentos adicionais para a '
+                          + 'DIRPF, como: Operações Normais, Operações Day Trade, Proventos Pagos e Extrato '
+                          + 'Completo. Atenção: Em caso de duas contas na XP, será necessário emitir o informe de '
+                          + 'rendimentos de cada conta. Caso não consiga ou não tenha mais acesso à outra conta, '
+                          + 'entre em contato com o atendimento da XP. Caso possua cotas de fundos de '
+                          + 'investimento imobiliário, o Informe de Rendimentos será enviado pelo administrador do '
+                          + 'respectivo fundo. Na hipótese de não recebimento, localize o nome do administrador no '
+                          + 'site da Bovespa, através deste link, e clique em “Contatos” para verificar os meios de '
+                          + 'comunicação com o administrador. Caso possua investimentos em ações, o Informe de '
+                          + 'Rendimentos será enviado pela companhia aberta. Na hipótese de não recebimento, '
+                          + 'entre em contato com a área de relacionamento com investidores da respectiva empresa '
+                          + 'para solicitar uma 2ª. Via ou acesse o site da Bovespa para verificar os canais de '
+                          + 'atendimento da companhia: <a href="http://www.bmfbovespa.com.br/cias-listadas/empresaslistadas/BuscaEmpresaListada.aspx?Idioma=pt-br">bmfbovespa</a> '
+                          + 'Todos estes documentos são muito '
+                          + 'importantes para que todas as informações exigidas pela Receita Federal sejam '
+                          + 'prestadas corretamente. As notas de corretagem também poderão ser úteis. Portanto, '
+                          + 'sugerimos a utilização de todas as notas do ano-calendário de 2016 para melhor '
+                          + 'verificação. Lembre-se que todas as notas de corretagem poderão ser acessadas no site '
+                          + 'da XP Investimentos, basta acessar a sua conta, clicar em “Investimentos” e em seguida '
+                          + 'selecionar a opção “Minha Conta" > “Notas de Corretagem”.</p>';
+                }
+              }
+            },
+            {
+              questionId: 2,
+              name: 'Quem está obrigado a realizar a Declaração Anual do Imposto de Renda?',
+              answer: {
+                html: function() {
+                  var html = '';
+                  html += '<p>Está obrigada a apresentar a Declaração de Ajuste Anual do Imposto de Renda Pessoa Física referente ao exercício de 2017, a pessoa física residente no Brasil que, no anocalendário de 2016:</p>';
+                  html += '<ul><li>Recebeu rendimentos tributáveis na declaração, cuja soma foi superior a R$ 28.559,70 (vinte e oito mil, quinheitos e cinquenta e nove reais e setenta centavos); Recebeu rendimentos isentos, não tributáveis ou tributados exclusivamente na fonte, cuja soma foi superior a R$ 40.000,00 (quarenta mil reais);</li>';
+                  html += '<li>Obteve, em qualquer mês, ganho de capital na alienação de bens ou direitos, sujeitos a incidência do imposto, ou realizou operações em bolsas de valores, de mercadorias, de futuros e assemelhadas;</li>';
+                  html += '<li>Teve, em 31 de dezembro de 2016, a posse ou a propriedade de bens ou direitos de valor total superior a R$ 300.000,00 (trezentos mil reais).</li></ul>';
+                  html += '<p>Atenção: existem outros casos onde o contribuinte está obrigado a apresentar a DIRPF, mas estes não estão relacionados com os produtos financeiros da XP Investimentos.</p>';
+
+                  return html;
+                }
+              }
+            },
+            {
+              questionId: 3,
+              name: 'Qual a conta e agência devo informar na minha declaração de Imposto de Renda ?',
+              answer: {
+                html: function() {
+                  return '<p>A agência é 0001 e a conta estará disponivel em seu informe de rendimentos no campo "2 - Pessoa Física Beneficiária dos Rendimentos"</p>';
+                }
+              }
+            },
+            {
+              questionId: 4,
+              name: 'Para declaração anual do Imposto de Renda, qual CNPJ utilize?',
+              answer: {
+                html: function() {
+                  var html = '';
+                  html += '<p>A XP é a responsável tributária pelos investimentos em Renda Fixa, Fundos de Investimentos e Tesouro Direto, cabendo à ela a retenção na fonte de todos os impostos.</p>';
+                  html += '<p>Dessa maneira, ao declarar os rendimentos de Renda Fixa, Fundos de Investimentos e Tesouro Direto na declaração de imposto de renda informar o CNPJ da XP (02.332.886/0001-04).</p>';
+                  html += '<p>Não é necessario declarar o CNPJ dos emissores de Renda Fixa.Somente para fundos, a legislação obriga a inclusão do CNPJ do Fundo na Ficha de “Bens e Direitos”, por isso, essa informação poderá ser encontrada no seu Informe de Rendimentos.</p>';
+
+                  return html;
+                }
+              }
+            },
+            {
+              questionId: 5,
+              name: 'Quais documentos a XP disponibiliza para auxílio no preenchimento da DIRPF?',
+              answer: {
+                html: function() {
+                  var html = '';
+                  html += '<p>A XP tem a obrigação legal de disponibilizar à seus clientes o Informe de Rendimentos '
+                          + 'para preenchimento da DIRPF. Contudo, apenas para simples conferência do investidor, '
+                          + 'a XP disponibiliza ainda relatórios auxiliares: - Operações Normais; - Operações Day '
+                          + 'Trade; - Proventos Pagos; - Extrato do ano-calendário anterior. Informes de rendimentos '
+                          + 'obtidos com investimentos em renda variável devem ser enviados pela empresa '
+                          + 'emissora das ações diretamente a seus respectivos acionistas. O mesmo ocorre com '
+                          + 'Fundos de Investimento Imobiliário, cuja obrigação de enviar os informes a seus cotistas '
+                          + 'é da instituição administradora do Fundo. As informações referentes às empresas '
+                          + 'emissoras de ações e instituições administradoras de fundos imobiliários negociados em '
+                          + 'Bolsa estão disponíveis para consulta no site da BM&FBovespa, onde você encontra as '
+                          + 'informações de contato, CNPJ da instituição e etc.: - Empresas emissoras de ações; - '
+                          + 'Administradoras de fundos negociados em Bolsa. Adicionalmente, no caso de '
+                          + 'investidores que possuem BTC (aluguel de ativos), o Informe de Rendimentos é enviado '
+                          + 'pela BM&FBovespa. O relatório das operações também é disponibilizado pela '
+                          + 'BM&FBovespa. Ambos os documentos poderão ser obtidos no Canal Eletrônico do '
+                          + 'Investidor (CEI) da BM&FBovespa.</p>';
+
+                  return html;
+                }
+              }
+            },
+            {
+              questionId: 6,
+              name: ' Identifiquei um valor em nome da XP Investimentos, processamento da declaração do IR. Como devo proceder?',
+              answer: {
+                html: function() {
+                  return '<p>Inicialmente você precisa revisar as informações digitadas na sua declaração com os '
+                          + 'dados contidos no Informe de Rendimentos da XP. Caso não haja qualquer equívoco, '
+                          + 'verifique se você realizou operações de venda na bolsa de valores (ações, fundo '
+                          + 'imobiliário, opções, futuro ou termo). Em caso positivo, será necessário preencher a ficha '
+                          + '“Renda Variável”, seja com prejuízo ou lucro nas operações realizadas, e enviar a '
+                          + 'declaração retificadora. Vale lembrar que a declaração poderá ser objeto de retificação '
+                          + 'caso o contribuinte verifique que cometeu erros, omissões ou inexatidões na sua '
+                          + 'Declaração de Ajuste Anual já entregue. A declaração retificadora tem a mesma natureza '
+                          + 'da declaração originalmente apresentada, substituindo-a integralmente e, portanto, deve '
+                          + 'conter todas as informações anteriormente declaradas com as alterações</p>';
+                }
+              }
+            }
+          ]
+        },
+        {
+          categoryId: 5,
+          name: 'Fundos de investimento',
+          questions: [
+            {
+              questionId: 1,
+              name: 'O que é um Fundo de Investimentos e quais são suas vantagens?',
+              answer: {
+                html: function() {
+                  var html = '';
+                  html += '<p>O recurso do investidor aplicado no Fundo de Investimento é convertido em cotas. Cada '
+                          + 'cotista possui um número de cotas proporcional ao valor total de seus investimentos. O '
+                          + 'valor da cota é atualizado diariamente e o cálculo do saldo do cotista é feito multiplicando '
+                          + 'o número de cotas adquiridas pelo valor da cota no dia.</p>';
+
+                  html += '<p>O patrimônio de um Fundo de Investimento é a soma de todos os recursos aplicados por '
+                          + 'seus diferentes investidores. A administração e a gestão do Fundo são realizadas por '
+                          + 'profissionais capacitados (gestores), sendo o Fundo de Investimento regido por um '
+                          + 'regulamento.</p>';
+
+                  html += '<p>Esta alternativa de investimento apresenta diversas vantagens, em relação a investir individualmente:</p>';
+
+                  html += '<ul><li>Diversificação: Uma carteira diversificada de ativos a um valor acessível</li>';
+                  html += '<li>Gestão Especializada: Condições para uma tomada de decisão mais assertiva.</li>';
+                  html += '<li>Liquidez: O cotista pode resgatar suas cotas com certa rapidez.</li>';
+                  html += '<li>Praticidade: O cotista não precisa acompanhar a liquidez dos ativos que compõem o Fundo de Investimento.</li>';
+                  html += '<li>Redução do custo de corretagem: Os custos de corretagem são divididos entre todos os cotistas</li></ul>';
+
+                  return html;
+                }
+              }
+            },
+            {
+              questionId: 2,
+              name: 'Qual o custo de investir em Fundos de Investimentos?',
+              answer: {
+                html: function() {
+                  var html = '';
+
+                  html += '<p>A XP Investimentos não taxa para a custódia de Fundos, ou seja, não há custo na '
+                          + 'manutenção do ativo na cateira de investimentos. Entretanto, os fundos podem cobrar '
+                          + 'taxas de adiminstração e perfomance:</p>';
+
+                  html += '<p>Taxa de Administração: Percentual sobre patrimônio do Fundo, pago anualmente pelos '
+                          + 'cotistas, referente à prestação de serviço do gestor, do administrador e das demais '
+                          + 'instituições presentes na operacionalização do dia a dia.</p>';
+
+                  html += '<p>Taxa de Performance (se houver): Taxa cobrada do cotista semestralmente (desde '
+                          + 'que prevista em seu regulamento) se a rentabilidade do Fundo superar a de um indicador '
+                          + 'de referência (benchmark). Tem o objetivo de remunerar uma boa gestão. As taxas '
+                          + 'acima já são descontadas do valor da cota do título, ou seja, a rentabilidade do fundo é '
+                          + 'apresentada líquida das taxas e o cotista não realiza nenhum desembolso adicional.</p>';
+
+                  return html;
+                }
+              }
+            },
+            {
+              questionId: 3,
+              name: 'O que é o come-cotas?',
+              answer: {
+                html: function() {
+                  return '<p>A cada 6 meses os Fundos, automaticamente, deduzem esse Imposto de Renda dos '
+                          + 'cotistas, considerando o rendimento obtido nesse período. '
+                          + 'A cobrança desse imposto é efetuada em quantidade de cotas, ou seja, calcula-se o '
+                          + 'número de cotas proporcional ao valor financeiro referente ao IR devido e diminui-se '
+                          + 'esse número do total de cotas que o cliente possui. Além disso, no momento do resgate '
+                          + 'da aplicação do investidor, se for o caso, será feito o recolhimento do IR, de acordo com '
+                          + 'a alíquota final devida, conforme o prazo de permanência desse investimento no fundo.</p>';
+                }
+              }
+            },
+            {
+              questionId: 4,
+              name: 'Como é cobrado o come-cotas?',
+              answer: {
+                html: function() {
+                  return '<p>O imposto de renda dos Fundos de Investimento é recolhido no último dia útil dos meses '
+                          + 'de maio e novembro, em um sistema denominado "come-cotas". Para esse '
+                          + 'recolhimento será usada a menor alíquota de cada tipo de Fundo: 20% para Fundos de '
+                          + 'Curto Prazoe 15% para Fundos de Longo Prazo. '
+                          + 'Não há a incidência de “come-cotas” em Fundos de Ações.</p>';
+                }
+              }
+            },
+            {
+              questionId: 5,
+              name: 'Como é cobrado o imposto de renda dos ganhos obtidos com Fundos de Investimento?',
+              answer: {
+                html: function() {
+                  return '<p>O imposto de renda dos ganhos obtidos com fundos de investimento é retido na fonte '
+                          + 'pela Instituição Financeira no ato do resgate. '
+                          + 'Assim, o investidor já recebe o valor líquido do imposto em sua conta corrente. Para os '
+                          + 'fundos classificados como curto prazo e longo prazo, ocorre, também, incidência do '
+                          + '"come-cotas" nos meses de Maio e Novembro.</p>';
+                }
+              }
+            },
+            {
+              questionId: 6,
+              name: 'Meus Fundos de Investimentos renderam mais que o valor apresentado no Informe de Rendimentos.',
+              answer: {
+                html: function() {
+                  return '<p>O rendimento apresentado no Informe de Rendimentos corresponde ao rendimento nos '
+                          + 'resgates e nos eventos do come-cotas, que acontece em Maio e Novembro de cada ano. '
+                          + 'Nesse evento, todo o rendimento do período sofre a cobrança de 15% de Imposto de '
+                          + 'Renda. A eventual diferença de alíquota é cobrada somente no resgate do Fundo de '
+                          + 'Investimentos.</p>';
+                }
+              }
+            },
+            {
+              questionId: 7,
+              name: 'O que é o prazo de cotização e liquidação?',
+              answer: {
+                html: function() {
+                  return '<p>O prazo de cotização é o tempo entre a solicitação de resgate e a conversão de suas '
+                          + 'cotas em dinheiro. Geralmente é estabelecido em dias corridos. Ao final desse prazo, é '
+                          + 'definido o valor final pelo qual as cotas serão resgatadas. A partir do dia de cotização, '
+                          + 'passa a contar o prazo de liquidação, tempo entre a cotização e o efetivo pagamento do '
+                          + 'resgate em sua conta XP. Geralmente é estabelecido em dias úteis.</p>';
+                }
+              }
+            }
+          ]
+        }
+      ]
+
+      function getCategory(categoryId) {
+        for (var i = 0; i < categories.length; i++) {
+          if (categories[i].categoryId === categoryId) {
+            return categories[i];
+          }
+        }
+      }
+
+      function getQuestion(category, questionId) {
+        for (var i = 0; i < category.questions.length; i++) {
+          if (category.questions[i].questionId === questionId) {
+            return category.questions[i];
+          }
+        }
+      }
+
+      function showAnswer(categoryId, questionId) {
+        var contentElement = document.getElementById('content');
+        var category = getCategory(categoryId);
+        var question = getQuestion(category, questionId);
+
+        contentElement.innerHTML = '<h2>' + question.name + '</h2>' + question.answer.html();
+      }
+    </script>
+</body>
+</html>

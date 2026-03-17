@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto"
+    tag="layout/fragment_push_sign_0"
+    layout_width="-1"
+    layout_height="-1">
+    <CheckBox
+        id="@+id/cbSign"
+        tag="binding_1"
+        layout_width="-2"
+        layout_height="-2"
+        layout_marginTop="@dimen/margin_16"
+        layout_marginStart="@dimen/margin_16"
+        NOT_FOUND_0x9="0"
+        NOT_FOUND_0xa="0"/>
+    <TextView
+        tag="binding_2"
+        layout_width="0dp"
+        layout_height="-2"
+        layout_marginStart="@dimen/margin_16"
+        layout_marginEnd="@dimen/margin_16"
+        NOT_FOUND_0x7="0"
+        NOT_FOUND_0x8="@+id/cbSign"
+        NOT_FOUND_0xa="@+id/cbSign"
+        style="@style/XPTextAppearance.H4"/>
+</androidx.constraintlayout.widget.ConstraintLayout>

@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="utf-8"?>
+<merge xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <androidx.appcompat.widget.AppCompatImageView
+        id="@+id/soma_shortcut_sm_icon"
+        layout_width="-2"
+        layout_height="-2"
+        importantForAccessibility="2"
+        NOT_FOUND_0x8="0"
+        NOT_FOUND_0xc="0"
+        NOT_FOUND_0xd="0"/>
+    <com.xpinc.soma.typography.SomaTextView
+        id="@+id/soma_shortcut_sm_title"
+        layout_width="-2"
+        layout_height="-2"
+        importantForAccessibility="2"
+        layout_marginStart="@dimen/soma_spacing_inline_xxs"
+        layout_marginEnd="@dimen/soma_spacing_inline_xxs"
+        NOT_FOUND_0x8="@+id/soma_shortcut_sm_icon"
+        NOT_FOUND_0xa="@+id/soma_shortcut_sm_badge"
+        NOT_FOUND_0xb="@+id/soma_shortcut_sm_icon"
+        NOT_FOUND_0xd="@+id/soma_shortcut_sm_icon"/>
+    <com.xpinc.soma.typography.SomaBadgeNotification
+        gravity="0x11"
+        id="@+id/soma_shortcut_sm_badge"
+        layout_width="-2"
+        layout_height="-2"
+        importantForAccessibility="2"
+        textAlignment="4"
+        layout_marginStart="@dimen/soma_spacing_inline_xxs"
+        layout_marginEnd="@dimen/soma_spacing_inline_xxs"
+        NOT_FOUND_0x8="@+id/soma_shortcut_sm_icon"
+        NOT_FOUND_0x9="0"
+        NOT_FOUND_0xb="@+id/soma_shortcut_sm_title"
+        NOT_FOUND_0xd="@+id/soma_shortcut_sm_icon"/>
+</merge>

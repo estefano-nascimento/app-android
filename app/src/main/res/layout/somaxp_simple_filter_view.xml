@@ -1,0 +1,46 @@
+<?xml version="1.0" encoding="utf-8"?>
+<HorizontalScrollView xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto"
+    scrollbars="0x0"
+    layout_width="-1"
+    layout_height="-2"
+    fillViewport="true"
+    overScrollMode="2">
+    <LinearLayout
+        layout_gravity="0x10"
+        orientation="0"
+        focusableInTouchMode="true"
+        layout_width="-2"
+        layout_height="-2">
+        <LinearLayout
+            gravity="0x10"
+            layout_gravity="0x10"
+            orientation="1"
+            layout_width="-2"
+            layout_height="-2">
+            <androidx.appcompat.widget.SearchView
+                theme="?attr/somaXpFilterSearchViewTheme"
+                id="@+id/searchView"
+                layout_width="-2"
+                layout_height="@dimen/search_view_height"
+                maxWidth="@dimen/somaxp_simple_filter_max_width"
+                lines="1"
+                imeOptions="0x3"
+                textAlignment="1"
+                layout_marginEnd="?attr/soma_spacing_inline_xxs"
+                NOT_FOUND_0x12="@android:color/transparent"
+                style="@style/SomaXp.Filter.SearchView"/>
+            <com.xpinc.soma.typography.SomaTextView
+                textColor="?attr/soma_color_feedback_error"
+                id="@+id/somaTextViewFeedbackMessage"
+                visibility="2"
+                layout_width="-2"
+                layout_height="-2"
+                style="@style/Soma.Description"/>
+        </LinearLayout>
+        <com.google.android.material.chip.ChipGroup
+            layout_gravity="0x11"
+            id="@+id/chipGroupView"
+            layout_width="-1"
+            layout_height="-2"/>
+    </LinearLayout>
+</HorizontalScrollView>

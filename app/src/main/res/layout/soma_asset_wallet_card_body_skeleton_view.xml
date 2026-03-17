@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto"
+    layout_width="-1"
+    layout_height="-2">
+    <View
+        id="@+id/soma_wallet_card_body_label"
+        background="@drawable/soma_skeleton_text"
+        layout_width="@dimen/soma_asset_card_body_label_skeleton_width"
+        layout_height="?attr/soma_spacing_inset_sm"
+        NOT_FOUND_0x5="0"
+        NOT_FOUND_0x6="0"/>
+    <View
+        id="@+id/soma_wallet_card_body_value"
+        background="@drawable/soma_skeleton_text"
+        layout_width="@dimen/soma_asset_card_body_value_skeleton_width"
+        layout_height="?attr/soma_spacing_inset_sm"
+        NOT_FOUND_0x4="0"
+        NOT_FOUND_0x6="0"/>
+</androidx.constraintlayout.widget.ConstraintLayout>

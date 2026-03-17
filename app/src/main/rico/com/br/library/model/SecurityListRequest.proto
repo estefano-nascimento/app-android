@@ -1,0 +1,12 @@
+syntax = "proto3";
+package rico.com.br.library.model;
+
+option java_package = "rico.com.br.library.model";
+
+message SecurityListRequest {
+    oneof Exchange {
+        int32 ExchangeReal = 1;
+    }
+    repeated string Stock = 2;
+    string SecurityType = 3;
+}

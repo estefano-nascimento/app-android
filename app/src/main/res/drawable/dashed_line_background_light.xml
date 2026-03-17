@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<shape xmlns:android="http://schemas.android.com/apk/res/android" shape="2">
+    <stroke
+        width="@dimen/dash_width"
+        color="?attr/soma_color_neutral_dark_3"
+        dashWidth="@dimen/dash_width_param"
+        dashGap="@dimen/dash_gap_param"/>
+</shape>

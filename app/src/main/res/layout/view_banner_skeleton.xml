@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.facebook.shimmer.ShimmerFrameLayout xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto"
+    id="@+id/shimmer"
+    layout_width="-1"
+    layout_height="-1"
+    NOT_FOUND_0x3="true">
+    <androidx.constraintlayout.widget.ConstraintLayout
+        id="@+id/containerSkeleton"
+        layout_width="-1"
+        layout_height="-1"/>
+</com.facebook.shimmer.ShimmerFrameLayout>

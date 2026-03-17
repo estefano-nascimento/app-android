@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ViewFlipper xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto"
+    id="@+id/view_flipper"
+    layout_width="-1"
+    layout_height="-1">
+    <br.com.xpinc.stock.widget.xpviewcomponents.shimmer.ShimmerFrameLayout
+        id="@+id/shimmer"
+        padding="?attr/soma_spacing_inline_xs"
+        layout_width="-1"
+        layout_height="-1">
+        <include layout="@layout/stock_margin_loan_contracts_list_item_loading"/>
+    </br.com.xpinc.stock.widget.xpviewcomponents.shimmer.ShimmerFrameLayout>
+    <androidx.recyclerview.widget.RecyclerView
+        id="@+id/contracts_list"
+        layout_width="-1"
+        layout_height="-1"
+        layout_marginLeft="?attr/soma_spacing_stack_xs"
+        layout_marginRight="?attr/soma_spacing_stack_xs"
+        layout_marginHorizontal="?attr/soma_spacing_stack_xs"
+        NOT_FOUND_0x8="androidx.recyclerview.widget.LinearLayoutManager"/>
+    <br.com.xpinc.mobile.soma.feedbackmessage.SomaXpFeedbackMessageView
+        id="@+id/feedback_message"
+        layout_width="-1"
+        layout_height="-1"
+        layout_marginTop="?attr/soma_spacing_stack_md"/>
+</ViewFlipper>

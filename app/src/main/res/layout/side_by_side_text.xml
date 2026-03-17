@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    orientation="0"
+    layout_width="-1"
+    layout_height="-2">
+    <com.xpinc.soma.typography.SomaTextView
+        ellipsize="3"
+        id="@+id/label"
+        layout_width="0dp"
+        layout_height="-2"
+        maxLines="1"
+        layout_weight="1"
+        style="@style/Soma.Description"/>
+    <com.xpinc.soma.typography.SomaTextView
+        textStyle="0x1"
+        ellipsize="3"
+        gravity="0x800005"
+        id="@+id/value"
+        layout_width="0dp"
+        layout_height="-2"
+        maxLines="1"
+        layout_weight="1"
+        style="@style/Soma.Description"/>
+</LinearLayout>

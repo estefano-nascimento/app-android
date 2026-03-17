@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    fitsSystemWindows="false"
+    layout_width="-1"
+    layout_height="-1"
+    animateLayoutChanges="false">
+    <ImageView
+        layout_gravity="0x11"
+        id="@+id/splashscreen_icon_view"
+        layout_width="?attr/splashScreenIconSize"
+        layout_height="?attr/splashScreenIconSize"/>
+</FrameLayout>

@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto"
+    theme="@style/Finance.Theme"
+    id="@+id/viewFlipper"
+    tag="layout/item_portability_section_0"
+    background="?attr/soma_color_neutral_dark_pure"
+    layout_width="-1"
+    layout_height="-2">
+    <LinearLayout
+        orientation="1"
+        id="@+id/linearLayoutTransactions"
+        layout_width="-1"
+        layout_height="-2">
+        <com.xpinc.soma.typography.SomaTextView
+            textColor="?attr/soma_color_neutral_light_pure"
+            id="@+id/somaTextViewHeader"
+            layout_width="-1"
+            layout_height="-2"
+            layout_marginLeft="?attr/soma_spacing_inline_xs"
+            layout_marginRight="?attr/soma_spacing_inline_xs"
+            layout_marginHorizontal="?attr/soma_spacing_inline_xs"
+            style="@style/Soma.Heading3.Pure"/>
+        <com.xpinc.soma.cards.SomaCardBankInfo
+            theme="@style/Soma.CardBankInfoTheme.Inverse"
+            id="@+id/portabilityCard"
+            layout_width="-1"
+            layout_height="-2"
+            layout_margin="?attr/soma_spacing_inline_xs"
+            NOT_FOUND_0xe="?attr/soma_color_neutral_dark_3"
+            NOT_FOUND_0xf="?attr/soma_color_neutral_dark_3"
+            NOT_FOUND_0x10="@color/soma_color_neutral_light_3"
+            NOT_FOUND_0x11="@color/soma_color_neutral_light_pure"/>
+        <com.xpinc.soma.typography.LinkText
+            id="@+id/checkCurrentPortabilityButton"
+            padding="?attr/soma_spacing_inline_xxs"
+            layout_width="-2"
+            layout_height="-2"
+            layout_marginStart="?attr/soma_spacing_inline_xs"
+            NOT_FOUND_0x12="@drawable/ic_md_arrow_right"
+            NOT_FOUND_0x13="?attr/soma_color_brand_2"
+            NOT_FOUND_0x14="@color/soma_color_neutral_light_pure"/>
+    </LinearLayout>
+</FrameLayout>

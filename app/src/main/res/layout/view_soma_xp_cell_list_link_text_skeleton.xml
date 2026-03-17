@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.facebook.shimmer.ShimmerFrameLayout xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto"
+    paddingTop="?attr/soma_spacing_inline_xs"
+    paddingBottom="?attr/soma_spacing_inline_xs"
+    layout_width="-1"
+    layout_height="-2"
+    NOT_FOUND_0x10="@dimen/soma_skeleton_shimmer_alpha">
+    <androidx.constraintlayout.widget.ConstraintLayout
+        layout_width="-1"
+        layout_height="-2">
+        <View
+            id="@+id/soma_cell_step_title"
+            background="?attr/soma_color_neutral_light_1"
+            layout_width="0dp"
+            layout_height="?attr/soma_spacing_inline_xs"
+            layout_marginRight="143dp"
+            layout_marginEnd="143dp"
+            NOT_FOUND_0xb="0"
+            NOT_FOUND_0xd="0"
+            NOT_FOUND_0xf="0"/>
+        <View
+            id="@+id/soma_cell_step_description"
+            background="?attr/soma_color_neutral_light_1"
+            layout_width="0dp"
+            layout_height="?attr/soma_spacing_inline_xs"
+            layout_marginTop="?attr/soma_spacing_inline_xxs"
+            layout_marginRight="31dp"
+            layout_marginEnd="31dp"
+            NOT_FOUND_0x9="5"
+            NOT_FOUND_0xa="0"
+            NOT_FOUND_0xc="@+id/soma_xp_cell_link_text_skeleton"
+            NOT_FOUND_0xd="0"
+            NOT_FOUND_0xe="@+id/soma_cell_step_title"/>
+        <View
+            id="@+id/soma_xp_cell_link_text_skeleton"
+            background="?attr/soma_color_neutral_light_1"
+            layout_width="80dp"
+            layout_height="?attr/soma_spacing_inline_xs"
+            NOT_FOUND_0xa="0"
+            NOT_FOUND_0xb="0"
+            NOT_FOUND_0xf="0"/>
+    </androidx.constraintlayout.widget.ConstraintLayout>
+</com.facebook.shimmer.ShimmerFrameLayout>

@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<merge xmlns:android="http://schemas.android.com/apk/res/android"
+    orientation="1"
+    padding="@dimen/soma_spacing_inset_md"
+    layout_width="-1"
+    layout_height="-2"
+    importantForAccessibility="2">
+    <androidx.appcompat.widget.AppCompatImageView
+        id="@+id/soma_card_service_error_icon"
+        layout_width="-2"
+        layout_height="-2"/>
+    <com.xpinc.soma.typography.SomaTextView
+        id="@+id/soma_card_service_error_description"
+        layout_width="-1"
+        layout_height="-2"
+        layout_marginTop="@dimen/soma_spacing_stack_xs"
+        style="@style/Soma.Caption"/>
+</merge>

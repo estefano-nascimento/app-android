@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="utf-8"?>
+<navigation xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto" NOT_FOUND_0x8="@+id/transfer_to_new_account_flow_1_step">
+    <fragment
+        label="@string/toolbar_title_default"
+        name="br.com.xpinc.finance.transference.from.digital_account.to_other_ownership.presentation.steps.input_account.presentation.StepInputAccountFragment"
+        id="@+id/transfer_to_new_account_flow_1_step">
+        <action
+            id="@+id/action_transfer_to_new_account_flow_1_step_to_2_step"
+            NOT_FOUND_0x3="@+id/transfer_to_new_account_flow_2_step"
+            NOT_FOUND_0x4="@anim/nav_default_enter_anim"
+            NOT_FOUND_0x5="@anim/nav_default_exit_anim"
+            NOT_FOUND_0x6="@anim/nav_default_pop_enter_anim"
+            NOT_FOUND_0x7="@anim/nav_default_pop_exit_anim"/>
+    </fragment>
+    <fragment
+        label="@string/toolbar_title_default"
+        name="br.com.xpinc.finance.transference.from.digital_account.to_other_ownership.presentation.steps.input_value.presentation.StepInputTransferenceValueFragment"
+        id="@+id/transfer_to_new_account_flow_2_step">
+        <action
+            id="@+id/action_transfer_flow_select_value_to_next_transfer_flow_step"
+            NOT_FOUND_0x3="@+id/transfer_to_new_account_flow_3_step"
+            NOT_FOUND_0x4="@anim/nav_default_enter_anim"
+            NOT_FOUND_0x5="@anim/nav_default_exit_anim"
+            NOT_FOUND_0x6="@anim/nav_default_pop_enter_anim"
+            NOT_FOUND_0x7="@anim/nav_default_pop_exit_anim"/>
+    </fragment>
+    <fragment
+        label="@string/toolbar_summary_step"
+        name="br.com.xpinc.finance.transference.from.digital_account.to_other_ownership.presentation.steps.summary.presentation.StepTransferenceSummaryFragment"
+        id="@+id/transfer_to_new_account_flow_3_step"/>
+</navigation>

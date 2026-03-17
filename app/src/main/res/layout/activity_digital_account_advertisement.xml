@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.fragment.app.FragmentContainerView xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto"
+    name="androidx.navigation.fragment.NavHostFragment"
+    id="@+id/fragmentContainer"
+    layout_width="-1"
+    layout_height="-1"
+    NOT_FOUND_0x4="true"
+    NOT_FOUND_0x5="@navigation/digital_account_advertisement_nav_graph"/>

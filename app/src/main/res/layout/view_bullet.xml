@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    tag="layout/view_bullet_0"
+    background="?attr/creditBulletBackgroundColor"
+    paddingTop="?attr/soma_spacing_stack_xs"
+    layout_width="-1"
+    layout_height="-2"
+    paddingStart="?attr/soma_spacing_stack_xs"
+    paddingEnd="?attr/soma_spacing_stack_xs">
+    <ImageView
+        id="@+id/bullet_icon"
+        layout_width="-2"
+        layout_height="-2"
+        src="@drawable/ic_lg_check_circle"
+        tint="?attr/creditBulletIconColor"
+        layout_centerVertical="true"/>
+    <com.xpinc.soma.typography.SomaTextView
+        textColor="?attr/creditBulletTextColor"
+        id="@+id/bullet_text"
+        layout_width="-1"
+        layout_height="-2"
+        layout_centerVertical="true"
+        layout_marginStart="?attr/soma_spacing_stack_xs"
+        layout_toEndOf="@+id/bullet_icon"
+        style="@style/Soma.Paragraph"/>
+    <View
+        background="?attr/creditBulletLineColor"
+        layout_width="-1"
+        layout_height="?attr/soma_border_width_thin"
+        layout_marginTop="?attr/soma_spacing_stack_xs"
+        layout_below="@+id/bullet_text"/>
+</RelativeLayout>

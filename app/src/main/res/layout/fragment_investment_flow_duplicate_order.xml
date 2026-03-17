@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto"
+    theme="@style/ProductOperationFlowTheme.Light"
+    background="?attr/soma_color_neutral_light_pure"
+    layout_width="-1"
+    layout_height="-1">
+    <TextView
+        textColor="?attr/textColorLightPrimary"
+        gravity="0x800013"
+        id="@+id/textViewMessage"
+        layout_width="-1"
+        layout_height="0dp"
+        layout_marginTop="64dp"
+        layout_marginStart="@dimen/margin_32"
+        layout_marginEnd="@dimen/margin_32"
+        NOT_FOUND_0xe="@+id/buttonBack"
+        NOT_FOUND_0xf="0"
+        NOT_FOUND_0x10="0"
+        NOT_FOUND_0x11="0"
+        style="@style/XPTextAppearance.H2"/>
+    <com.xpinc.soma.buttons.SomaButton
+        id="@+id/buttonBack"
+        layout_width="-1"
+        layout_marginBottom="?attr/soma_spacing_stack_xs"
+        text="@string/product_operations_continue"
+        layout_alignParentBottom="true"
+        layout_marginStart="?attr/soma_spacing_inline_xs"
+        layout_marginEnd="?attr/soma_spacing_inline_xs"
+        NOT_FOUND_0xd="0"
+        NOT_FOUND_0xf="0"
+        NOT_FOUND_0x10="0"
+        style="@style/Soma.Button.Primary.LG"/>
+</androidx.constraintlayout.widget.ConstraintLayout>

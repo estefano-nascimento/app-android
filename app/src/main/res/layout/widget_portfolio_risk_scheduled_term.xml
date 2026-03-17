@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.xpinc.soma.dialog.SomaDialog xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto"
+    id="@+id/term_dialog"
+    tag="layout/widget_portfolio_risk_scheduled_term_0"
+    layout_width="-1"
+    layout_height="-2"
+    layout_margin="?attr/soma_spacing_stack_xxs"
+    NOT_FOUND_0x5="?attr/soma_color_neutral_light_2"
+    NOT_FOUND_0x6="?attr/soma_border_width_thin"
+    style="@style/Soma.Dialog.Info"/>

@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto"
+    orientation="1"
+    background="?attr/colorPrimary"
+    layout_width="-1"
+    layout_height="-2">
+    <include
+        id="@+id/toolbarAcquisitionFlow"
+        layout_width="-1"
+        layout_height="-2"
+        layout_marginEnd="54dp"
+        layout="@layout/toolbar_black"/>
+    <LinearLayout
+        id="@+id/containerInvestmentOverview"
+        paddingBottom="@dimen/margin_24"
+        layout_width="-1"
+        layout_height="-2"
+        layout_below="@+id/toolbarAcquisitionFlow"
+        paddingStart="44dp"
+        paddingEnd="44dp">
+        <androidx.recyclerview.widget.RecyclerView
+            id="@+id/additionalItens"
+            layout_width="-1"
+            layout_height="-2"/>
+    </LinearLayout>
+    <ProgressBar
+        id="@+id/progressBarAcquisitionProgress"
+        layout_width="-1"
+        layout_height="3dp"
+        layout_marginTop="-2dp"
+        max="100"
+        progress="25"
+        indeterminate="false"
+        layout_below="@+id/containerInvestmentOverview"
+        style="?android:attr/progressBarStyleHorizontal"/>
+    <androidx.appcompat.widget.AppCompatImageView
+        id="@+id/toolbarButtonDetails"
+        layout_width="24dp"
+        layout_height="24dp"
+        layout_marginTop="@dimen/margin_16"
+        layout_marginEnd="@dimen/margin_16"
+        layout_alignParentEnd="true"
+        NOT_FOUND_0xf="@drawable/ic_toolbar_close_white"/>
+</RelativeLayout>

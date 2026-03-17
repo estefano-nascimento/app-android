@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto"
+    background="?attr/somaBackgroundColor"
+    padding="?attr/soma_spacing_stack_xxs"
+    layout_width="-1"
+    layout_height="-2">
+    <com.xpinc.soma.cards.SomaCardService
+        id="@+id/service"
+        layout_width="0dp"
+        layout_height="@dimen/services_widget_height"
+        NOT_FOUND_0x5="0"
+        NOT_FOUND_0x6="0"
+        NOT_FOUND_0x7="0"
+        NOT_FOUND_0x8="0"
+        NOT_FOUND_0x9="@dimen/services_widget_width_max"/>
+</androidx.constraintlayout.widget.ConstraintLayout>

@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    orientation="1"
+    background="?attr/soma_color_neutral_light_pure"
+    layout_width="-1"
+    layout_height="-1">
+    <ViewFlipper
+        id="@+id/viewFlipperContainer"
+        layout_width="-1"
+        layout_height="-1">
+        <FrameLayout
+            id="@+id/frameLayout"
+            layout_width="-1"
+            layout_height="-1"
+            layout_marginTop="56dp"/>
+        <include
+            id="@+id/containerErrorAcquisition"
+            layout="@layout/container_wallet_error_white"/>
+        <include
+            id="@+id/containerErrorInternet"
+            layout="@layout/container_internet_error_white"/>
+    </ViewFlipper>
+    <include
+        id="@+id/includeToolbar"
+        layout="@layout/toolbar_expandable"/>
+</RelativeLayout>

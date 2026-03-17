@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto"
+    tag="layout/view_finance_change_limit_0"
+    background="?attr/soma_color_neutral_light_1"
+    padding="?attr/soma_spacing_inline_xs"
+    layout_width="-1"
+    layout_height="-2">
+    <com.xpinc.soma.typography.SomaTextView
+        id="@+id/somaTextViewHeading"
+        layout_width="-2"
+        layout_height="-2"
+        NOT_FOUND_0x9="0"
+        NOT_FOUND_0xb="0"
+        style="@style/Soma.Caption"/>
+    <com.xpinc.soma.typography.SomaTextView
+        id="@+id/somaTextViewDescription"
+        layout_width="-2"
+        layout_height="-2"
+        layout_marginTop="?attr/soma_spacing_inline_xxxs"
+        NOT_FOUND_0x9="0"
+        NOT_FOUND_0xa="@+id/somaTextViewHeading"
+        style="@style/Soma.Heading4"/>
+    <com.xpinc.soma.typography.LinkText
+        id="@+id/linkTextSeeMoreDetails"
+        layout_width="-2"
+        layout_height="-2"
+        NOT_FOUND_0x7="@+id/somaTextViewDescription"
+        NOT_FOUND_0x8="0"
+        NOT_FOUND_0xb="@+id/somaTextViewHeading"
+        NOT_FOUND_0xc="@drawable/ic_md_chevron_right"
+        NOT_FOUND_0xd="?attr/soma_color_brand_pure"
+        NOT_FOUND_0xe="?attr/soma_color_neutral_dark_pure"/>
+</androidx.constraintlayout.widget.ConstraintLayout>

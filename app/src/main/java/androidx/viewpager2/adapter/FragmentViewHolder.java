@@ -1,0 +1,21 @@
+package androidx.viewpager2.adapter;
+
+import android.view.ViewGroup;
+import android.widget.FrameLayout;
+import androidx.core.view.ViewCompat;
+import androidx.recyclerview.widget.RecyclerView;
+
+/* JADX INFO: loaded from: classes2.dex */
+public final class FragmentViewHolder extends RecyclerView.ViewHolder {
+    private FragmentViewHolder(FrameLayout frameLayout) {
+        super(frameLayout);
+    }
+
+    static FragmentViewHolder ColorUtils(ViewGroup viewGroup) {
+        FrameLayout frameLayout = new FrameLayout(viewGroup.getContext());
+        frameLayout.setLayoutParams(new ViewGroup.LayoutParams(-1, -1));
+        frameLayout.setId(ViewCompat.ColorUtils());
+        frameLayout.setSaveEnabled(false);
+        return new FragmentViewHolder(frameLayout);
+    }
+}

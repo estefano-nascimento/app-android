@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    orientation="1"
+    id="@+id/investment_checkout_error_layout"
+    background="?attr/soma_color_neutral_light_pure"
+    layout_width="-1"
+    layout_height="-1">
+    <com.xpinc.soma.typography.SomaTextView
+        gravity="0x11"
+        layout_width="-1"
+        layout_height="-2"
+        layout_marginTop="?attr/soma_spacing_stack_lg"
+        text="Será aberto a assinatura eletrônica da marca, ver SignatureProvider no Commons"
+        style="@style/Soma.Heading3"/>
+    <com.xpinc.soma.buttons.SomaButton
+        id="@+id/btNext"
+        layout_marginTop="?attr/soma_spacing_stack_lg"
+        text="efetuar transação"
+        style="@style/Soma.Button.Primary.Blocked"/>
+</LinearLayout>

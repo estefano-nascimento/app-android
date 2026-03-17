@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto"
+    id="@+id/constraintLayoutContainer"
+    tag="layout/finance_view_balance_widget_0"
+    padding="?attr/soma_spacing_inline_xs"
+    layout_width="-1"
+    layout_height="-2">
+    <com.xpinc.soma.typography.SomaTextView
+        id="@+id/somaTextViewLabel"
+        layout_width="-2"
+        layout_height="-2"
+        NOT_FOUND_0xc="0"
+        NOT_FOUND_0xd="0"
+        style="@style/Soma.Description"/>
+    <com.xpinc.soma.typography.SomaHideableTextView
+        id="@+id/somaTextViewValue"
+        layout_width="-2"
+        layout_height="-2"
+        layout_marginEnd="16dp"
+        NOT_FOUND_0x8="false"
+        NOT_FOUND_0x9="@+id/ivChevron"
+        NOT_FOUND_0xb="@+id/ivChevron"
+        NOT_FOUND_0xd="@+id/ivChevron"
+        NOT_FOUND_0xe="0dp"
+        style="@style/Soma.Description"/>
+    <androidx.appcompat.widget.AppCompatImageView
+        id="@+id/ivChevron"
+        visibility="2"
+        layout_width="-2"
+        layout_height="-2"
+        src="@drawable/ic_md_chevron_right"
+        NOT_FOUND_0x9="@+id/somaTextViewLabel"
+        NOT_FOUND_0xa="0"
+        NOT_FOUND_0xd="@+id/somaTextViewLabel"/>
+</androidx.constraintlayout.widget.ConstraintLayout>

@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto"
+    background="#66000000"
+    layout_width="-1"
+    layout_height="-1">
+    <TextView
+        textSize="16dp"
+        textColor="@android:color/white"
+        id="@+id/st_seek_backward_text"
+        layout_width="96dp"
+        layout_height="-2"
+        lines="1"
+        layout_centerVertical="true"
+        textAlignment="4"
+        layout_marginStart="8dp"
+        layout_alignParentStart="true"/>
+    <TextView
+        textSize="16dp"
+        textColor="@android:color/white"
+        id="@+id/st_seek_forward_text"
+        layout_width="96dp"
+        layout_height="-2"
+        lines="1"
+        layout_centerVertical="true"
+        textAlignment="4"
+        layout_marginStart="8dp"
+        layout_alignParentEnd="true"/>
+</RelativeLayout>

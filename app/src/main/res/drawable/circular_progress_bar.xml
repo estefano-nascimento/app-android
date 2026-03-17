@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<rotate xmlns:android="http://schemas.android.com/apk/res/android"
+    android:fromDegrees="270"
+    android:toDegrees="270">
+    <shape
+        height="200dp"
+        width="200dp"
+        shape="3"
+        innerRadiusRatio="4.5"
+        useLevel="true"
+        thickness="5dp">
+        <gradient
+            startColor="?attr/soma_color_brand_pure"
+            endColor="?attr/soma_color_brand_pure"
+            useLevel="false"
+            angle="0"
+            type="2"/>
+    </shape>
+</rotate>

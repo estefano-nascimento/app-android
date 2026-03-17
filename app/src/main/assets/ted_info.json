@@ -1,0 +1,77 @@
+{
+  "data":
+  [
+    {"key":"H3DarkBold",
+      "title" : "Transferência na conta XP",
+      "value": null
+    },
+    {"key":"H3Dark",
+      "title" : "Titularidade da operação",
+      "value": null
+    },
+    {"key":"H4Dark",
+      "title" : "Só serão aceitas transferências originadas de contas bancárias do mesmo CPF ou CNPJ do cliente na XP. Não aceitamos transferências enviadas por terceiros. Os recursos enviados serão identificados automaticamente por nosso sistema.",
+      "value": null
+    },
+    {"key":"H3Dark",
+      "title" : "Para sua segurança",
+      "value": null
+    },
+    {"key":"H4Dark",
+      "title" : "Por questões de segurança, não é possível efetuar transferências entre contas XP.",
+      "value": null
+    },
+    {"key":"H3DarkBold",
+      "title" : "Transferência na conta XP",
+      "value": null
+    },
+    {"key":"H4Dark",
+      "title" : "O saldo disponível (não investido) em sua conta XP pode ser transferido para sua conta bancária através de um TED gratuito. Caso queira resgatar um investimento antes de seu prazo de vencimento, entre em contato com nossa Central de Atendimento ou com o seu Assessor de Investimentos.",
+      "value": null
+    },
+    {"key":"H3DarkBold",
+      "title" : "Caso possua conta conjunta",
+      "value": null
+    },
+    {"key":"H4Dark",
+      "title" : "É possível realizar transferências financeiras apenas da conta bancária do titular da conta XP. Caso a conta for conjunta, é necessário cadastrá-la de tal forma.",
+      "value": null
+    },
+    {"key":"H3Dark",
+      "title" : "Para isso, siga os passos abaixo:",
+      "value": null
+    },
+    {"key":"H4DarkBullet",
+      "title" : "1.",
+      "value": "Encaminhe um e-mail pelo seu Portal de Cliente XP, acessando: Atendimento > Enviar e-mail > Solicitação > Dados Bancários;"
+    },
+    {"key":"H4DarkBullet",
+      "title" : "2.",
+      "value": "No corpo do e-mail informe sua agência, conta e banco;"
+    },
+    {"key":"H4DarkBullet",
+      "title" : "3.",
+      "value": "Anexe um comprovante que sua conta bancária é conjunta. São aceitos: foto dos cartões, foto do talão de cheque ou declaração de seu banco."
+    },
+    {"key":"H3Dark",
+      "title" : "O prazo para alteração é de 1 dia útil.",
+      "value": null
+    },
+    {"key":"H3DarkBold",
+      "title" : "Se fizer uma transferência com dados errados",
+      "value": null
+    },
+    {"key":"H3Dark",
+      "title" : "Transferências indevidas para o banco 102 serão devolvidas no mesmo dia, automaticamente.",
+      "value": null
+    },
+    {"key":"H3Dark",
+      "title" : "",
+      "value": null
+    },
+    {"key":"H3Dark",
+      "title" : "",
+      "value": null
+    }
+  ]
+}

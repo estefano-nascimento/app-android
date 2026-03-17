@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<br.com.xpinc.stock.widget.xpviewcomponents.shimmer.ShimmerFrameLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    id="@+id/shimmer"
+    tag="layout/fragment_stock_order_loading_state_0"
+    layout_width="-1"
+    layout_height="-1">
+    <androidx.appcompat.widget.LinearLayoutCompat
+        orientation="1"
+        tag="binding_1"
+        layout_width="-1"
+        layout_height="-1">
+        <View
+            id="@+id/view1"
+            background="?attr/colorControlNormal"
+            layout_width="?attr/soma_spacing_inline_sm"
+            layout_height="?attr/soma_spacing_inline_sm"
+            layout_marginTop="?attr/soma_spacing_inline_md"
+            layout_marginStart="?attr/soma_spacing_inline_xs"/>
+        <include layout="@layout/include_stock_order_loading"/>
+        <include layout="@layout/include_stock_order_loading"/>
+    </androidx.appcompat.widget.LinearLayoutCompat>
+</br.com.xpinc.stock.widget.xpviewcomponents.shimmer.ShimmerFrameLayout>

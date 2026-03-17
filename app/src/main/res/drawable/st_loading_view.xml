@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8"?>
+<layer-list xmlns:android="http://schemas.android.com/apk/res/android">
+    <item gravity="0x11">
+        <rotate
+            android:drawable="@drawable/st_loading_outer_circle"
+            android:fromDegrees="630"
+            android:toDegrees="-90"
+            android:pivotX="50%"
+            android:pivotY="50%"/>
+    </item>
+    <item gravity="0x11">
+        <rotate
+            android:fromDegrees="-90"
+            android:toDegrees="630"
+            android:pivotX="50%"
+            android:pivotY="50%">
+            <inset
+                drawable="@drawable/st_loading_inner_circle"
+                insetLeft="10dp"
+                insetRight="10dp"
+                insetTop="10dp"
+                insetBottom="10dp"/>
+        </rotate>
+    </item>
+</layer-list>

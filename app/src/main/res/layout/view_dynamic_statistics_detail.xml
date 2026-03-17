@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    orientation="1"
+    id="@+id/containerStatistics"
+    layout_width="-1"
+    layout_height="-2"
+    layout_marginStart="?attr/soma_spacing_inset_sm"
+    layout_marginEnd="?attr/soma_spacing_inset_sm"/>

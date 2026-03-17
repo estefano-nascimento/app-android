@@ -1,0 +1,46 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto"
+    id="@+id/containerRadios"
+    background="?attr/productSectionBackground"
+    paddingTop="@dimen/margin_16"
+    paddingBottom="@dimen/margin_16"
+    layout_width="-1"
+    layout_height="-2"
+    paddingStart="@dimen/margin_16"
+    paddingEnd="@dimen/margin_16"
+    NOT_FOUND_0xd="0"
+    NOT_FOUND_0x11="0"
+    NOT_FOUND_0x12="0">
+    <br.com.xpinc.stock.widget.xpviewcomponents.XPBigRadioButton
+        id="@+id/bigRadioOne"
+        focusable="true"
+        clickable="true"
+        layout_width="0dp"
+        layout_height="@dimen/big_radio_height"
+        layout_marginStart="@dimen/margin_8"
+        layout_marginEnd="@dimen/margin_8"
+        NOT_FOUND_0xe="@+id/guideline"
+        NOT_FOUND_0x11="0"
+        NOT_FOUND_0x12="0"
+        NOT_FOUND_0x13="false"
+        NOT_FOUND_0x14=""/>
+    <androidx.constraintlayout.widget.Guideline
+        orientation="1"
+        id="@+id/guideline"
+        layout_width="-2"
+        layout_height="-2"
+        NOT_FOUND_0xf="0.5"/>
+    <br.com.xpinc.stock.widget.xpviewcomponents.XPBigRadioButton
+        id="@+id/bigRadioTwo"
+        focusable="true"
+        clickable="true"
+        layout_width="0dp"
+        layout_height="@dimen/big_radio_height"
+        layout_marginStart="@dimen/margin_8"
+        layout_marginEnd="@dimen/margin_8"
+        NOT_FOUND_0xd="0"
+        NOT_FOUND_0x10="@+id/guideline"
+        NOT_FOUND_0x12="0"
+        NOT_FOUND_0x13="false"
+        NOT_FOUND_0x14=""/>
+</androidx.constraintlayout.widget.ConstraintLayout>

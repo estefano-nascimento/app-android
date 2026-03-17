@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto"
+    orientation="1"
+    id="@+id/container"
+    tag="layout/bottom_sheet_dialog_options_0"
+    background="?attr/colorPrimary"
+    layout_width="-1"
+    layout_height="-1">
+    <LinearLayout
+        layout_width="-1"
+        layout_height="-2"
+        NOT_FOUND_0xc="0"
+        NOT_FOUND_0xd="0"
+        NOT_FOUND_0xe="@+id/view4">
+        <androidx.recyclerview.widget.RecyclerView
+            id="@+id/recyclerView"
+            paddingBottom="?attr/soma_spacing_inline_xxl"
+            layout_width="-1"
+            layout_height="-1"
+            NOT_FOUND_0xa="androidx.recyclerview.widget.LinearLayoutManager"
+            NOT_FOUND_0xb="0"
+            NOT_FOUND_0xc="0"
+            NOT_FOUND_0xd="0"
+            NOT_FOUND_0xe="@+id/view4"/>
+    </LinearLayout>
+    <com.xpinc.soma.typography.SomaTextView
+        textColor="?android:attr/textColorPrimary"
+        gravity="0x11"
+        id="@+id/title"
+        paddingTop="?attr/soma_spacing_inline_xs"
+        paddingBottom="?attr/soma_spacing_inline_xs"
+        layout_width="0dp"
+        layout_height="-2"
+        NOT_FOUND_0xc="0"
+        NOT_FOUND_0xd="0"
+        NOT_FOUND_0xf="0"
+        style="@style/Soma.Description"/>
+    <View
+        id="@+id/view4"
+        background="?attr/separatorList"
+        layout_width="-1"
+        layout_height="1dp"
+        NOT_FOUND_0xe="@+id/title"/>
+</androidx.constraintlayout.widget.ConstraintLayout>

@@ -1,0 +1,84 @@
+package androidx.compose.runtime;
+
+import kotlin.Metadata;
+import kotlin.Unit;
+import kotlin.coroutines.Continuation;
+import kotlin.coroutines.jvm.internal.DebugMetadata;
+import kotlin.coroutines.jvm.internal.SuspendLambda;
+import kotlin.jvm.functions.Function2;
+import kotlinx.coroutines.CoroutineScope;
+
+/* JADX INFO: loaded from: classes2.dex */
+@Metadata(d1 = {"\u0000\f\n\u0000\n\u0002\u0018\u0002\n\u0002\u0010\u0002\n\u0000\u0010\u0003\u001a\u00020\u0002\"\u0004\b\u0000\u0010\u0000*\u00020\u0001H\u008a@"}, d2 = {"T", "Lkotlinx/coroutines/CoroutineScope;", "", "<anonymous>"}, k = 3, mv = {1, 8, 0})
+@DebugMetadata(ColorUtils = "invokeSuspend", ColorUtilsCompanion = "ProduceState.kt", FlutterError = "androidx.compose.runtime.SnapshotStateKt__ProduceStateKt$produceState$5", IsEnabledMessage = {}, IsEnabledMessageCompanion = {219}, ToggleMessage = {}, ToggleMessageCompanion = {})
+final class SnapshotStateKt__ProduceStateKt$produceState$5 extends SuspendLambda implements Function2<CoroutineScope, Continuation<? super Unit>, Object> {
+    private /* synthetic */ Object ColorUtils;
+    final /* synthetic */ MutableState<T> ColorUtilsCompanion;
+    final /* synthetic */ Function2<ProduceStateScope<T>, Continuation<? super Unit>, Object> FlutterError;
+    int IsEnabledMessageCompanion;
+
+    /* JADX WARN: Type inference incomplete: some casts might be missing */
+    /*  JADX ERROR: JadxRuntimeException in pass: ModVisitor
+        jadx.core.utils.exceptions.JadxRuntimeException: Can't change immutable type java.lang.Object to androidx.compose.runtime.SnapshotStateKt__ProduceStateKt$produceState$5 for r5v1 'this'  java.lang.Object
+        	at jadx.core.dex.instructions.args.SSAVar.setType(SSAVar.java:114)
+        	at jadx.core.dex.instructions.args.RegisterArg.setType(RegisterArg.java:52)
+        	at jadx.core.dex.visitors.ModVisitor.removeCheckCast(ModVisitor.java:417)
+        	at jadx.core.dex.visitors.ModVisitor.replaceStep(ModVisitor.java:152)
+        	at jadx.core.dex.visitors.ModVisitor.visit(ModVisitor.java:96)
+        */
+    @Override // kotlin.coroutines.jvm.internal.BaseContinuationImpl
+    public final java.lang.Object invokeSuspend(java.lang.Object r6) {
+        /*
+            r5 = this;
+            java.lang.Object r0 = kotlin.coroutines.intrinsics.IntrinsicsKt.getCOROUTINE_SUSPENDED()
+            int r1 = r5.IsEnabledMessageCompanion
+            r2 = 1
+            if (r1 == 0) goto L17
+            if (r1 != r2) goto Lf
+            kotlin.ResultKt.throwOnFailure(r6)
+            goto L34
+        Lf:
+            java.lang.IllegalStateException r6 = new java.lang.IllegalStateException
+            java.lang.String r0 = "call to 'resume' before 'invoke' with coroutine"
+            r6.<init>(r0)
+            throw r6
+        L17:
+            kotlin.ResultKt.throwOnFailure(r6)
+            java.lang.Object r6 = r5.ColorUtils
+            kotlinx.coroutines.CoroutineScope r6 = (kotlinx.coroutines.CoroutineScope) r6
+            kotlin.jvm.functions.Function2<androidx.compose.runtime.ProduceStateScope<T>, kotlin.coroutines.Continuation<? super kotlin.Unit>, java.lang.Object> r1 = r5.FlutterError
+            androidx.compose.runtime.ProduceStateScopeImpl r3 = new androidx.compose.runtime.ProduceStateScopeImpl
+            androidx.compose.runtime.MutableState<T> r4 = r5.ColorUtilsCompanion
+            kotlin.coroutines.CoroutineContext r6 = r6.getCoroutineContext()
+            r3.<init>(r4, r6)
+            r5.IsEnabledMessageCompanion = r2
+            java.lang.Object r6 = r1.invoke(r3, r5)
+            if (r6 != r0) goto L34
+            return r0
+        L34:
+            kotlin.Unit r6 = kotlin.Unit.INSTANCE
+            return r6
+        */
+        throw new UnsupportedOperationException("Method not decompiled: androidx.compose.runtime.SnapshotStateKt__ProduceStateKt$produceState$5.invokeSuspend(java.lang.Object):java.lang.Object");
+    }
+
+    @Override // kotlin.jvm.functions.Function2
+    public final /* synthetic */ Object invoke(CoroutineScope coroutineScope, Continuation<? super Unit> continuation) {
+        return ((SnapshotStateKt__ProduceStateKt$produceState$5) create(coroutineScope, continuation)).invokeSuspend(Unit.INSTANCE);
+    }
+
+    @Override // kotlin.coroutines.jvm.internal.BaseContinuationImpl
+    public final Continuation<Unit> create(Object obj, Continuation<?> continuation) {
+        SnapshotStateKt__ProduceStateKt$produceState$5 snapshotStateKt__ProduceStateKt$produceState$5 = new SnapshotStateKt__ProduceStateKt$produceState$5(this.FlutterError, this.ColorUtilsCompanion, continuation);
+        snapshotStateKt__ProduceStateKt$produceState$5.ColorUtils = obj;
+        return snapshotStateKt__ProduceStateKt$produceState$5;
+    }
+
+    /* JADX WARN: 'super' call moved to the top of the method (can break code semantics) */
+    /* JADX WARN: Multi-variable type inference failed */
+    private SnapshotStateKt__ProduceStateKt$produceState$5(Function2<? super ProduceStateScope<T>, ? super Continuation<? super Unit>, ? extends Object> function2, MutableState<T> mutableState, Continuation<? super SnapshotStateKt__ProduceStateKt$produceState$5> continuation) {
+        super(2, continuation);
+        this.FlutterError = function2;
+        this.ColorUtilsCompanion = mutableState;
+    }
+}

@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.appcompat.widget.LinearLayoutCompat xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto"
+    orientation="0"
+    tag="layout/overview_dialog_item_loading_0"
+    layout_width="-1"
+    layout_height="-2">
+    <androidx.cardview.widget.CardView
+        id="@+id/textDescription2"
+        layout_width="?attr/soma_spacing_stack_xxxl"
+        layout_height="?attr/soma_spacing_inline_sm"
+        layout_marginTop="?attr/soma_spacing_inset_sm"
+        NOT_FOUND_0x6="?attr/colorSecondary"
+        NOT_FOUND_0x7="?attr/soma_border_radius_medium"
+        NOT_FOUND_0x9="0"
+        NOT_FOUND_0xa="0"/>
+    <androidx.cardview.widget.CardView
+        id="@+id/textValue2"
+        layout_width="?attr/soma_spacing_stack_xxxl"
+        layout_height="?attr/soma_spacing_inline_sm"
+        layout_marginTop="?attr/soma_spacing_inset_sm"
+        NOT_FOUND_0x6="?attr/colorSecondary"
+        NOT_FOUND_0x7="?attr/soma_border_radius_medium"
+        NOT_FOUND_0x8="0"
+        NOT_FOUND_0xa="0"/>
+</androidx.appcompat.widget.LinearLayoutCompat>

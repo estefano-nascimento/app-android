@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="utf-8"?>
+<merge xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto"
+    layout_width="-1"
+    layout_height="-2">
+    <androidx.constraintlayout.widget.ConstraintLayout
+        layout_width="-1"
+        layout_height="-2">
+        <View
+            id="@+id/skeletonImage"
+            visibility="2"
+            layout_width="@dimen/soma_cell_skeleton_image_avatar_size"
+            layout_height="@dimen/soma_cell_skeleton_image_avatar_size"
+            layout_marginTop="@dimen/soma_spacing_stack_xs"
+            layout_marginBottom="@dimen/soma_spacing_stack_xs"
+            layout_marginStart="@dimen/soma_spacing_inline_xs"
+            NOT_FOUND_0x8="0"
+            NOT_FOUND_0xc="0"
+            NOT_FOUND_0xd="0"/>
+        <View
+            id="@+id/skeletonText"
+            layout_width="@dimen/soma_cell_skeleton_text_width"
+            layout_height="@dimen/soma_cell_skeleton_text_height"
+            layout_marginTop="@dimen/soma_spacing_stack_sm"
+            layout_marginBottom="@dimen/soma_spacing_stack_sm"
+            layout_marginStart="@dimen/soma_spacing_inline_xs"
+            layout_marginEnd="@dimen/soma_spacing_inline_xs"
+            NOT_FOUND_0x8="0"
+            NOT_FOUND_0x9="0"
+            NOT_FOUND_0xa="0"
+            NOT_FOUND_0xb="@+id/skeletonImage"
+            NOT_FOUND_0xd="0"/>
+    </androidx.constraintlayout.widget.ConstraintLayout>
+</merge>

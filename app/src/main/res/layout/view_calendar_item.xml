@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<br.com.xpinc.stock.commonsui.calendar.component.presentation.CalendarView xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto"
+    id="@+id/calendar"
+    tag="layout/view_calendar_item_0"
+    layout_width="-1"
+    layout_height="200dp"
+    NOT_FOUND_0x4="0"
+    NOT_FOUND_0x5="0"
+    NOT_FOUND_0x6="0"
+    NOT_FOUND_0x7="0"
+    NOT_FOUND_0x8="0"/>

@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    layout_width="-1"
+    layout_height="-1"
+    fillViewport="true">
+    <LinearLayout
+        orientation="1"
+        layout_width="-1"
+        layout_height="-2">
+        <androidx.appcompat.widget.AppCompatTextView
+            textColor="?android:attr/textColorPrimary"
+            id="@+id/question"
+            layout_width="-1"
+            layout_height="-2"
+            layout_marginTop="?attr/soma_spacing_inset_xl"
+            layout_marginStart="?attr/soma_spacing_inset_md"
+            layout_marginEnd="?attr/soma_spacing_inset_md"
+            style="@style/Soma.Heading.3"/>
+        <androidx.appcompat.widget.AppCompatTextView
+            textColor="?android:attr/textColorPrimary"
+            id="@+id/answer"
+            layout_width="-1"
+            layout_height="-2"
+            layout_marginTop="?attr/soma_spacing_inset_xl"
+            layout_marginStart="?attr/soma_spacing_inset_md"
+            layout_marginEnd="?attr/soma_spacing_inset_md"
+            style="@style/Soma.Paragraph"/>
+    </LinearLayout>
+</ScrollView>

@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<selector xmlns:android="http://schemas.android.com/apk/res/android">
+    <item
+        state_enabled="true"
+        drawable="@drawable/value_edittext_action_enable"/>
+    <item
+        state_enabled="false"
+        drawable="@drawable/value_edittext_action_disable"/>
+    <item drawable="@drawable/value_edittext_action_disable"/>
+</selector>

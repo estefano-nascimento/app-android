@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto"
+    gravity="0x11"
+    orientation="0"
+    background="?attr/soma_color_neutral_light_1"
+    layout_width="-1"
+    layout_height="48dp">
+    <View
+        id="@+id/view_description_skeleton"
+        background="?attr/soma_color_neutral_light_2"
+        layout_width="0dp"
+        layout_height="8dp"
+        layout_weight="1"
+        layout_marginStart="16dp"
+        layout_marginEnd="100dp"
+        NOT_FOUND_0x9="0"
+        NOT_FOUND_0xb="@+id/view_price_value_skeleton"
+        NOT_FOUND_0xd="0"
+        NOT_FOUND_0xe="0"/>
+    <View
+        id="@+id/view_price_value_skeleton"
+        background="?attr/soma_color_neutral_light_2"
+        layout_width="0dp"
+        layout_height="8dp"
+        layout_weight="0.5"
+        layout_marginEnd="16dp"
+        NOT_FOUND_0x9="0"
+        NOT_FOUND_0xa="0"
+        NOT_FOUND_0xc="@+id/view_description_skeleton"
+        NOT_FOUND_0xe="0"/>
+</LinearLayout>

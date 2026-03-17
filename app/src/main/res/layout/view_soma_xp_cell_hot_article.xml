@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto"
+    id="@+id/layoutHotArticle"
+    background="@drawable/bg_rectangle_radius"
+    padding="?attr/soma_spacing_inline_xs"
+    layout_width="-1"
+    layout_height="-2">
+    <com.xpinc.soma.typography.SomaTextView
+        textColor="?attr/soma_color_neutral_dark_1"
+        ellipsize="3"
+        id="@+id/tvTitle"
+        layout_width="-1"
+        layout_height="-2"
+        layout_marginBottom="?attr/soma_spacing_inline_xs"
+        NOT_FOUND_0xb="@+id/tvMessage"
+        NOT_FOUND_0xc="0"
+        NOT_FOUND_0xe="0"
+        style="@style/Soma.Caption"/>
+    <com.xpinc.soma.typography.SomaTextView
+        textColor="?attr/soma_color_neutral_dark_pure"
+        ellipsize="3"
+        id="@+id/tvMessage"
+        layout_width="-1"
+        layout_height="-2"
+        maxLines="2"
+        minLines="2"
+        NOT_FOUND_0xa="0"
+        NOT_FOUND_0xd="@+id/tvTitle"
+        style="@style/Soma.Heading4"/>
+</androidx.constraintlayout.widget.ConstraintLayout>

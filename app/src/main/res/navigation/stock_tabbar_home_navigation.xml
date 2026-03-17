@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="utf-8"?>
+<navigation xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto"
+    id="@+id/stock_tabbar_home_graph"
+    NOT_FOUND_0x8="@+id/stocks_tabbar_host">
+    <fragment
+        label="StockTabBarHostFragment"
+        name="br.com.xpinc.stock.tabbar.StockTabBarHostFragment"
+        id="@+id/stocks_tabbar_host">
+        <argument
+            name="stockPage"
+            defaultValue="stocks_home"
+            NOT_FOUND_0x4="string"/>
+        <action
+            id="@+id/to_stocks_native_home"
+            NOT_FOUND_0x5="@+id/stocks_native_home"
+            NOT_FOUND_0x6="@+id/stock_tabbar_home_graph"
+            NOT_FOUND_0x7="true"/>
+        <action
+            id="@+id/to_stocks_flutter_home"
+            NOT_FOUND_0x5="@+id/stocks_flutter_home"
+            NOT_FOUND_0x6="@+id/stock_tabbar_home_graph"
+            NOT_FOUND_0x7="true"/>
+    </fragment>
+    <fragment
+        label="StockMarketFragment"
+        name="br.com.xpinc.stock.presentation.StockMarketFragment"
+        id="@+id/stocks_native_home">
+        <argument
+            name="tab_index"
+            defaultValue="0"
+            NOT_FOUND_0x4="integer"/>
+        <argument
+            name="index-marginloan"
+            defaultValue="0"
+            NOT_FOUND_0x4="integer"/>
+    </fragment>
+    <fragment
+        label="StockTabBarHomeFlutterFragment"
+        name="br.com.xpinc.stock.tabbar.tabs.StockTabBarHomeFlutterFragment"
+        id="@+id/stocks_flutter_home"/>
+</navigation>

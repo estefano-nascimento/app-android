@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:height="42dp"
+    android:width="42dp"
+    android:viewportWidth="42"
+    android:viewportHeight="42">
+    <path
+        android:fillColor="?attr/soma_color_brand_pure"
+        android:pathData="M12,27h18v1.5L12,28.5z"
+        android:fillType="evenOdd"/>
+    <path
+        android:fillColor="#00000000"
+        android:pathData="M12,21l4.505,-3.884h9.248L30,13"
+        android:strokeColor="?attr/soma_color_brand_pure"
+        android:strokeWidth="1.5"
+        android:fillType="evenOdd"/>
+    <path
+        android:fillColor="#00000000"
+        android:pathData="M21,21m-20,0a20,20 0,1 1,40 0a20,20 0,1 1,-40 0"
+        android:strokeColor="?attr/soma_color_brand_pure"
+        android:strokeWidth="1.5"
+        android:fillType="evenOdd"/>
+</vector>

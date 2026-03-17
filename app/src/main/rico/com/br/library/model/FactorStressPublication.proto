@@ -1,0 +1,12 @@
+syntax = "proto3";
+package rico.com.br.library.model;
+
+option java_package = "rico.com.br.library.model";
+
+message FactorStressPublication {
+    string Stock = 1;
+    double Stress = 2;
+    double ValueCerm = 3;
+    int32 CodeFactorCERM = 4;
+    fixed32 FactorCERM = 5;
+}

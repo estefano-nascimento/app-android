@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto"
+    orientation="1"
+    id="@+id/root"
+    background="?attr/actionBarItemBackground"
+    layout_width="-2"
+    layout_height="-2">
+    <TextView
+        textColor="@color/gray_dark"
+        gravity="0x11"
+        id="@+id/text"
+        layout_width="-2"
+        layout_height="-2"
+        layout_margin="@dimen/margin_8"
+        NOT_FOUND_0xb="0"
+        NOT_FOUND_0xc="0"
+        NOT_FOUND_0xd="0"
+        NOT_FOUND_0xe="0"
+        style="@style/XPTextAppearance.H5"/>
+    <br.com.xp.components.XPProgressView
+        layout_gravity="0x11"
+        id="@+id/progressView"
+        visibility="1"
+        layout_width="@dimen/progress_tiny_size"
+        layout_height="@dimen/progress_tiny_size"
+        NOT_FOUND_0xa="false"
+        NOT_FOUND_0xb="0"
+        NOT_FOUND_0xc="0"
+        NOT_FOUND_0xd="0"
+        NOT_FOUND_0xe="0"
+        NOT_FOUND_0xf="5dp"/>
+</androidx.constraintlayout.widget.ConstraintLayout>

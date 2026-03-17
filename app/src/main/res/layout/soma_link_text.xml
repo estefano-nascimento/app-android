@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    gravity="0x11"
+    orientation="0"
+    layout_width="-2"
+    layout_height="-2">
+    <com.xpinc.soma.typography.SomaTextView
+        id="@+id/tvText"
+        layout_width="-2"
+        layout_height="-2"
+        lines="1"
+        style="@style/Soma.LinkText"/>
+    <androidx.appcompat.widget.AppCompatImageView
+        layout_gravity="0x11"
+        id="@+id/ivIcon"
+        layout_width="-2"
+        layout_height="-1"/>
+</LinearLayout>

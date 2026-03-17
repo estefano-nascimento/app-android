@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto"
+    orientation="0"
+    tag="layout/item_simple_linear_horizontal_0"
+    layout_width="-1"
+    layout_height="-2"
+    layout_marginTop="?attr/soma_spacing_inset_md"
+    layout_marginBottom="?attr/soma_spacing_inset_md">
+    <com.xpinc.soma.typography.SomaTextView
+        textColor="?android:attr/textColorSecondary"
+        tag="binding_1"
+        layout_width="-2"
+        layout_height="-2"
+        layout_alignParentStart="true"
+        style="@style/Soma.Description"/>
+    <com.xpinc.soma.typography.SomaTextView
+        tag="binding_2"
+        layout_width="-2"
+        layout_height="-2"
+        layout_alignParentEnd="true"
+        style="@style/Soma.Description"/>
+</RelativeLayout>

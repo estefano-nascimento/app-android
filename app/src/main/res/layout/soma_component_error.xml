@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto"
+    gravity="0x11"
+    layout_gravity="0x11"
+    orientation="1"
+    layout_width="-1"
+    layout_height="-1"
+    importantForAccessibility="1">
+    <ImageView
+        id="@+id/somaComponentErrorImageView"
+        layout_width="-2"
+        layout_height="-2"
+        importantForAccessibility="2"/>
+    <com.xpinc.soma.typography.SomaTextView
+        id="@+id/somaComponentErrorTextView"
+        layout_width="-2"
+        layout_height="-2"
+        layout_marginTop="@dimen/soma_spacing_inset_sm"
+        importantForAccessibility="2"
+        style="@style/Soma.Caption"/>
+</LinearLayout>

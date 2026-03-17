@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="utf-8"?>
+<merge xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto"
+    layout_width="-1"
+    layout_height="-2">
+    <androidx.appcompat.widget.AppCompatImageView
+        id="@+id/iv_card_transfer_error_refresh"
+        paddingLeft="?attr/soma_spacing_inset_md"
+        paddingRight="?attr/soma_spacing_inset_md"
+        layout_width="-2"
+        layout_height="-2"
+        layout_marginTop="?attr/soma_spacing_stack_xl"
+        paddingHorizontal="?attr/soma_spacing_inset_md"
+        NOT_FOUND_0xb="0"
+        NOT_FOUND_0xc="0"
+        NOT_FOUND_0xe="0"
+        NOT_FOUND_0xf="@drawable/ic_md_refresh_cw"
+        NOT_FOUND_0x10="?attr/soma_color_brand_2"/>
+    <com.xpinc.soma.typography.SomaTextView
+        textColor="?attr/soma_color_neutral_dark_1"
+        id="@+id/tv_card_transfer_error_message"
+        paddingLeft="?attr/soma_spacing_inset_md"
+        paddingRight="?attr/soma_spacing_inset_md"
+        layout_width="0dp"
+        layout_height="-2"
+        layout_marginTop="?attr/soma_spacing_stack_xxs"
+        layout_marginBottom="?attr/soma_spacing_stack_xl"
+        textAlignment="4"
+        paddingHorizontal="?attr/soma_spacing_inset_md"
+        NOT_FOUND_0xa="0"
+        NOT_FOUND_0xb="0"
+        NOT_FOUND_0xc="0"
+        NOT_FOUND_0xd="@+id/iv_card_transfer_error_refresh"
+        style="@style/Soma.Caption"/>
+</merge>

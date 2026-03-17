@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    orientation="1"
+    layout_width="-1"
+    layout_height="-2">
+    <br.com.xpinc.mobile.soma.cells.SomaXpStatusCell
+        id="@+id/somaXpStatusCell"
+        layout_width="-1"
+        layout_height="-2"/>
+    <br.com.xpinc.mobile.soma.sheetaction.ActionView
+        id="@+id/actionView"
+        paddingTop="?attr/soma_spacing_inline_xs"
+        paddingBottom="?attr/soma_spacing_inline_xs"
+        layout_width="-1"
+        layout_height="-2"
+        paddingVertical="?attr/soma_spacing_inline_xs"/>
+</LinearLayout>

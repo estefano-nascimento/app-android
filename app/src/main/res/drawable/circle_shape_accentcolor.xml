@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<layer-list xmlns:android="http://schemas.android.com/apk/res/android">
+    <item>
+        <shape
+            dither="true"
+            shape="1">
+            <solid color="?attr/soma_color_brand_pure"/>
+        </shape>
+    </item>
+</layer-list>

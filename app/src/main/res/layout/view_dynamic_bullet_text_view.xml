@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto"
+    orientation="0"
+    background="?attr/colorPrimary"
+    paddingBottom="@dimen/margin_16"
+    layout_width="-1"
+    layout_height="-2"
+    animateLayoutChanges="true"
+    paddingStart="@dimen/margin_24"
+    paddingEnd="@dimen/margin_24">
+    <TextView
+        textColor="?android:attr/textColorSecondary"
+        id="@+id/textViewDynamicTitle"
+        layout_width="-2"
+        layout_height="-2"
+        NOT_FOUND_0xc="@+id/textViewDynamicValue"
+        NOT_FOUND_0xd="0.5"
+        NOT_FOUND_0xf="0"
+        NOT_FOUND_0x10="0"
+        style="@style/XPTextAppearance.H5"/>
+    <TextView
+        textColor="?android:attr/textColorPrimary"
+        id="@+id/textViewDynamicValue"
+        layout_width="-1"
+        layout_height="-2"
+        layout_marginStart="@dimen/margin_16"
+        NOT_FOUND_0xb="0"
+        NOT_FOUND_0xd="0.5"
+        NOT_FOUND_0xe="@+id/textViewDynamicTitle"
+        NOT_FOUND_0x10="0"
+        style="@style/XPTextAppearance.H4"/>
+</LinearLayout>

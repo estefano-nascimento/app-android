@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto"
+    orientation="0"
+    layout_width="-1"
+    layout_height="-2">
+    <TextView
+        textColor="@color/deprecated_gray_16"
+        id="@+id/textViewCardItemLabel"
+        layout_width="-1"
+        layout_height="-2"
+        textAlignment="2"
+        NOT_FOUND_0xa="0"
+        NOT_FOUND_0xb="0"
+        NOT_FOUND_0xd="0"
+        style="@style/XPTextAppearance.H5"/>
+    <TextView
+        textSize="@dimen/text_h5"
+        textColor="@color/white_xp"
+        id="@+id/textViewCardItemValue"
+        layout_width="-1"
+        layout_height="22dp"
+        layout_marginTop="@dimen/margin_4"
+        layout_marginBottom="@dimen/margin_32"
+        NOT_FOUND_0x9="0"
+        NOT_FOUND_0xa="0"
+        NOT_FOUND_0xb="0"
+        NOT_FOUND_0xc="@+id/textViewCardItemLabel"
+        style="@style/XPTextAppearance.H4"/>
+</androidx.constraintlayout.widget.ConstraintLayout>

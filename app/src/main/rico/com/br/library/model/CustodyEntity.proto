@@ -1,0 +1,21 @@
+syntax = "proto3";
+package rico.com.br.library.model;
+
+option java_package = "rico.com.br.library.model";
+
+message CustodyEntity {
+    fixed32 ClientCode = 1;
+    string Stock = 2;
+    int32 Exchange = 3;
+    int32 Module = 4;
+    double Quantity = 5;
+    double GainLoss = 6;
+    double GainLossReported = 7;
+    double GainLossProjected = 8;
+    double Average = 9;
+    double OpeningQuantity = 10;
+    fixed64 AvailableQuantity = 11;
+    double BTCQuantity = 12;
+    double TotalQuantity = 13;
+    double ProjectedQuantity = 14;
+}

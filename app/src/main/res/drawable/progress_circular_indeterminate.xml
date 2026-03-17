@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<rotate xmlns:android="http://schemas.android.com/apk/res/android" android:toDegrees="360">
+    <shape
+        shape="3"
+        innerRadiusRatio="2.5"
+        useLevel="true"
+        thickness="2dp">
+        <gradient
+            startColor="?attr/colorAccent"
+            endColor="@color/transparent"
+            angle="0"
+            type="2"
+            centerColor="?attr/colorAccent"/>
+    </shape>
+</rotate>

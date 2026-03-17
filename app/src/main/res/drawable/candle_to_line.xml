@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<animated-vector xmlns:android="http://schemas.android.com/apk/res/android" xmlns:aapt="http://schemas.android.com/aapt" drawable="@drawable/_candle_to_line__0_res_0x7f08000e">
+    <target
+        name="path"
+        animation="@drawable/_candle_to_line__1_res_0x7f08000f"/>
+    <target
+        name="path_4"
+        animation="@drawable/_candle_to_line__2_res_0x7f080010"/>
+    <target
+        name="path_8"
+        animation="@drawable/_candle_to_line__3_res_0x7f080011"/>
+</animated-vector>

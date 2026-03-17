@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.recyclerview.widget.RecyclerView xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto"
+    orientation="0"
+    id="@+id/recyclerViewServices"
+    tag="layout/item_cell_service_section_0"
+    clipToPadding="false"
+    layout_width="-1"
+    layout_height="-2"
+    overScrollMode="2"
+    paddingStart="?attr/soma_spacing_stack_xs"
+    NOT_FOUND_0x8="androidx.recyclerview.widget.LinearLayoutManager"/>

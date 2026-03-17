@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<shape xmlns:android="http://schemas.android.com/apk/res/android" shape="1">
+    <padding
+        left="6dp"
+        top="6dp"
+        right="6dp"
+        bottom="6dp"/>
+    <size
+        height="32dp"
+        width="32dp"/>
+    <solid color="?attr/colorAccent"/>
+</shape>

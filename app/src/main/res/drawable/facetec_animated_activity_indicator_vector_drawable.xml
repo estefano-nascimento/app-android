@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<animated-vector xmlns:android="http://schemas.android.com/apk/res/android" xmlns:aapt="http://schemas.android.com/aapt" drawable="@drawable/_facetec_animated_activity_indicator_vector_drawable__0_res_0x7f080014">
+    <target
+        name="backCircleGroup"
+        animation="@drawable/_facetec_animated_activity_indicator_vector_drawable__1_res_0x7f080015"/>
+    <target
+        name="backCircleGroup"
+        animation="@drawable/_facetec_animated_activity_indicator_vector_drawable__2_res_0x7f080016"/>
+    <target
+        name="backCirclePath"
+        animation="@drawable/_facetec_animated_activity_indicator_vector_drawable__3_res_0x7f080017"/>
+    <target
+        name="frontCircleGroup"
+        animation="@drawable/_facetec_animated_activity_indicator_vector_drawable__4_res_0x7f080018"/>
+    <target
+        name="frontCircleGroup"
+        animation="@drawable/_facetec_animated_activity_indicator_vector_drawable__5_res_0x7f080019"/>
+    <target
+        name="frontCirclePath"
+        animation="@drawable/_facetec_animated_activity_indicator_vector_drawable__6_res_0x7f08001a"/>
+</animated-vector>

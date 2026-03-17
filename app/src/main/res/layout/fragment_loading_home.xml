@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ViewFlipper xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto"
+    tag="layout/fragment_loading_home_0"
+    layout_width="-1"
+    layout_height="-1">
+    <include
+        NOT_FOUND_0x6="0"
+        NOT_FOUND_0x7="0"
+        NOT_FOUND_0x8="0"
+        NOT_FOUND_0x9="0"
+        layout="@layout/fragment_home_skeleton"/>
+    <br.com.xpinc.mobile.soma.error.SomaXpErrorView
+        tag="binding_1"
+        layout_width="-1"
+        layout_height="-1"
+        layout_marginTop="?attr/soma_spacing_inline_lg"
+        NOT_FOUND_0x4="@string/default_subtitle_error"
+        NOT_FOUND_0x5="@string/default_error_title"
+        style="@style/SomaXp.ErrorViewTheme.Inverse"/>
+</ViewFlipper>

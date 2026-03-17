@@ -1,0 +1,12 @@
+syntax = "proto3";
+package rico.com.br.library.model;
+
+option java_package = "rico.com.br.library.model";
+
+message ResetEverythingRequest {
+    int32 ClientCode = 1;
+    fixed32 Module = 2;
+    repeated string Stock = 3;
+    bool CancelPendingOrders = 4;
+    fixed32 TimeInForce = 5;
+}

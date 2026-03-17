@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8"?>
+<navigation xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto" NOT_FOUND_0xa="@+id/order_detail">
+    <fragment
+        label="SurveyQuestionFragment"
+        name="br.com.xpinc.trading.orderdetail.presentation.view.StockTradingDetailFragment"
+        id="@+id/order_detail">
+        <action
+            id="@+id/action_edit"
+            NOT_FOUND_0x4="@+id/edit_order"
+            NOT_FOUND_0x5="@anim/enter_from_right"
+            NOT_FOUND_0x6="@anim/exit_to_left"
+            NOT_FOUND_0x7="@anim/enter_from_left"
+            NOT_FOUND_0x8="@anim/exit_to_right"
+            NOT_FOUND_0x9="false">
+            <argument
+                name="myString"
+                NOT_FOUND_0x3="string"/>
+        </action>
+    </fragment>
+    <fragment
+        label="StockTradingOrderEditFragment"
+        name="br.com.xpinc.trading.orderdetail.presentation.view.StockTradingEditOrderFragment"
+        id="@+id/edit_order"/>
+</navigation>

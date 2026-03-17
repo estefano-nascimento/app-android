@@ -1,0 +1,53 @@
+syntax = "proto3";
+package rico.com.br.library.model;
+
+option java_package = "rico.com.br.library.model";
+
+import "rico/com/br/library/model/AuthUrlRequest.proto";
+import "rico/com/br/library/model/HandShakeRequest.proto";
+import "rico/com/br/library/model/ListLimitRequest.proto";
+import "rico/com/br/library/model/ListClientsRequest.proto";
+import "rico/com/br/library/model/QuoteRequest.proto";
+import "rico/com/br/library/model/ResetEverythingRequest.proto";
+import "rico/com/br/library/model/ReversePositionRequest.proto";
+import "rico/com/br/library/model/SubscriberRequest.proto";
+import "rico/com/br/library/model/WatchDogRequest.proto";
+import "rico/com/br/library/model/SearchStockRequest.proto";
+import "rico/com/br/library/model/TradesRequest.proto";
+import "rico/com/br/library/model/SecurityListRequest.proto";
+import "rico/com/br/library/model/OfferBookRequest.proto";
+import "rico/com/br/library/model/NewOrderRequest.proto";
+import "rico/com/br/library/model/ListOrdersRequest.proto";
+import "rico/com/br/library/model/CancelOrderRequest.proto";
+import "rico/com/br/library/model/ChangeOrderRequest.proto";
+import "rico/com/br/library/model/ListCustodyRequest.proto";
+import "rico/com/br/library/model/FactorStressRequest.proto";
+import "rico/com/br/library/model/PushConfirmationRequest.proto";
+import "rico/com/br/library/model/GenioSimulateRequest.proto";
+
+message RequestBase {
+    fixed32 RequestId = 1;
+    string Token = 2;
+    bool Streamable = 4;
+    AuthUrlRequest AuthUrlRequest = 1022;
+    HandShakeRequest HandShakeRequest = 1001;
+    ListLimitRequest ListLimitRequest = 1011;
+    ListClientsRequest ListClientsRequest = 1024;
+    QuoteRequest QuoteRequest = 1016;
+    ResetEverythingRequest ResetEverythingRequest = 1017;
+    ReversePositionRequest ReversePositionRequest = 1018;
+    SearchStockRequest SearchStockRequest = 1025;
+    SubscriberRequest SubscriberRequest = 1019;
+    WatchDogRequest WatchDogRequest = 1040;
+    TradesRequest TradesRequest = 1005;
+    SecurityListRequest SecurityListRequest = 1008;
+    OfferBookRequest OfferBookRequest = 1015;
+    NewOrderRequest NewOrderRequest = 1012;
+    ListOrdersRequest ListOrdersRequest = 1007;
+    CancelOrderRequest CancelOrdersRequest = 1004;
+    ChangeOrderRequest ChangeOrderRequest = 1006;
+    ListCustodyRequest ListCustodyRequest = 1002;
+    FactorStressRequest FactorStressRequest = 1027;
+    PushConfirmationRequest PushConfirmationRequest = 1066;
+    GenioSimulateRequest GenioSimulateRequest = 1068;
+}

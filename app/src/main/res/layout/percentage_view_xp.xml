@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    layout_width="-2"
+    layout_height="-2">
+    <ProgressBar
+        id="@+id/progressBar"
+        background="@drawable/progress_circle_shape"
+        layout_width="@dimen/progress_large_size"
+        layout_height="@dimen/progress_large_size"
+        max="100"
+        progress="75"
+        indeterminate="false"
+        progressDrawable="@drawable/progress_view_drawable"
+        layout_centerInParent="true"
+        style="?android:attr/progressBarStyleHorizontal"/>
+    <ProgressBar
+        id="@+id/progressBarBackground"
+        background="@drawable/progress_invisible_circle_shape"
+        layout_width="76dp"
+        layout_height="76dp"
+        max="100"
+        progress="75"
+        indeterminate="false"
+        progressDrawable="@drawable/progress_view_drawable"
+        style="?android:attr/progressBarStyleHorizontal"/>
+    <TextView
+        layout_width="-2"
+        layout_height="-2"
+        layout_centerInParent="true"/>
+</RelativeLayout>

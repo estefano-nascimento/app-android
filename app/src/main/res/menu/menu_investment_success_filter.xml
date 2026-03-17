@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <group id="@+id/group_filter_search">
+        <item
+            icon="@drawable/ic_md_message_square"
+            id="@+id/info_menu"
+            title="@string/menu_description"
+            NOT_FOUND_0x3="?attr/colorPrimaryLight"
+            NOT_FOUND_0x4="0x2"/>
+    </group>
+</menu>

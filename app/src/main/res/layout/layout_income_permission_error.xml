@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto"
+    gravity="0x10"
+    orientation="1"
+    background="?attr/somaBackgroundColor"
+    padding="?attr/soma_spacing_stack_xl"
+    layout_width="-1"
+    layout_height="-1">
+    <ImageView
+        id="@+id/imageView"
+        layout_width="24dp"
+        layout_height="24dp"
+        tint="?android:attr/textColorPrimary"
+        NOT_FOUND_0xb="@drawable/ic_md_info"/>
+    <TextView
+        textColor="?android:attr/textColorPrimary"
+        id="@+id/textViewErrorTitle"
+        layout_width="-1"
+        layout_height="-2"
+        layout_marginTop="?attr/soma_spacing_stack_sm"
+        text="@string/write_external_extorage_permission_denied_title"
+        style="@style/Soma.Heading2"/>
+    <TextView
+        textColor="?attr/soma_color_neutral_light_3"
+        id="@+id/textViewSubtitle"
+        layout_width="-1"
+        layout_height="-2"
+        layout_marginTop="?attr/soma_spacing_stack_xs"
+        text="@string/fragment_failure_verify_connection"
+        style="@style/Soma.Heading4"/>
+    <com.xpinc.soma.buttons.SomaButton
+        id="@+id/buttonRefresh"
+        layout_width="-2"
+        layout_height="-2"
+        layout_marginTop="40dp"
+        text="@string/fragment_failure_message_try_again_button"
+        style="@style/Soma.Button.Ghost.MD"/>
+</LinearLayout>

@@ -1,0 +1,82 @@
+syntax = "proto3";
+package rico.com.br.library.model;
+
+option java_package = "rico.com.br.library.model";
+
+message StockEntity {
+    string Stock = 1;
+    string Description = 2;
+    oneof MinOrderQuantity {
+        double MinOrderQuantityValue = 3;
+    }
+    int32 Exchange = 4;
+    oneof ContractMultiplier {
+        double ContractMultiplierValue = 5;
+    }
+    oneof PriceDivisor {
+        double PriceDivisorValue = 6;
+    }
+    oneof Multiplier {
+        double MultiplierValue = 7;
+    }
+    string SecurityType = 8;
+    string Asset = 9;
+    oneof MinPriceIncrement {
+        double MinPriceIncrementValue = 10;
+    }
+
+    /// ID do papel
+    string ID = 11;
+
+    /// ID da origem do papel
+    string IDSource = 12;
+
+    /// Status final do papel para exibição.
+    int32 Status = 16;
+
+    /// Status da bolsa
+    string ExchangeStatus = 17;
+
+    /// Status do papel
+    string StockStatus = 18;
+
+    /// Código do exchange
+    string SecurityExchange = 20;
+
+    /// Numero de casas decimais utilizado no valor do ativo
+    int32 DecimalPlaces = 21;
+
+    /// Short Security Type
+    string ShortSecurityType = 28;
+
+    /// Short Security Sub Type
+    int32 ShortSecuritySubType = 29;
+
+    /// Preço strike de opções. Disponível somente para opções.
+    double StrikePrice = 13;
+
+    /// Data de vencimento de uma opção. Disponível somente para opções.
+    fixed64 MaturityDate = 14;
+
+    /// Indica a ação que essa entidade sofreu.
+    fixed32 UpdateAction = 15;
+
+    /// Indexador Moeda
+    double CurrencyIndex = 22;
+
+    /// Identifica se é uma opção de compra (put) ou venda (call). Disponível somente para opções.
+    int32 PutOrCall = 23;
+
+    /// Identifica o tipo de opção. Disponível somente para opções.
+    int32 ExerciseStyle = 24;
+
+    /// Identifica a ação raiz da opção. Disponível somente para opções.
+    string UnderlyingSymbol = 25;
+
+    /// Data de vencimento de uma opção. Disponível somente para opções.
+    int64 MaturityDateUnix = 26;
+
+    /// Hora da ultima atualização que e esse ativo sofreu.
+    fixed64 LastUpdateUnix = 27;
+
+}

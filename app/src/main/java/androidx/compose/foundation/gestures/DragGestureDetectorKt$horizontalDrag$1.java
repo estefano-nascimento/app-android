@@ -1,0 +1,29 @@
+package androidx.compose.foundation.gestures;
+
+import kotlin.Metadata;
+import kotlin.coroutines.Continuation;
+import kotlin.coroutines.jvm.internal.ContinuationImpl;
+import kotlin.coroutines.jvm.internal.DebugMetadata;
+
+/* JADX INFO: loaded from: classes2.dex */
+@Metadata(k = 3, mv = {1, 8, 0}, xi = 48)
+@DebugMetadata(ColorUtils = "horizontalDrag-jO51t88", ColorUtilsCompanion = "DragGestureDetector.kt", FlutterError = "androidx.compose.foundation.gestures.DragGestureDetectorKt", IsEnabledMessage = {0, 0, 0, 0}, IsEnabledMessageCompanion = {884}, ToggleMessage = {"L$0", "L$1", "L$2", "L$3"}, ToggleMessageCompanion = {"onDrag", "$this$drag_u2dVnAYq1g$iv", "$this$awaitDragOrUp_u2djO51t88$iv$iv", "pointer$iv$iv"})
+final class DragGestureDetectorKt$horizontalDrag$1 extends ContinuationImpl {
+    Object ColorUtils;
+    Object ColorUtilsCompanion;
+    Object FlutterError;
+    Object IsEnabledMessage;
+    int IsEnabledMessageCompanion;
+    /* synthetic */ Object ToggleMessage;
+
+    @Override // kotlin.coroutines.jvm.internal.BaseContinuationImpl
+    public final Object invokeSuspend(Object obj) {
+        this.ToggleMessage = obj;
+        this.IsEnabledMessageCompanion |= Integer.MIN_VALUE;
+        return DragGestureDetectorKt.IsEnabledMessage(null, 0L, null, this);
+    }
+
+    DragGestureDetectorKt$horizontalDrag$1(Continuation<? super DragGestureDetectorKt$horizontalDrag$1> continuation) {
+        super(continuation);
+    }
+}

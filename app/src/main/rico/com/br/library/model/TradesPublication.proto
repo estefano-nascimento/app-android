@@ -1,0 +1,11 @@
+syntax = "proto3";
+package rico.com.br.library.model;
+
+option java_package = "rico.com.br.library.model";
+
+import "rico/com/br/library/model/TradeEntity.proto";
+
+message TradesPublication {
+    string Stock = 1;
+    TradeEntity Trade = 2;
+}

@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.appcompat.widget.Toolbar xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto"
+    layout_gravity="0x1"
+    id="@+id/somaToolbar"
+    background="?attr/soma_color_neutral_light_pure"
+    layout_width="-1"
+    layout_height="?attr/actionBarSize"
+    NOT_FOUND_0x5="1"
+    NOT_FOUND_0x6="@drawable/ic_sm_close"/>

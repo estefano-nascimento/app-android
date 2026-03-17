@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto"
+    gravity="0x11"
+    orientation="0"
+    paddingTop="@dimen/margin_8"
+    paddingBottom="@dimen/margin_8"
+    descendantFocusability="2"
+    layout_width="-1"
+    layout_height="-2">
+    <TextView
+        textSize="@dimen/text_h4"
+        textColor="?attr/soma_color_neutral_dark_pure"
+        id="@+id/textViewOptionText"
+        layout_width="0dp"
+        layout_height="-2"
+        layout_weight="0.1"/>
+    <ImageView
+        id="@+id/smallBallItem"
+        visibility="2"
+        layout_width="8dp"
+        layout_height="8dp"
+        layout_marginEnd="@dimen/margin_8"
+        NOT_FOUND_0xd="@drawable/circle_shape_accentcolor"
+        style="@style/XPTextAppearance.H4"/>
+</LinearLayout>

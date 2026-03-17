@@ -1,0 +1,47 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.facebook.shimmer.ShimmerFrameLayout xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto"
+    paddingTop="?attr/soma_spacing_inline_xs"
+    paddingBottom="?attr/soma_spacing_inline_xs"
+    layout_width="-1"
+    layout_height="-2"
+    NOT_FOUND_0x12="@dimen/soma_skeleton_shimmer_alpha">
+    <androidx.constraintlayout.widget.ConstraintLayout
+        layout_width="-1"
+        layout_height="-2">
+        <View
+            id="@+id/soma_xp_cell_icon_skeleton"
+            background="@drawable/bg_list_icon"
+            layout_width="@dimen/icon_default"
+            layout_height="@dimen/icon_default"
+            layout_marginLeft="?attr/soma_spacing_inline_xs"
+            layout_marginStart="?attr/soma_spacing_inline_xs"
+            NOT_FOUND_0xc="0"
+            NOT_FOUND_0xf="0"
+            NOT_FOUND_0x11="0"/>
+        <View
+            id="@+id/soma_cell_step_title"
+            background="?attr/soma_color_neutral_light_1"
+            layout_width="0dp"
+            layout_height="?attr/soma_spacing_inline_xs"
+            layout_marginLeft="?attr/soma_spacing_inline_xs"
+            layout_marginRight="?attr/soma_spacing_inline_xs"
+            layout_marginStart="?attr/soma_spacing_inline_xs"
+            layout_marginEnd="?attr/soma_spacing_inline_xs"
+            NOT_FOUND_0xd="0"
+            NOT_FOUND_0xe="@+id/soma_xp_cell_icon_skeleton"
+            NOT_FOUND_0x11="@+id/soma_xp_cell_icon_skeleton"/>
+        <View
+            id="@+id/soma_cell_step_description"
+            background="?attr/soma_color_neutral_light_1"
+            layout_width="0dp"
+            layout_height="?attr/soma_spacing_inline_xs"
+            layout_marginTop="?attr/soma_spacing_inline_xxs"
+            layout_marginRight="?attr/soma_spacing_inline_xs"
+            layout_marginEnd="?attr/soma_spacing_inline_xs"
+            NOT_FOUND_0xb="5"
+            NOT_FOUND_0xc="0"
+            NOT_FOUND_0xd="0"
+            NOT_FOUND_0xf="@+id/soma_cell_step_title"
+            NOT_FOUND_0x10="@+id/soma_cell_step_title"/>
+    </androidx.constraintlayout.widget.ConstraintLayout>
+</com.facebook.shimmer.ShimmerFrameLayout>

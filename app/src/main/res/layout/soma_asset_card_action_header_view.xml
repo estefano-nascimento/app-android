@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="utf-8"?>
+<merge xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto"
+    layout_width="-1"
+    layout_height="-2">
+    <LinearLayout
+        orientation="0"
+        id="@+id/soma_asset_card_header_icons"
+        layout_width="-2"
+        layout_height="?attr/soma_spacing_inset_lg"
+        NOT_FOUND_0x8="@+id/soma_asset_card_header_label"
+        NOT_FOUND_0xa="0"
+        NOT_FOUND_0xc="0"/>
+    <com.xpinc.soma.typography.SomaTextView
+        id="@+id/soma_asset_card_header_label"
+        layout_width="0dp"
+        layout_height="0dp"
+        layout_marginEnd="?attr/soma_spacing_inline_xxs"
+        NOT_FOUND_0x6="@+id/soma_asset_card_header_icons"
+        NOT_FOUND_0x8="@+id/soma_asset_card_header_actions"
+        NOT_FOUND_0x9="@+id/soma_asset_card_header_icons"
+        NOT_FOUND_0xc="@+id/soma_asset_card_header_icons"
+        style="@style/Soma.Description"/>
+    <LinearLayout
+        orientation="0"
+        id="@+id/soma_asset_card_header_actions"
+        layout_width="-2"
+        layout_height="?attr/soma_spacing_inset_lg"
+        NOT_FOUND_0x6="@+id/soma_asset_card_header_icons"
+        NOT_FOUND_0x7="0"
+        NOT_FOUND_0x9="@+id/soma_asset_card_header_label"
+        NOT_FOUND_0xc="@+id/soma_asset_card_header_icons"/>
+    <br.com.xpinc.soma.assetcard.components.SomaAssetCardTitleView
+        id="@+id/soma_asset_card_title"
+        layout_width="0dp"
+        layout_height="-2"
+        layout_marginTop="?attr/soma_spacing_stack_xxs"
+        NOT_FOUND_0x7="0"
+        NOT_FOUND_0xa="0"
+        NOT_FOUND_0xb="@+id/soma_asset_card_header_label"/>
+</merge>

@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.coordinatorlayout.widget.CoordinatorLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    layout_width="-1"
+    layout_height="-1">
+    <ScrollView
+        layout_width="-1"
+        layout_height="-2"
+        fillViewport="true">
+        <LinearLayout
+            orientation="1"
+            id="@+id/contentContainer"
+            paddingBottom="@dimen/soma_spacing_stack_xxxl"
+            layout_width="-1"
+            layout_height="-2"/>
+    </ScrollView>
+    <LinearLayout
+        layout_gravity="0x50"
+        orientation="1"
+        id="@+id/riskGeniusContainer"
+        paddingBottom="@dimen/soma_spacing_stack_xl"
+        layout_width="-1"
+        layout_height="-2"
+        layout_alignParentBottom="true"
+        layout_centerHorizontal="true"/>
+    <LinearLayout
+        layout_gravity="0x50"
+        orientation="1"
+        id="@+id/footerContainer"
+        layout_width="-1"
+        layout_height="-2"/>
+</androidx.coordinatorlayout.widget.CoordinatorLayout>

@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="utf-8"?>
+<selector xmlns:android="http://schemas.android.com/apk/res/android">
+    <item state_enabled="false">
+        <shape shape="0">
+            <corners radius="@dimen/soma_border_radius_pill"/>
+            <stroke
+                width="@dimen/soma_tag_filter_stroke_width"
+                color="?attr/somaTagFilterChipStrokeColorDisabledToken"/>
+            <solid color="?attr/somaTagFilterChipBackgroundColorDisabledToken"/>
+        </shape>
+    </item>
+    <item
+        state_enabled="true"
+        state_selected="true">
+        <shape shape="0">
+            <corners radius="@dimen/soma_border_radius_pill"/>
+            <stroke
+                width="@dimen/soma_tag_filter_stroke_width"
+                color="?attr/somaTagFilterChipStrokeColorEnabledSelectedToken"/>
+            <solid color="?attr/somaTagFilterChipBackgroundColorEnabledSelectedToken"/>
+        </shape>
+    </item>
+    <item state_selected="false">
+        <shape shape="0">
+            <corners radius="@dimen/soma_border_radius_pill"/>
+            <stroke
+                width="@dimen/soma_tag_filter_stroke_width"
+                color="?attr/somaTagFilterChipStrokeColorEnabledUnselectedToken"/>
+            <solid color="?attr/somaTagFilterChipBackgroundColorEnabledUnselectedToken"/>
+        </shape>
+    </item>
+</selector>

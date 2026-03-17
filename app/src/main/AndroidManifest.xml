@@ -1,0 +1,1910 @@
+<?xml version="1.0" encoding="utf-8"?>
+<manifest xmlns:android="http://schemas.android.com/apk/res/android"
+    android:versionCode="2027031215"
+    versionName="4.152.3"
+    compileSdkVersion="35"
+    compileSdkVersionCodename="15"
+    android:requiredSplitTypes="base__abi,base__density"
+    android:splitTypes=""
+    package="br.com.rico.mobile"
+    platformBuildVersionCode="35"
+    platformBuildVersionName="15">
+    <uses-sdk
+        minSdkVersion="23"
+        targetSdkVersion="35"/>
+    <permission
+        label="@string/app_navigation_between_apps"
+        name="br.com.rico.mobile.permission.OPEN_DEEPLINK_ACTIVITY"
+        protectionLevel="0x2"
+        description="@string/app_name"/>
+    <uses-permission name="android.permission.INTERNET"/>
+    <uses-permission name="android.permission.ACCESS_NETWORK_STATE"/>
+    <uses-permission name="android.permission.ACCESS_WIFI_STATE"/>
+    <uses-permission
+        name="android.permission.READ_EXTERNAL_STORAGE"
+        maxSdkVersion="32"/>
+    <uses-permission name="android.permission.USE_BIOMETRIC"/>
+    <uses-permission name="android.permission.ACCESS_COARSE_LOCATION"/>
+    <uses-permission name="android.permission.ACCESS_FINE_LOCATION"/>
+    <uses-permission name="android.permission.POST_NOTIFICATIONS"/>
+    <uses-permission name="android.permission.RECORD_AUDIO"/>
+    <uses-permission name="android.permission.CAMERA"/>
+    <uses-permission name="android.permission.READ_CALENDAR"/>
+    <uses-permission name="android.permission.WRITE_CALENDAR"/>
+    <uses-permission name="br.com.rico.mobile.permission.OPEN_DEEPLINK_ACTIVITY"/>
+    <queries>
+        <package android:name="com.fliper.app"/>
+        <package android:name="com.instagram.android"/>
+        <package android:name="com.twitter.android"/>
+        <package android:name="com.facebook.katana"/>
+        <package android:name="com.whatsapp"/>
+        <intent>
+            <action android:name="android.intent.action.GET_CONTENT"/>
+            <data android:mimeType="*/*"/>
+        </intent>
+        <intent>
+            <action android:name="android.support.customtabs.action.CustomTabsService"/>
+        </intent>
+        <package android:name="com.google.android.apps.maps"/>
+        <intent>
+            <action android:name="android.intent.action.VIEW"/>
+            <category android:name="android.intent.category.BROWSABLE"/>
+            <data android:scheme="https"/>
+        </intent>
+        <intent>
+            <action android:name="com.appsflyer.referrer.INSTALL_PROVIDER"/>
+        </intent>
+        <intent>
+            <action android:name="android.intent.action.SENDTO"/>
+            <data
+                android:scheme="smsto"
+                android:host="*"/>
+        </intent>
+        <intent>
+            <action android:name="android.intent.action.TTS_SERVICE"/>
+        </intent>
+    </queries>
+    <uses-permission name="android.permission.WAKE_LOCK"/>
+    <uses-permission name="android.permission.USE_FINGERPRINT"/>
+    <uses-feature name="android.hardware.camera.any"/>
+    <uses-permission name="android.permission.WRITE_EXTERNAL_STORAGE"/>
+    <uses-permission name="com.google.android.c2dm.permission.RECEIVE"/>
+    <uses-permission name="android.permission.CHANGE_WIFI_STATE"/>
+    <uses-permission name="android.permission.QUERY_ALL_PACKAGES"/>
+    <uses-feature
+        glEsVersion="0x20000"
+        required="true"/>
+    <uses-permission name="com.google.android.providers.gsf.permission.READ_GSERVICES"/>
+    <uses-permission name="com.google.android.finsky.permission.BIND_GET_INSTALL_REFERRER_SERVICE"/>
+    <uses-permission name="com.google.android.gms.permission.AD_ID"/>
+    <uses-permission name="android.permission.RECEIVE_BOOT_COMPLETED"/>
+    <uses-permission name="android.permission.FOREGROUND_SERVICE"/>
+    <permission
+        name="br.com.rico.mobile.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION"
+        protectionLevel="0x2"/>
+    <uses-permission name="br.com.rico.mobile.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION"/>
+    <uses-feature
+        name="android.hardware.camera.front"
+        required="false"/>
+    <uses-feature
+        name="android.hardware.camera2.full"
+        required="false"/>
+    <uses-feature
+        name="android.hardware.camera"
+        required="false"/>
+    <uses-feature
+        name="android.hardware.camera.autofocus"
+        required="false"/>
+    <uses-feature
+        name="android.hardware.camera.flash"
+        required="false"/>
+    <uses-feature
+        name="android.hardware.screen.landscape"
+        required="false"/>
+    <uses-feature
+        name="android.hardware.wifi"
+        required="false"/>
+    <uses-permission name="android.permission.READ_PHONE_STATE"/>
+    <uses-permission name="android.permission.READ_PHONE_NUMBERS"/>
+    <uses-permission name="android.permission.GET_ACCOUNTS"/>
+    <uses-permission name="android.permission.READ_CONTACTS"/>
+    <uses-permission name="android.permission.BLUETOOTH_CONNECT"/>
+    <uses-permission name="android.permission.HIDE_OVERLAY_WINDOWS"/>
+    <application
+        theme="@style/AppTheme"
+        label="@string/app_name"
+        android:icon="@mipmap/ic_launcher"
+        name="br.com.xp.carteira.CustomApplication"
+        allowBackup="false"
+        hardwareAccelerated="true"
+        largeHeap="true"
+        supportsRtl="true"
+        android:extractNativeLibs="false"
+        fullBackupContent="@xml/backup_descriptor"
+        resizeableActivity="false"
+        networkSecurityConfig="@xml/network_security_config"
+        roundIcon="@mipmap/ic_launcher_round"
+        appComponentFactory="androidx.core.app.CoreComponentFactory"
+        requestLegacyExternalStorage="true">
+        <meta-data
+            android:name="firebase_crashlytics_collection_enabled"
+            android:value="true"/>
+        <meta-data
+            android:name="com.google.firebase.messaging.default_notification_icon"
+            resource="@drawable/ic_notification"/>
+        <meta-data
+            android:name="com.google.firebase.messaging.default_notification_color"
+            resource="@color/soma_color_neutral_dark_pure"/>
+        <receiver
+            name="br.com.xp.carteira.messaging.NotificationClickReceiver"
+            android:exported="false"/>
+        <activity
+            theme="@style/XPInc.Splash.Theme"
+            label="@string/app_name"
+            android:name="br.com.xp.carteira.splash.presentation.SplashActivity"
+            android:exported="true">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN"/>
+                <category android:name="android.intent.category.LAUNCHER"/>
+            </intent-filter>
+            <intent-filter>
+                <action android:name="android.intent.action.VIEW"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+                <category android:name="android.intent.category.BROWSABLE"/>
+                <data
+                    android:scheme="rico"
+                    android:host="@string/splash"/>
+            </intent-filter>
+            <intent-filter android:autoVerify="true">
+                <action android:name="android.intent.action.VIEW"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+                <category android:name="android.intent.category.BROWSABLE"/>
+                <data android:scheme="https"/>
+                <data android:host="@string/one_link_host_xpi"/>
+                <data android:host="@string/one_link_host_xp"/>
+                <data android:host="@string/one_link_host_ricocomvc"/>
+                <data android:host="@string/one_link_host_ricocomv"/>
+                <data android:host="@string/one_link_host_clear"/>
+            </intent-filter>
+        </activity>
+        <activity
+            theme="@style/XpTheme.Light"
+            android:name="br.com.xp.push.approvals.presentation.NotificationIntentActivity"/>
+        <activity
+            theme="@style/XpTheme.Light"
+            android:name="br.com.xp.carteira.wallet.WalletActivity"
+            android:exported="true"
+            screenOrientation="1">
+            <intent-filter>
+                <action android:name="br.com.xp.carteira.a2a"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+            </intent-filter>
+        </activity>
+        <activity
+            theme="@style/UnauthorizedSessionTheme"
+            android:name="br.com.xp.carteira.splash.presentation.unauthenticated.UnauthenticatedSessionActivity"
+            android:exported="true"
+            launchMode="2">
+            <intent-filter>
+                <action android:name="android.intent.action.VIEW"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+                <category android:name="android.intent.category.BROWSABLE"/>
+                <data
+                    android:scheme="rico"
+                    android:host="@string/entry_authentication_session_deeplink"/>
+            </intent-filter>
+            <intent-filter>
+                <action android:name="android.intent.action.VIEW"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+                <category android:name="android.intent.category.BROWSABLE"/>
+                <data
+                    android:scheme="rico"
+                    android:host="@string/entry_authentication_logout_deeplink"/>
+            </intent-filter>
+        </activity>
+        <activity android:name="com.qualtrics.digital.QualtricsSurveyActivity"/>
+        <activity
+            theme="@style/Qualtrics.Theme.Transparent"
+            android:name="com.qualtrics.digital.QualtricsPopOverActivity"
+            configChanges="0x4b0"/>
+        <provider
+            name="androidx.core.content.FileProvider"
+            android:exported="false"
+            authorities="br.com.rico.mobile.provider"
+            grantUriPermissions="true">
+            <meta-data
+                name="android.support.FILE_PROVIDER_PATHS"
+                resource="@xml/provider_paths"/>
+        </provider>
+        <service
+            name="br.com.xp.carteira.messaging.MyFirebaseMessagingService"
+            android:exported="false"
+            stopWithTask="false">
+            <intent-filter>
+                <action android:name="com.google.firebase.MESSAGING_EVENT"/>
+            </intent-filter>
+        </service>
+        <meta-data
+            android:name="com.google.android.geo.API_KEY"
+            android:value="AIzaSyBU5eEZCwr3vUpr5sI7Bv3qC6tMmSlRh8M"/>
+        <meta-data
+            android:name="com.appsflyer.FacebookApplicationId"
+            android:value="310485929855731"/>
+        <meta-data
+            android:name="scheme_app"
+            android:value="rico"/>
+        <meta-data
+            android:name="spay_sdk_api_level"
+            android:value="2.22"/>
+        <activity
+            theme="@style/XpTheme.Dark.Investments"
+            android:name="br.com.xp.main.v2.main.presentation.LinkupN1Activity"
+            android:exported="true"
+            launchMode="1"
+            screenOrientation="1">
+            <intent-filter>
+                <action android:name="android.intent.action.VIEW"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+                <category android:name="android.intent.category.BROWSABLE"/>
+                <data
+                    android:scheme="rico"
+                    android:host="@string/bottom_bar"/>
+                <data
+                    android:scheme="rico"
+                    android:host="@string/bottom_bar_n1"/>
+                <data
+                    android:scheme="rico"
+                    android:host="@string/legacy_flow"/>
+                <data
+                    android:scheme="rico"
+                    android:host="@string/home_tabbar"/>
+                <data
+                    android:scheme="rico"
+                    android:host="@string/stock_tabbar"/>
+                <data
+                    android:scheme="rico"
+                    android:host="@string/stock_marginloan"/>
+                <data
+                    android:scheme="rico"
+                    android:host="@string/global_investments_home"/>
+                <data
+                    android:scheme="rico"
+                    android:host="@string/deeplink_global_banking_home"/>
+            </intent-filter>
+        </activity>
+        <activity
+            theme="@style/XpTheme.Dark.Investments"
+            android:name="br.com.xp.main.v2.main.presentation.MainActivity"
+            android:exported="true"
+            launchMode="1"
+            screenOrientation="1"/>
+        <activity
+            theme="@style/XpTheme.Light"
+            android:name="br.com.xp.main.v2.edit.main.presentation.MainEditActivity"
+            android:exported="true"
+            screenOrientation="1">
+            <intent-filter>
+                <action android:name="android.intent.action.VIEW"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+                <category android:name="android.intent.category.BROWSABLE"/>
+                <data
+                    android:scheme="rico"
+                    android:host="@string/edit_navigation"/>
+            </intent-filter>
+        </activity>
+        <activity
+            android:name="br.com.xp.push.pendingItem.fragments.html.presentation.RedirectingSubscriptionActivity"
+            android:exported="true">
+            <intent-filter>
+                <action android:name="android.intent.action.VIEW"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+                <category android:name="android.intent.category.BROWSABLE"/>
+                <data
+                    android:scheme="rico"
+                    android:host="fii-subscription"
+                    android:pathPrefix="/subscription-load-event"/>
+            </intent-filter>
+        </activity>
+        <activity
+            theme="@style/XpTheme.Light"
+            android:name="br.com.xp.push.router.FlutterPushActivity"
+            android:exported="false"/>
+        <activity
+            theme="@style/XpTheme.Light"
+            android:name="br.com.xp.push.shoppingCart.presentation.ShoppingCartActivity"
+            screenOrientation="1"/>
+        <activity
+            theme="@style/XpTheme.Light"
+            android:name="br.com.xp.push.summary.presentation.PushSummaryActivity"
+            screenOrientation="1"/>
+        <activity
+            theme="@style/XpTheme.Light"
+            android:name="br.com.xp.push.pendingItem.presentation.view.PendingItemsViewActivity"
+            screenOrientation="1"/>
+        <activity
+            theme="@style/XpTheme.Light"
+            android:name="br.com.xp.push.approvals.presentation.ApprovalsActivity"
+            android:exported="true"
+            screenOrientation="1">
+            <intent-filter>
+                <action android:name="android.intent.action.VIEW"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+                <category android:name="android.intent.category.BROWSABLE"/>
+                <data
+                    android:scheme="rico"
+                    android:host="@string/approval"/>
+            </intent-filter>
+        </activity>
+        <activity
+            theme="@style/XpTheme.Dark"
+            android:name="br.com.xp.push.pendingItem.fragments.pdf.presentation.fullscreen.FullScreenPdfActivity"
+            screenOrientation="1"/>
+        <activity
+            theme="@style/ProductOperationFlowTheme"
+            android:name="br.com.xp.productoperations.acquisition.presentation.AcquisitionFlowActivity"
+            permission="br.com.rico.mobile.permission.OPEN_DEEPLINK_ACTIVITY"
+            android:exported="true"
+            screenOrientation="1"
+            windowSoftInputMode="0x20">
+            <intent-filter>
+                <action android:name="android.intent.action.VIEW"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+                <category android:name="android.intent.category.BROWSABLE"/>
+                <data
+                    android:scheme="rico"
+                    android:host="@string/acquisition_flow"/>
+            </intent-filter>
+        </activity>
+        <activity
+            theme="@style/ProductOperationFlowTheme"
+            android:name="br.com.xp.productoperations.redemption.presentation.RedemptionFlowActivity"
+            permission="br.com.rico.mobile.permission.OPEN_DEEPLINK_ACTIVITY"
+            android:exported="true"
+            screenOrientation="1"
+            windowSoftInputMode="0x20">
+            <intent-filter>
+                <action android:name="android.intent.action.VIEW"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+                <category android:name="android.intent.category.BROWSABLE"/>
+                <data
+                    android:scheme="rico"
+                    android:host="@string/redemption_flow"/>
+            </intent-filter>
+        </activity>
+        <activity
+            theme="@style/XpTheme.Light"
+            android:name="br.com.xp.productoperations.success.presentation.SuccessActivity"
+            screenOrientation="1"/>
+        <activity
+            theme="@style/XpTheme.Light"
+            android:name="br.com.xp.productoperations.success.deflector.presentation.SuccessDeflectorActivity"
+            screenOrientation="1"/>
+        <activity
+            theme="@style/XpTheme.Light"
+            android:name="br.com.xp.signature.forget.presentation.ForgotSignatureActivity"
+            screenOrientation="1"
+            windowSoftInputMode="0x22"/>
+        <activity
+            theme="@style/XpTheme.Dark"
+            android:name="br.com.xp.signature.screen.presentation.ElectronicSignatureActivity"
+            screenOrientation="1"/>
+        <receiver
+            name="com.appsflyer.SingleInstallBroadcastReceiver"
+            android:exported="true">
+            <intent-filter>
+                <action android:name="com.android.vending.INSTALL_REFERRER"/>
+            </intent-filter>
+        </receiver>
+        <activity
+            theme="@style/XpTheme.Dark"
+            android:name="br.com.xp.datefilter.presentation.DateFilterActivity"
+            screenOrientation="1"/>
+        <activity
+            theme="@style/SomaAuthenticationTheme"
+            android:name="br.com.xpinc.mobile.transactionauth.features.signup.presentation.TransactionAuthenticationSignupActivity"
+            android:exported="false"/>
+        <activity
+            theme="@style/SomaAuthenticationTheme"
+            android:name="br.com.xpinc.mobile.transactionauth.features.authentication.presentation.TransactionAuthenticationLoadingActivity"
+            android:exported="false"/>
+        <activity
+            theme="@style/NormalTheme"
+            android:name="br.com.xpinc.mobile.commons.flutter.host.CommonsFlutterActivity"
+            android:exported="false"
+            configChanges="0x400037b4"
+            windowSoftInputMode="0x10"
+            hardwareAccelerated="true"/>
+        <activity
+            theme="@style/NormalTheme"
+            android:name="br.com.xpinc.mobile.commons.flutter.host.CommonsFlutterFragmentActivity"
+            android:exported="true"
+            launchMode="1"
+            configChanges="0x400037b4"
+            windowSoftInputMode="0x10"
+            hardwareAccelerated="true">
+            <intent-filter>
+                <action android:name="android.intent.action.VIEW"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+                <category android:name="android.intent.category.BROWSABLE"/>
+                <data
+                    android:scheme="rico"
+                    android:host="flutter"/>
+            </intent-filter>
+            <intent-filter>
+                <action android:name="android.intent.action.VIEW"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+                <category android:name="android.intent.category.BROWSABLE"/>
+                <data
+                    android:scheme="rico"
+                    android:host="approval"/>
+            </intent-filter>
+            <intent-filter>
+                <action android:name="android.intent.action.VIEW"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+                <category android:name="android.intent.category.BROWSABLE"/>
+                <data
+                    android:scheme="rico"
+                    android:host="webview"/>
+            </intent-filter>
+            <intent-filter>
+                <action android:name="android.intent.action.VIEW"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+                <category android:name="android.intent.category.BROWSABLE"/>
+                <data
+                    android:scheme="rico"
+                    android:host="accountclosing"/>
+            </intent-filter>
+            <intent-filter>
+                <action android:name="android.intent.action.VIEW"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+                <category android:name="android.intent.category.BROWSABLE"/>
+                <data
+                    android:scheme="rico"
+                    android:host="profile"/>
+            </intent-filter>
+            <intent-filter>
+                <action android:name="android.intent.action.VIEW"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+                <category android:name="android.intent.category.BROWSABLE"/>
+                <data
+                    android:scheme="rico"
+                    android:host="xpcard"
+                    android:path="/activatecard"/>
+            </intent-filter>
+            <intent-filter android:autoVerify="true">
+                <action android:name="android.intent.action.VIEW"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+                <category android:name="android.intent.category.BROWSABLE"/>
+                <data
+                    android:scheme="rico"
+                    android:host="openfinance"/>
+            </intent-filter>
+            <intent-filter android:autoVerify="true">
+                <action android:name="android.intent.action.VIEW"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+                <category android:name="android.intent.category.BROWSABLE"/>
+                <data
+                    android:scheme="https"
+                    android:host="banking-openfinance.xpi.com.br"
+                    android:pathPattern="/rico/auth"/>
+                <data
+                    android:scheme="https"
+                    android:host="openbanking-redirect.rico.com.vc"
+                    android:pathPattern="/payment/receptions/"/>
+                <data
+                    android:scheme="https"
+                    android:host="openbanking-redirect.rico.com.vc"
+                    android:pathPattern="/payments/receptions/"/>
+                <data
+                    android:scheme="https"
+                    android:host="openbanking-redirect.rico.com.vc"
+                    android:pathPattern="/data/receptions/"/>
+                <data
+                    android:scheme="https"
+                    android:host="openbanking-redirect.rico.com.vc"
+                    android:pathPattern="/recurring-payment/receptions/"/>
+            </intent-filter>
+            <intent-filter>
+                <action android:name="android.intent.action.VIEW"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+                <category android:name="android.intent.category.BROWSABLE"/>
+                <data
+                    android:scheme="rico"
+                    android:host="exclusive-advisory"/>
+            </intent-filter>
+            <intent-filter>
+                <action android:name="android.intent.action.VIEW"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+                <category android:name="android.intent.category.BROWSABLE"/>
+                <data
+                    android:scheme="rico"
+                    android:host="advisory-meeting-scheduling"/>
+            </intent-filter>
+            <intent-filter android:autoVerify="true">
+                <action android:name="android.intent.action.VIEW"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+                <category android:name="android.intent.category.BROWSABLE"/>
+                <data android:host="agendamento.rico.com.vc"/>
+                <data android:pathPrefix="/"/>
+                <data android:scheme="https"/>
+            </intent-filter>
+            <intent-filter>
+                <action android:name="android.intent.action.VIEW"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+                <category android:name="android.intent.category.BROWSABLE"/>
+                <data
+                    android:scheme="rico"
+                    android:host="investments-options"/>
+            </intent-filter>
+            <intent-filter>
+                <action android:name="android.intent.action.VIEW"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+                <category android:name="android.intent.category.BROWSABLE"/>
+                <data
+                    android:scheme="rico"
+                    android:host="investment-flow"/>
+            </intent-filter>
+            <intent-filter>
+                <action android:name="android.intent.action.VIEW"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+                <category android:name="android.intent.category.BROWSABLE"/>
+                <data
+                    android:scheme="rico"
+                    android:host="suitability-questions"/>
+            </intent-filter>
+            <intent-filter>
+                <action android:name="android.intent.action.VIEW"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+                <category android:name="android.intent.category.BROWSABLE"/>
+                <data
+                    android:scheme="rico"
+                    android:host="suitability-profile"/>
+            </intent-filter>
+            <intent-filter>
+                <action android:name="android.intent.action.VIEW"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+                <category android:name="android.intent.category.BROWSABLE"/>
+                <data
+                    android:scheme="rico"
+                    android:host="asset-list-new"/>
+            </intent-filter>
+            <intent-filter>
+                <action android:name="android.intent.action.VIEW"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+                <category android:name="android.intent.category.BROWSABLE"/>
+                <data
+                    android:scheme="rico"
+                    android:host="product-asset-detail"/>
+            </intent-filter>
+        </activity>
+        <activity
+            android:name="br.com.xpinc.mobile.commons.flutter.deeplink.DeeplinkHandlerFlutterActivity"
+            android:exported="true"
+            launchMode="2"/>
+        <activity
+            theme="@style/RaspTheme"
+            android:name="br.com.xpinc.mobile.commons.rasp.presentation.RaspBlockActivity"
+            android:exported="false"
+            launchMode="1"
+            screenOrientation="1"/>
+        <activity
+            android:name="br.com.xpinc.mobile.commons.deeplink.presentation.BaseDeeplinkActivity"
+            android:exported="true"
+            screenOrientation="1"
+            noHistory="true">
+            <intent-filter>
+                <action android:name="android.intent.action.VIEW"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+                <category android:name="android.intent.category.BROWSABLE"/>
+                <data
+                    android:scheme="rico"
+                    android:host="@string/base_deeplink_host"/>
+            </intent-filter>
+        </activity>
+        <activity
+            android:name="br.com.xpinc.pdfviewer.presentation.PDFViewerActivity"
+            android:exported="false"
+            screenOrientation="1"/>
+        <activity
+            theme="@style/LightTheme"
+            android:name="br.com.xpinc.pdfviewer.presentation.PdfViewerV2Activity"
+            android:exported="false"
+            taskAffinity="@string/pdf_viewer_flow_task_affinity"
+            screenOrientation="1"/>
+        <activity
+            theme="@style/XpPreferenceCenterTheme.Dark"
+            android:name="br.com.xpinc.preferencecenter.categories.presentation.PreferenceCenterCategoriesActivity"
+            permission="br.com.rico.mobile.permission.OPEN_DEEPLINK_ACTIVITY"
+            android:exported="true"
+            screenOrientation="1">
+            <intent-filter>
+                <action android:name="android.intent.action.VIEW"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+                <category android:name="android.intent.category.BROWSABLE"/>
+                <data
+                    android:scheme="rico"
+                    android:host="@string/preference_center_categories_deeplink"/>
+            </intent-filter>
+        </activity>
+        <activity
+            theme="@style/XpPreferenceCenterTheme.Dark"
+            android:name="br.com.xpinc.preferencecenter.channels.presentation.PreferenceCenterChannelsActivity"
+            permission="br.com.rico.mobile.permission.OPEN_DEEPLINK_ACTIVITY"
+            android:exported="true"
+            screenOrientation="1">
+            <intent-filter>
+                <action android:name="android.intent.action.VIEW"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+                <category android:name="android.intent.category.BROWSABLE"/>
+                <data
+                    android:scheme="rico"
+                    android:host="@string/preference_center_channels_deeplink"/>
+            </intent-filter>
+        </activity>
+        <activity
+            theme="@style/XpPreferenceCenterTheme.Dark"
+            android:name="br.com.xpinc.preferencecenter.information.presentation.PreferenceCenterInformationActivity"
+            permission="br.com.rico.mobile.permission.OPEN_DEEPLINK_ACTIVITY"
+            android:exported="true"
+            screenOrientation="1">
+            <intent-filter>
+                <action android:name="android.intent.action.VIEW"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+                <category android:name="android.intent.category.BROWSABLE"/>
+                <data
+                    android:scheme="rico"
+                    android:host="@string/preference_center_information_deeplink"/>
+            </intent-filter>
+        </activity>
+        <activity
+            theme="@style/CustomerAdditionalQuestionsTheme"
+            android:name="br.com.xpinc.global.customeradditionalquestions.features.presentation.questionsform.QuestionsFormActivity"
+            android:exported="true"
+            windowSoftInputMode="0x10"/>
+        <activity
+            theme="@style/Acquisition.BaseTheme"
+            android:name="br.com.xpinc.treasury.offer.presentation.TreasuryOfferActivity"
+            android:exported="true"
+            launchMode="3"
+            screenOrientation="1">
+            <intent-filter>
+                <action android:name="android.intent.action.VIEW"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+                <category android:name="android.intent.category.BROWSABLE"/>
+                <data
+                    android:scheme="rico"
+                    android:host="@string/treasury_offer_feedback"/>
+            </intent-filter>
+        </activity>
+        <activity
+            theme="@style/FacialBiometricTheme"
+            android:name="br.com.xpinc.mobile.facialbiometrics.core.presentation.FacialBiometricsActivity"
+            screenOrientation="1"/>
+        <activity
+            theme="@style/FacialBiometricTheme.RecognitionRouter"
+            android:name="br.com.xpinc.mobile.facialbiometrics.recognitionrouter.presentation.RecognitionRouterActivity"
+            taskAffinity=".signup.presentation"
+            screenOrientation="1"
+            configChanges="0x4a0"/>
+        <activity
+            theme="@style/FacialBiometricTheme"
+            android:name="br.com.xpinc.mobile.facialbiometrics.signup.presentation.SignupActivity"
+            taskAffinity=".signup.presentation"
+            screenOrientation="1"/>
+        <activity
+            theme="@style/FacialBiometricTheme"
+            android:name="br.com.xpinc.mobile.facialbiometrics.userstatus.presentation.UserStatusActivity"
+            screenOrientation="1"/>
+        <activity
+            theme="@style/XpTheme.Dark"
+            android:name="br.com.xpinc.stock.analysis.watchlist.presentation.StockAnalysisWatchlistActivity"
+            android:exported="true"
+            screenOrientation="1"
+            windowSoftInputMode="0x10">
+            <intent-filter>
+                <action android:name="android.intent.action.VIEW"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+                <category android:name="android.intent.category.BROWSABLE"/>
+                <data
+                    android:scheme="rico"
+                    android:host="@string/watchlist_deeplink"/>
+            </intent-filter>
+        </activity>
+        <activity
+            theme="@style/XpTheme.Light"
+            android:name="br.com.xpinc.stock.analysis.watchlist.add.presentation.AddSymbolActivity"
+            android:exported="false"
+            screenOrientation="1"
+            windowSoftInputMode="0x10"/>
+        <activity
+            theme="@style/XpTheme.Light"
+            android:name="br.com.xpinc.stock.analysis.watchlist.rename.presentation.RenameWatchlistActivity"
+            android:exported="false"
+            screenOrientation="1"
+            windowSoftInputMode="0x10"/>
+        <activity
+            theme="@style/XpTheme.Light"
+            android:name="br.com.xpinc.stock.analysis.watchlist.create.presentation.CreateWatchlistActivity"
+            android:exported="false"
+            screenOrientation="1"
+            windowSoftInputMode="0x10"/>
+        <activity
+            theme="@style/XpTheme.Light"
+            android:name="br.com.xpinc.stock.analysis.watchlist.ordination.presentation.WatchlistOrdinationActivity"
+            android:exported="false"
+            screenOrientation="1"/>
+        <activity
+            theme="@style/XpTheme.Dark"
+            android:name="br.com.xpinc.stock.management.position.ordertable.presentation.StockPositionOrderTableActivity"
+            android:exported="false"
+            screenOrientation="1"/>
+        <activity
+            theme="@style/XpTheme.Dark"
+            android:name="br.com.xpinc.stock.management.position.faq.presentation.StockPositionFaqActivity"
+            android:exported="false"
+            screenOrientation="1"/>
+        <activity
+            theme="@style/XpTheme.Dark"
+            android:name="br.com.xpinc.stock.management.position.presentation.StockPositionFaqDetailActivity"
+            android:exported="false"
+            screenOrientation="1"/>
+        <activity
+            theme="@style/XpTheme.Dark"
+            android:name="br.com.xpinc.stock.management.position.positiontab.presentation.StockPositionActivity"
+            android:exported="true"
+            screenOrientation="1">
+            <intent-filter>
+                <action android:name="android.intent.action.VIEW"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+                <category android:name="android.intent.category.BROWSABLE"/>
+                <data
+                    android:scheme="rico"
+                    android:host="@string/stock_position_deeplink_host"
+                    android:path="@string/stock_position_deeplink_path"/>
+            </intent-filter>
+        </activity>
+        <activity
+            theme="@style/XpTheme.Light"
+            android:name="br.com.xpinc.stock.searchasset.presentation.SearchAssetActivity"
+            android:exported="false"
+            screenOrientation="1"
+            windowSoftInputMode="0x10"/>
+        <activity
+            theme="@style/Theme.Invisible"
+            android:name="br.com.xpinc.stock.analysis.watchlistdetail.presentation.WatchlistRedirectActivity"
+            android:exported="true"
+            windowSoftInputMode="0x10">
+            <intent-filter>
+                <action android:name="android.intent.action.VIEW"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+                <category android:name="android.intent.category.BROWSABLE"/>
+                <data
+                    android:scheme="rico"
+                    android:host="@string/stock_deeplink_watchlist_detail"/>
+            </intent-filter>
+            <intent-filter>
+                <action android:name="android.intent.action.VIEW"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+                <category android:name="android.intent.category.BROWSABLE"/>
+                <data
+                    android:scheme="rico"
+                    android:host="@string/stock_deeplink_watchlist_detail_host"
+                    android:path="@string/stock_deeplink_watchlist_detail_path"/>
+            </intent-filter>
+        </activity>
+        <activity
+            theme="@style/XpTheme.Dark"
+            android:name="br.com.xpinc.stock.analysis.watchlistdetail.presentation.WatchlistDetailActivity"
+            android:exported="true"
+            screenOrientation="1"
+            windowSoftInputMode="0x10">
+            <intent-filter>
+                <action android:name="android.intent.action.VIEW"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+                <category android:name="android.intent.category.BROWSABLE"/>
+                <data
+                    android:scheme="rico"
+                    android:host="@string/stock_deeplink_old_watchlist_detail"/>
+            </intent-filter>
+            <intent-filter>
+                <action android:name="android.intent.action.VIEW"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+                <category android:name="android.intent.category.BROWSABLE"/>
+                <data
+                    android:scheme="rico"
+                    android:host="@string/stock_deeplink_old_watchlist_detail_host"
+                    android:path="@string/stock_deeplink_old_watchlist_detail_path"/>
+            </intent-filter>
+        </activity>
+        <activity
+            theme="@style/XpTheme.Dark"
+            android:name="br.com.xpinc.stock.trading.newturbotrade.terms.presentation.StockTurboTradingTermActivity"
+            android:exported="false"
+            screenOrientation="1"/>
+        <activity
+            theme="@style/XpTheme.Dark"
+            android:name="br.com.xpinc.stock.trading.faq.presentation.StockTradingFaqActivity"
+            android:exported="false"
+            screenOrientation="1"/>
+        <activity
+            theme="@style/XpTheme.Dark"
+            android:name="br.com.xpinc.stock.trading.newturbotrade.presentation.StockTurboTradingActivity"
+            android:exported="true"
+            screenOrientation="1"/>
+        <activity
+            theme="@style/XpTheme.Dark"
+            android:name="br.com.xpinc.stock.trading.basetrade.presentation.view.StockBaseTradeActivity"
+            android:exported="true"
+            screenOrientation="1">
+            <intent-filter>
+                <action android:name="android.intent.action.VIEW"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+                <category android:name="android.intent.category.BROWSABLE"/>
+                <data
+                    android:scheme="rico"
+                    android:host="@string/stock_trading_deeplink_host"
+                    android:path="@string/stock_trading_deeplink_path"/>
+            </intent-filter>
+        </activity>
+        <activity
+            theme="@style/Theme.Onboarding"
+            android:name="br.com.xpinc.stock.commonsui.onboarding.presentation.view.StockOnboardingActivity"
+            android:exported="false"
+            screenOrientation="1"/>
+        <activity
+            theme="@style/XpTheme.Light"
+            android:name="br.com.xpinc.stock.analysis.watchlist.create.presentation.StockAnalysisWatchlistCreateActivity"
+            android:exported="false"
+            screenOrientation="1"
+            windowSoftInputMode="0x10"/>
+        <activity
+            theme="@style/XpTheme.Dark"
+            android:name="br.com.xpinc.stock.trading.order.presentation.view.StockTradingOrderActivity"
+            android:exported="true"
+            screenOrientation="1">
+            <intent-filter>
+                <action android:name="android.intent.action.VIEW"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+                <category android:name="android.intent.category.BROWSABLE"/>
+                <data
+                    android:scheme="rico"
+                    android:host="@string/stock_trading_order_deeplink_host"
+                    android:path="@string/stock_trading_order_deeplink_path"/>
+            </intent-filter>
+        </activity>
+        <activity
+            theme="@style/XpTheme.Light"
+            android:name="br.com.xpinc.stock.trading.externalorder.presentation.view.StockTradingExternalOrderActivity"
+            android:exported="false"
+            screenOrientation="1"/>
+        <activity
+            theme="@style/XpTheme.Dark"
+            android:name="br.com.xpinc.trading.orderdetail.presentation.StockTradingOrderDetailActivity"
+            android:exported="false"
+            screenOrientation="1"/>
+        <activity
+            theme="@style/Finance.Theme"
+            android:name="br.com.xpinc.financeui.bankcontacts.contacts.presentation.BankContactsActivity"
+            taskAffinity="br.com.xp.transference"
+            screenOrientation="1"/>
+        <activity
+            theme="@style/Finance.Theme"
+            android:name="br.com.xpinc.financeui.bankcontacts.detail.presentation.BankContactDetailActivity"
+            taskAffinity="br.com.xp.transference"
+            screenOrientation="1"/>
+        <activity
+            theme="@style/Activation.Theme"
+            android:name="br.com.xpinc.finance.activation.termsandcondition.presentation.DigitalAccountTermsAndConditionsActivity"
+            screenOrientation="1"/>
+        <activity
+            theme="@style/Activation.Theme"
+            android:name="br.com.xpinc.finance.activation.feedback.presentation.DigitalAccountActivationFeedbackActivity"
+            screenOrientation="1"/>
+        <activity
+            theme="@style/Finance.Theme.Inverse"
+            android:name="br.com.xpinc.finance.activation.advertisement.presentation.DigitalAccountAdvertisementActivity"
+            screenOrientation="1"/>
+        <activity
+            theme="@style/Finance.Theme.Inverse"
+            android:name="br.com.xpinc.finance.investment.account.home.withdigitalaccount.home.presentation.InvestmentAccountHomeActivity"
+            permission="br.com.rico.mobile.permission.OPEN_DEEPLINK_ACTIVITY"
+            android:exported="true"
+            screenOrientation="1">
+            <intent-filter>
+                <action android:name="android.intent.action.VIEW"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+                <category android:name="android.intent.category.BROWSABLE"/>
+                <data
+                    android:scheme="rico"
+                    android:host="investment-account-home"/>
+            </intent-filter>
+        </activity>
+        <activity
+            theme="@style/Finance.Theme"
+            android:name="br.com.xpinc.pix.pix_charge.flow.presentation.PixChargeFlowActivity"
+            screenOrientation="1"/>
+        <activity
+            theme="@style/Finance.Theme"
+            android:name="br.com.xpinc.pix.pix_charge.nokeys.presentation.PixChargeEmptyKeysErrorActivity"
+            screenOrientation="1"/>
+        <activity
+            theme="@style/Finance.Theme"
+            android:name="br.com.xpinc.pix.pix_charge.qrcode.presentation.PixChargeQrCodeActivity"
+            screenOrientation="1"/>
+        <activity
+            theme="@style/Finance.Theme"
+            android:name="br.com.xpinc.pix.pix_receipts.expanded.presentation.PixReceiptExpandedActivity"
+            taskAffinity="br.com.xp.transference"
+            screenOrientation="1"/>
+        <activity
+            theme="@style/Finance.Theme"
+            android:name="br.com.xpinc.pix.pix_receipts.pending.presentation.PixPendingReceiptActivity"
+            taskAffinity="br.com.xp.transference"
+            screenOrientation="1"/>
+        <activity
+            theme="@style/Finance.Theme"
+            android:name="br.com.xpinc.pix.withdraw.places.presentation.PixWithdrawPlacesActivity"
+            screenOrientation="1"
+            windowSoftInputMode="0x10"/>
+        <activity
+            theme="@style/Finance.Theme"
+            android:name="br.com.xpinc.pix.withdraw.search.domain.presentation.PixWithdrawSearchActivity"
+            screenOrientation="1"
+            windowSoftInputMode="0x10"/>
+        <activity
+            theme="@style/Transfer.Theme"
+            android:name="br.com.xpinc.finance.transference.from.digital_account.to_other_ownership.presentation.ToOtherOwnershipTransferenceActivity"
+            permission="br.com.rico.mobile.permission.OPEN_DEEPLINK_ACTIVITY"
+            android:exported="true"
+            taskAffinity="br.com.xp.transference"
+            screenOrientation="1"
+            windowSoftInputMode="0x10">
+            <intent-filter>
+                <action android:name="android.intent.action.VIEW"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+                <category android:name="android.intent.category.BROWSABLE"/>
+                <data
+                    android:scheme="rico"
+                    android:host="do-third-party"/>
+            </intent-filter>
+        </activity>
+        <activity
+            theme="@style/Transfer.Theme"
+            android:name="br.com.xpinc.finance.transference.lobby.presentation.BankTransferLobbyActivity"
+            permission="br.com.rico.mobile.permission.OPEN_DEEPLINK_ACTIVITY"
+            android:exported="true"
+            taskAffinity="br.com.xp.transference"
+            screenOrientation="1">
+            <intent-filter>
+                <action android:name="android.intent.action.VIEW"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+                <category android:name="android.intent.category.BROWSABLE"/>
+                <data
+                    android:scheme="rico"
+                    android:host="withdrawal-lobby"/>
+            </intent-filter>
+        </activity>
+        <activity
+            theme="@style/Finance.Theme"
+            android:name="br.com.xpinc.finance.transference.ted.presentation.TransferenceUsingAgencyAndAccountActivity"
+            permission="br.com.rico.mobile.permission.OPEN_DEEPLINK_ACTIVITY"
+            android:exported="true"
+            taskAffinity="br.com.xp.transference"
+            screenOrientation="1">
+            <intent-filter>
+                <action android:name="android.intent.action.VIEW"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+                <category android:name="android.intent.category.BROWSABLE"/>
+                <data
+                    android:scheme="rico"
+                    android:host="transference-using-agency-and-account"/>
+            </intent-filter>
+        </activity>
+        <activity
+            theme="@style/Finance.Theme"
+            android:name="br.com.xpinc.finance.transference.ted.presentation.steps.summary.presentation.StepTransferenceSummaryFlutterActivity"
+            taskAffinity="br.com.xp.transference"
+            screenOrientation="1"
+            windowSoftInputMode="0x10"/>
+        <activity
+            theme="@style/Finance.Theme"
+            android:name="br.com.xpinc.finance.transference.receipt.collapsed.presentation.CollapsedTransferReceiptActivity"
+            permission="br.com.rico.mobile.permission.OPEN_DEEPLINK_ACTIVITY"
+            taskAffinity="br.com.xp.transference"
+            screenOrientation="1"/>
+        <activity
+            theme="@style/Finance.Theme"
+            android:name="br.com.xpinc.finance.transference.receipt.expanded.presentation.ExpandedTransferReceiptActivity"
+            permission="br.com.rico.mobile.permission.OPEN_DEEPLINK_ACTIVITY"
+            taskAffinity="br.com.xp.transference"
+            screenOrientation="1"/>
+        <activity
+            theme="@style/Finance.Theme"
+            android:name="br.com.xpinc.finance.transference.receipt.simplified.SimplifiedTransferenceReceiptActivity"
+            permission="br.com.rico.mobile.permission.OPEN_DEEPLINK_ACTIVITY"
+            taskAffinity="br.com.xp.transference"
+            screenOrientation="1"/>
+        <activity
+            theme="@style/Transfer.Theme"
+            android:name="br.com.xpinc.finance.transference.scheduled_list.presentation.TransferenceScheduledListActivity"
+            permission="br.com.rico.mobile.permission.OPEN_DEEPLINK_ACTIVITY"
+            taskAffinity="br.com.xp.transference"
+            screenOrientation="1"/>
+        <activity
+            theme="@style/Theme.AppCompat"
+            android:name="br.com.xpinc.deeplinkhandler.presentation.XpFinanceDeepLinkHandlerActivity"
+            android:exported="true"
+            screenOrientation="1">
+            <intent-filter>
+                <action android:name="android.intent.action.VIEW"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+                <category android:name="android.intent.category.BROWSABLE"/>
+                <data
+                    android:scheme="rico"
+                    android:host="finance"/>
+            </intent-filter>
+        </activity>
+        <activity
+            theme="@style/Finance.Theme"
+            android:name="br.com.xpinc.financecomponenents.feedback.FeedbackActivity"
+            screenOrientation="1"/>
+        <activity
+            theme="@style/Finance.Theme"
+            android:name="br.com.xpinc.financecomponenents.comingsoon.ComingSoonActivity"
+            screenOrientation="1"/>
+        <activity
+            theme="@style/Theme.CreditApp.Dark"
+            android:name="br.com.xpinc.credit.rotativeloan.presentation.payment.options.RotativeLoanPaymentOptionsActivity"
+            android:exported="true"
+            taskAffinity="br.com.rico.mobile.ROTATIVE_LOAN"
+            screenOrientation="1">
+            <intent-filter>
+                <action android:name="android.intent.action.VIEW"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+                <category android:name="android.intent.category.BROWSABLE"/>
+                <data
+                    android:scheme="rico"
+                    android:host="@string/credit_rotative_loan_payment_options"/>
+            </intent-filter>
+        </activity>
+        <activity
+            theme="@style/Theme.CreditApp.Light"
+            android:name="br.com.xpinc.credit.rotativeloan.presentation.payment.partial.RotativeLoanPaymentPartialActivity"
+            android:exported="true"
+            taskAffinity="br.com.rico.mobile.ROTATIVE_LOAN"
+            screenOrientation="1"
+            windowSoftInputMode="0x10">
+            <intent-filter>
+                <action android:name="android.intent.action.VIEW"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+                <category android:name="android.intent.category.BROWSABLE"/>
+                <data
+                    android:scheme="rico"
+                    android:host="@string/credit_rotative_loan_payment_partial"/>
+            </intent-filter>
+        </activity>
+        <activity
+            theme="@style/Theme.CreditApp.Light"
+            android:name="br.com.xpinc.credit.rotativeloan.presentation.payment.resume.RotativeLoanPaymentResumeActivity"
+            android:exported="true"
+            taskAffinity="br.com.rico.mobile.ROTATIVE_LOAN"
+            screenOrientation="1">
+            <intent-filter>
+                <action android:name="android.intent.action.VIEW"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+                <category android:name="android.intent.category.BROWSABLE"/>
+                <data
+                    android:scheme="rico"
+                    android:host="@string/credit_rotative_loan_payment_resume"/>
+            </intent-filter>
+        </activity>
+        <activity
+            theme="@style/Theme.CreditApp.Light"
+            android:name="br.com.xpinc.credit.rotativeloan.presentation.feedback.RotativeLoanFeedbackActivity"
+            android:exported="false"
+            taskAffinity="br.com.rico.mobile.ROTATIVE_LOAN"
+            screenOrientation="1"/>
+        <activity
+            theme="@style/Theme.CreditApp.Dark"
+            android:name="br.com.xpinc.credit.rotativeloan.presentation.contracts.home.RotativeLoanContractsHomeActivity"
+            android:exported="true"
+            screenOrientation="1">
+            <intent-filter>
+                <action android:name="android.intent.action.VIEW"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+                <category android:name="android.intent.category.BROWSABLE"/>
+                <data
+                    android:scheme="rico"
+                    android:host="@string/credit_rotative_loan_contracts"/>
+            </intent-filter>
+        </activity>
+        <activity
+            theme="@style/Theme.CreditApp.Dark"
+            android:name="br.com.xpinc.credit.rotativeloan.presentation.contracts.details.RotativeLoanContractsDetailsActivity"
+            android:exported="true"
+            screenOrientation="1">
+            <intent-filter>
+                <action android:name="android.intent.action.VIEW"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+                <category android:name="android.intent.category.BROWSABLE"/>
+                <data
+                    android:scheme="rico"
+                    android:host="@string/credit_rotative_loan_contracts_details"/>
+            </intent-filter>
+        </activity>
+        <activity
+            theme="@style/Theme.CreditApp.Dark"
+            android:name="br.com.xpinc.credit.rotativeloan.presentation.home.RotativeLoanHomeActivity"
+            android:exported="true"
+            taskAffinity="br.com.rico.mobile.ROTATIVE_LOAN"
+            screenOrientation="1">
+            <intent-filter>
+                <action android:name="android.intent.action.VIEW"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+                <category android:name="android.intent.category.BROWSABLE"/>
+                <data
+                    android:scheme="rico"
+                    android:host="@string/credit_rotative_loan_home"/>
+            </intent-filter>
+        </activity>
+        <activity
+            theme="@style/Theme.CreditApp.Light"
+            android:name="br.com.xpinc.credit.rotativeloan.presentation.home.info.RotativeLoanHomeInfoActivity"
+            android:exported="false"
+            screenOrientation="1"/>
+        <activity
+            theme="@style/Theme.CreditApp.Dark"
+            android:name="br.com.xpinc.credit.rotativeloan.presentation.activation.landingpage.RotativeLoanActivationLandingPageActivity"
+            android:exported="true"
+            taskAffinity="br.com.rico.mobile.ROTATIVE_LOAN"
+            screenOrientation="1">
+            <intent-filter>
+                <action android:name="android.intent.action.VIEW"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+                <category android:name="android.intent.category.BROWSABLE"/>
+                <data
+                    android:scheme="rico"
+                    android:host="@string/credit_rotative_loan_landing_page"/>
+            </intent-filter>
+        </activity>
+        <activity
+            theme="@style/Theme.CreditApp.Light"
+            android:name="br.com.xpinc.credit.rotativeloan.presentation.activation.terms.RotativeLoanActivationTermsActivity"
+            android:exported="false"
+            taskAffinity="br.com.rico.mobile.ROTATIVE_LOAN"
+            screenOrientation="1"/>
+        <activity
+            theme="@style/Theme.CreditApp.Light"
+            android:name="br.com.xpinc.credit.rotativeloan.presentation.activation.terms.termsofuse.RotativeLoanActivationTermsTermsOfUseActivity"
+            android:exported="false"
+            screenOrientation="1"/>
+        <activity
+            theme="@style/Theme.CreditApp.Light"
+            android:name="br.com.xpinc.credit.rotativeloan.presentation.deactivation.reason.RotativeLoanDeactivationReasonActivity"
+            android:exported="true"
+            taskAffinity="br.com.rico.mobile.ROTATIVE_LOAN"
+            screenOrientation="1"
+            windowSoftInputMode="0x10">
+            <intent-filter>
+                <action android:name="android.intent.action.VIEW"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+                <category android:name="android.intent.category.BROWSABLE"/>
+                <data
+                    android:scheme="rico"
+                    android:host="@string/credit_rotative_loan_deactivate_product"/>
+            </intent-filter>
+        </activity>
+        <activity
+            theme="@style/Theme.CreditApp.Light"
+            android:name="br.com.xpinc.credit.rotativeloan.presentation.automaticpayment.RotativeLoanAutomaticPaymentActivity"
+            android:exported="true"
+            taskAffinity="br.com.rico.mobile.ROTATIVE_LOAN"
+            screenOrientation="1"
+            windowSoftInputMode="0x10">
+            <intent-filter>
+                <action android:name="android.intent.action.VIEW"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+                <category android:name="android.intent.category.BROWSABLE"/>
+                <data
+                    android:scheme="rico"
+                    android:host="@string/credit_rotative_loan_automatic_payment"/>
+            </intent-filter>
+        </activity>
+        <activity
+            theme="@style/XpTheme.Dark"
+            android:name="br.com.xpinc.stock.services.deeplinkhandler.presentation.view.ServicesDeeplinkHandlerActivity"
+            android:exported="true"
+            launchMode="3"
+            screenOrientation="1">
+            <intent-filter>
+                <action android:name="android.intent.action.VIEW"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+                <category android:name="android.intent.category.BROWSABLE"/>
+                <data
+                    android:scheme="rico"
+                    android:host="@string/deeplink_financial_services"/>
+            </intent-filter>
+        </activity>
+        <activity
+            theme="@style/XpTheme.Dark"
+            android:name="br.com.xpinc.stock.services.list.presentation.view.landingPage.NewServicesTabLandingPageActivity"
+            android:exported="true"
+            screenOrientation="1"
+            windowSoftInputMode="0x10">
+            <intent-filter>
+                <action android:name="android.intent.action.VIEW"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+                <category android:name="android.intent.category.BROWSABLE"/>
+                <data
+                    android:scheme="rico"
+                    android:host="@string/deeplink_landing_page"/>
+            </intent-filter>
+        </activity>
+        <activity
+            theme="@style/XpTheme.Dark"
+            android:name="br.com.xpinc.stock.services.list.presentation.view.TermActivity"
+            android:exported="false"
+            screenOrientation="1"
+            windowSoftInputMode="0x10"/>
+        <activity
+            theme="@style/XpTheme.Light"
+            android:name="br.com.xpinc.stock.services.feedback.presentation.view.ServicesFeedbackActivity"
+            android:exported="false"
+            screenOrientation="1"
+            windowSoftInputMode="0x10"/>
+        <activity
+            theme="@style/XpTheme.Light"
+            android:name="br.com.xpinc.stock.services.cancellation.presentation.view.CancellationActivity"
+            android:exported="false"
+            screenOrientation="1"
+            windowSoftInputMode="0x10"/>
+        <activity
+            theme="@style/XpTheme.Light"
+            android:name="br.com.xpinc.stock.services.survey.presentation.view.SurveyActivity"
+            android:exported="false"
+            screenOrientation="1"
+            windowSoftInputMode="0x10"/>
+        <activity
+            theme="@style/XpTheme.Light"
+            android:name="br.com.xpinc.stock.widget.feedback.FeedbackActivity"
+            android:exported="false"
+            screenOrientation="1"/>
+        <activity
+            theme="@style/PreferenceTheme"
+            android:name="br.com.xpinc.mobile.commons.preference.presentation.SecureStorageActivity"
+            android:exported="false"
+            launchMode="1"
+            screenOrientation="1"/>
+        <activity
+            android:name="br.com.xpinc.acquisition.base.presentation.AcquisitionBaseActivity"
+            android:exported="false"/>
+        <activity
+            theme="@style/Theme.AppCompat.NoActionBar"
+            android:name="br.com.xpinc.plugin.xpscanner.XPScannerBarcodeReaderActivity"
+            stateNotNeeded="true"
+            screenOrientation="6"
+            windowSoftInputMode="0x3"/>
+        <activity
+            theme="@style/Theme.AppCompat.NoActionBar"
+            android:name="br.com.xpinc.plugin.xpscanner.XPScannerQrCodeReaderActivity"
+            stateNotNeeded="true"
+            screenOrientation="1"
+            windowSoftInputMode="0x3"/>
+        <receiver
+            name="com.appsamurai.storyly.util.notification.StorylyNotificationReceiver"
+            android:exported="false"
+            process=":remote"/>
+        <service
+            name="com.google.firebase.components.ComponentDiscoveryService"
+            android:exported="false"
+            directBootAware="true">
+            <meta-data
+                name="com.google.firebase.components:io.flutter.plugins.firebase.analytics.FlutterFirebaseAppRegistrar"
+                value="com.google.firebase.components.ComponentRegistrar"/>
+            <meta-data
+                name="com.google.firebase.components:io.flutter.plugins.firebase.installations.firebase_app_installations.FlutterFirebaseAppRegistrar"
+                value="com.google.firebase.components.ComponentRegistrar"/>
+            <meta-data
+                name="com.google.firebase.components:io.flutter.plugins.firebase.crashlytics.FlutterFirebaseAppRegistrar"
+                value="com.google.firebase.components.ComponentRegistrar"/>
+            <meta-data
+                name="com.google.firebase.components:io.flutter.plugins.firebase.messaging.FlutterFirebaseAppRegistrar"
+                value="com.google.firebase.components.ComponentRegistrar"/>
+            <meta-data
+                name="com.google.firebase.components:io.flutter.plugins.firebase.firebaseremoteconfig.FlutterFirebaseAppRegistrar"
+                value="com.google.firebase.components.ComponentRegistrar"/>
+            <meta-data
+                name="com.google.firebase.components:io.flutter.plugins.firebase.core.FlutterFirebaseCoreRegistrar"
+                value="com.google.firebase.components.ComponentRegistrar"/>
+            <meta-data
+                name="com.google.firebase.components:com.google.firebase.auth.FirebaseAuthRegistrar"
+                value="com.google.firebase.components.ComponentRegistrar"/>
+            <meta-data
+                name="com.google.firebase.components:com.google.firebase.firestore.FirestoreRegistrar"
+                value="com.google.firebase.components.ComponentRegistrar"/>
+            <meta-data
+                name="com.google.firebase.components:com.google.firebase.messaging.FirebaseMessagingRegistrar"
+                value="com.google.firebase.components.ComponentRegistrar"/>
+            <meta-data
+                name="com.google.firebase.components:com.google.firebase.dynamiclinks.ktx.FirebaseDynamicLinksKtxRegistrar"
+                value="com.google.firebase.components.ComponentRegistrar"/>
+            <meta-data
+                name="com.google.firebase.components:com.google.firebase.dynamiclinks.internal.FirebaseDynamicLinkRegistrar"
+                value="com.google.firebase.components.ComponentRegistrar"/>
+            <meta-data
+                name="com.google.firebase.components:com.google.firebase.analytics.ktx.FirebaseAnalyticsKtxRegistrar"
+                value="com.google.firebase.components.ComponentRegistrar"/>
+            <meta-data
+                name="com.google.firebase.components:com.google.firebase.analytics.connector.internal.AnalyticsConnectorRegistrar"
+                value="com.google.firebase.components.ComponentRegistrar"/>
+            <meta-data
+                name="com.google.firebase.components:com.google.firebase.remoteconfig.ktx.FirebaseRemoteConfigKtxRegistrar"
+                value="com.google.firebase.components.ComponentRegistrar"/>
+            <meta-data
+                name="com.google.firebase.components:com.google.firebase.remoteconfig.RemoteConfigRegistrar"
+                value="com.google.firebase.components.ComponentRegistrar"/>
+            <meta-data
+                name="com.google.firebase.components:com.google.firebase.abt.component.AbtRegistrar"
+                value="com.google.firebase.components.ComponentRegistrar"/>
+            <meta-data
+                name="com.google.firebase.components:com.google.firebase.crashlytics.ktx.FirebaseCrashlyticsKtxRegistrar"
+                value="com.google.firebase.components.ComponentRegistrar"/>
+            <meta-data
+                name="com.google.firebase.components:com.google.firebase.crashlytics.CrashlyticsRegistrar"
+                value="com.google.firebase.components.ComponentRegistrar"/>
+            <meta-data
+                name="com.google.firebase.components:com.google.firebase.installations.FirebaseInstallationsRegistrar"
+                value="com.google.firebase.components.ComponentRegistrar"/>
+            <meta-data
+                name="com.google.firebase.components:com.google.firebase.datatransport.TransportRegistrar"
+                value="com.google.firebase.components.ComponentRegistrar"/>
+            <meta-data
+                name="com.google.firebase.components:com.google.firebase.ktx.FirebaseCommonKtxRegistrar"
+                value="com.google.firebase.components.ComponentRegistrar"/>
+        </service>
+        <service
+            name="io.flutter.plugins.firebase.messaging.FlutterFirebaseMessagingBackgroundService"
+            permission="android.permission.BIND_JOB_SERVICE"
+            android:exported="false"/>
+        <service
+            name="io.flutter.plugins.firebase.messaging.FlutterFirebaseMessagingService"
+            android:exported="false">
+            <intent-filter>
+                <action android:name="com.google.firebase.MESSAGING_EVENT"/>
+            </intent-filter>
+        </service>
+        <receiver
+            name="io.flutter.plugins.firebase.messaging.FlutterFirebaseMessagingReceiver"
+            permission="com.google.android.c2dm.permission.SEND"
+            android:exported="true">
+            <intent-filter>
+                <action android:name="com.google.android.c2dm.intent.RECEIVE"/>
+            </intent-filter>
+        </receiver>
+        <provider
+            name="io.flutter.plugins.firebase.messaging.FlutterFirebaseMessagingInitProvider"
+            android:exported="false"
+            authorities="br.com.rico.mobile.flutterfirebasemessaginginitprovider"
+            initOrder="99"/>
+        <activity
+            theme="@style/AppTheme"
+            android:name="com.pichillilorenzo.flutter_inappwebview_android.in_app_browser.InAppBrowserActivity"
+            android:exported="false"
+            configChanges="0x400035b4"/>
+        <activity
+            theme="@style/ThemeTransparent"
+            android:name="com.pichillilorenzo.flutter_inappwebview_android.chrome_custom_tabs.ChromeCustomTabsActivity"
+            android:exported="false"/>
+        <activity
+            theme="@style/ThemeTransparent"
+            android:name="com.pichillilorenzo.flutter_inappwebview_android.chrome_custom_tabs.TrustedWebActivity"
+            android:exported="false"/>
+        <activity
+            theme="@style/ThemeTransparent"
+            android:name="com.pichillilorenzo.flutter_inappwebview_android.chrome_custom_tabs.ChromeCustomTabsActivitySingleInstance"
+            android:exported="false"
+            launchMode="3"/>
+        <activity
+            theme="@style/ThemeTransparent"
+            android:name="com.pichillilorenzo.flutter_inappwebview_android.chrome_custom_tabs.TrustedWebActivitySingleInstance"
+            android:exported="false"
+            launchMode="3"/>
+        <receiver
+            name="com.pichillilorenzo.flutter_inappwebview_android.chrome_custom_tabs.ActionBroadcastReceiver"
+            enabled="true"
+            android:exported="false"/>
+        <provider
+            name="io.flutter.plugins.imagepicker.ImagePickerFileProvider"
+            android:exported="false"
+            authorities="br.com.rico.mobile.flutter.image_provider"
+            grantUriPermissions="true">
+            <meta-data
+                name="android.support.FILE_PROVIDER_PATHS"
+                resource="@xml/flutter_image_picker_file_paths"/>
+        </provider>
+        <service
+            name="com.google.android.gms.metadata.ModuleDependencies"
+            enabled="false"
+            android:exported="false">
+            <intent-filter>
+                <action android:name="com.google.android.gms.metadata.MODULE_DEPENDENCIES"/>
+            </intent-filter>
+            <meta-data
+                name="a"
+                value=""/>
+        </service>
+        <service
+            name="com.baseflow.geolocator.GeolocatorLocationService"
+            enabled="true"
+            android:exported="false"
+            foregroundServiceType="0x8"/>
+        <provider
+            name="dev.fluttercommunity.plus.share.ShareFileProvider"
+            android:exported="false"
+            authorities="br.com.rico.mobile.flutter.share_provider"
+            grantUriPermissions="true">
+            <meta-data
+                name="android.support.FILE_PROVIDER_PATHS"
+                resource="@xml/flutter_share_file_paths"/>
+        </provider>
+        <receiver
+            name="dev.fluttercommunity.plus.share.SharePlusPendingIntent"
+            android:exported="false">
+            <intent-filter>
+                <action android:name="EXTRA_CHOSEN_COMPONENT"/>
+            </intent-filter>
+        </receiver>
+        <activity
+            theme="@android:style/Theme.NoTitleBar.Fullscreen"
+            android:name="io.flutter.plugins.urllauncher.WebViewActivity"
+            android:exported="false"/>
+        <activity
+            theme="@style/Messaging.Style.Transparent"
+            android:name="com.adobe.marketing.mobile.messaging.MessagingPushTrackerActivity"
+            android:exported="false"
+            launchMode="3"/>
+        <service
+            name="com.adobe.marketing.mobile.ExtensionDiscoveryService"
+            android:exported="false">
+            <meta-data
+                name="com.adobe.marketing.mobile.messaging.MessagingExtension"
+                value="Extension"/>
+            <meta-data
+                name="com.adobe.marketing.mobile.EdgeExtension"
+                value="Extension"/>
+            <meta-data
+                name="com.adobe.marketing.mobile.signal.internal.SignalExtension"
+                value="Extension"/>
+            <meta-data
+                name="com.adobe.marketing.mobile.userprofile.UserProfileExtension"
+                value="Extension"/>
+            <meta-data
+                name="com.adobe.marketing.mobile.edge.bridge.EdgeBridgeExtension"
+                value="Extension"/>
+            <meta-data
+                name="com.adobe.marketing.mobile.lifecycle.LifecycleExtension"
+                value="Extension"/>
+            <meta-data
+                name="com.adobe.marketing.mobile.edge.identity.IdentityExtension"
+                value="Extension"/>
+            <meta-data
+                name="com.adobe.marketing.mobile.identity.IdentityExtension"
+                value="Extension"/>
+            <meta-data
+                name="com.adobe.marketing.mobile.internal.configuration.ConfigurationExtension"
+                value="Extension"/>
+        </service>
+        <receiver name="com.adobe.marketing.mobile.messaging.NotificationInteractionReceiver"/>
+        <provider
+            name="com.adobe.marketing.mobile.messaging.MessagingFileProvider"
+            android:exported="false"
+            authorities="br.com.rico.mobile.messagingfileprovider"
+            grantUriPermissions="true">
+            <meta-data
+                name="android.support.FILE_PROVIDER_PATHS"
+                resource="@xml/paths"/>
+        </provider>
+        <activity
+            theme="@android:style/Theme.Translucent.NoTitleBar"
+            android:name="com.google.firebase.auth.internal.GenericIdpActivity"
+            android:exported="true"
+            excludeFromRecents="true"
+            launchMode="2">
+            <intent-filter>
+                <action android:name="android.intent.action.VIEW"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+                <category android:name="android.intent.category.BROWSABLE"/>
+                <data
+                    android:scheme="genericidp"
+                    android:host="firebase.auth"
+                    android:path="/"/>
+            </intent-filter>
+        </activity>
+        <activity
+            theme="@android:style/Theme.Translucent.NoTitleBar"
+            android:name="com.google.firebase.auth.internal.RecaptchaActivity"
+            android:exported="true"
+            excludeFromRecents="true"
+            launchMode="2">
+            <intent-filter>
+                <action android:name="android.intent.action.VIEW"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+                <category android:name="android.intent.category.BROWSABLE"/>
+                <data
+                    android:scheme="recaptcha"
+                    android:host="firebase.auth"
+                    android:path="/"/>
+            </intent-filter>
+        </activity>
+        <receiver
+            name="com.google.android.gms.analytics.AnalyticsReceiver"
+            enabled="true"
+            android:exported="false"/>
+        <service
+            name="com.google.android.gms.analytics.AnalyticsService"
+            enabled="true"
+            android:exported="false"/>
+        <service
+            name="com.google.android.gms.analytics.AnalyticsJobService"
+            permission="android.permission.BIND_JOB_SERVICE"
+            enabled="true"
+            android:exported="false"/>
+        <receiver
+            name="com.google.firebase.iid.FirebaseInstanceIdReceiver"
+            permission="com.google.android.c2dm.permission.SEND"
+            android:exported="true">
+            <intent-filter>
+                <action android:name="com.google.android.c2dm.intent.RECEIVE"/>
+            </intent-filter>
+        </receiver>
+        <service
+            name="com.google.firebase.messaging.FirebaseMessagingService"
+            android:exported="false"
+            directBootAware="true">
+            <intent-filter priority="-500">
+                <action android:name="com.google.firebase.MESSAGING_EVENT"/>
+            </intent-filter>
+        </service>
+        <service
+            name="com.google.android.gms.tagmanager.TagManagerService"
+            enabled="true"
+            android:exported="false"/>
+        <activity
+            android:name="com.google.android.gms.tagmanager.TagManagerPreviewActivity"
+            android:exported="true"
+            noHistory="true">
+            <intent-filter>
+                <data android:scheme="tagmanager.c.br.com.rico.mobile"/>
+                <action android:name="android.intent.action.VIEW"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+                <category android:name="android.intent.category.BROWSABLE"/>
+            </intent-filter>
+        </activity>
+        <uses-library
+            name="org.apache.http.legacy"
+            required="false"/>
+        <activity
+            theme="@android:style/Theme.Translucent.NoTitleBar"
+            android:name="com.google.android.gms.common.api.GoogleApiActivity"
+            android:exported="false"/>
+        <receiver
+            name="com.google.android.gms.measurement.AppMeasurementReceiver"
+            enabled="true"
+            android:exported="false"/>
+        <service
+            name="com.google.android.gms.measurement.AppMeasurementService"
+            enabled="true"
+            android:exported="false"/>
+        <service
+            name="com.google.android.gms.measurement.AppMeasurementJobService"
+            permission="android.permission.BIND_JOB_SERVICE"
+            enabled="true"
+            android:exported="false"/>
+        <provider
+            name="com.google.firebase.provider.FirebaseInitProvider"
+            android:exported="false"
+            authorities="br.com.rico.mobile.firebaseinitprovider"
+            initOrder="100"
+            directBootAware="true"/>
+        <uses-library
+            name="androidx.window.extensions"
+            required="false"/>
+        <uses-library
+            name="androidx.window.sidecar"
+            required="false"/>
+        <activity
+            theme="@android:style/Theme.Translucent.NoTitleBar"
+            android:name="com.auth0.android.provider.AuthenticationActivity"
+            android:exported="false"
+            launchMode="2"/>
+        <activity
+            android:name="com.auth0.android.provider.RedirectActivity"
+            android:exported="true">
+            <intent-filter android:autoVerify="true">
+                <action android:name="android.intent.action.VIEW"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+                <category android:name="android.intent.category.BROWSABLE"/>
+                <data
+                    android:scheme="br.com.xp.carteira"
+                    android:host="*.xpinc.auth0.com"
+                    android:pathPrefix="/android/br.com.rico.mobile/callback"/>
+            </intent-filter>
+        </activity>
+        <meta-data
+            android:name="com.google.android.gms.version"
+            android:value="@integer/google_play_services_version"/>
+        <provider
+            name="androidx.startup.InitializationProvider"
+            android:exported="false"
+            authorities="br.com.rico.mobile.androidx-startup">
+            <meta-data
+                name="androidx.work.WorkManagerInitializer"
+                value="androidx.startup"/>
+            <meta-data
+                name="androidx.emoji2.text.EmojiCompatInitializer"
+                value="androidx.startup"/>
+            <meta-data
+                name="androidx.lifecycle.ProcessLifecycleInitializer"
+                value="androidx.startup"/>
+            <meta-data
+                name="androidx.profileinstaller.ProfileInstallerInitializer"
+                value="androidx.startup"/>
+        </provider>
+        <service
+            name="androidx.work.impl.background.systemalarm.SystemAlarmService"
+            enabled="@bool/enable_system_alarm_service_default"
+            android:exported="false"
+            directBootAware="false"/>
+        <service
+            name="androidx.work.impl.background.systemjob.SystemJobService"
+            permission="android.permission.BIND_JOB_SERVICE"
+            enabled="@bool/enable_system_job_service_default"
+            android:exported="true"
+            directBootAware="false"/>
+        <service
+            name="androidx.work.impl.foreground.SystemForegroundService"
+            enabled="@bool/enable_system_foreground_service_default"
+            android:exported="false"
+            directBootAware="false"/>
+        <receiver
+            name="androidx.work.impl.utils.ForceStopRunnable$BroadcastReceiver"
+            enabled="true"
+            android:exported="false"
+            directBootAware="false"/>
+        <receiver
+            name="androidx.work.impl.background.systemalarm.ConstraintProxy$BatteryChargingProxy"
+            enabled="false"
+            android:exported="false"
+            directBootAware="false">
+            <intent-filter>
+                <action android:name="android.intent.action.ACTION_POWER_CONNECTED"/>
+                <action android:name="android.intent.action.ACTION_POWER_DISCONNECTED"/>
+            </intent-filter>
+        </receiver>
+        <receiver
+            name="androidx.work.impl.background.systemalarm.ConstraintProxy$BatteryNotLowProxy"
+            enabled="false"
+            android:exported="false"
+            directBootAware="false">
+            <intent-filter>
+                <action android:name="android.intent.action.BATTERY_OKAY"/>
+                <action android:name="android.intent.action.BATTERY_LOW"/>
+            </intent-filter>
+        </receiver>
+        <receiver
+            name="androidx.work.impl.background.systemalarm.ConstraintProxy$StorageNotLowProxy"
+            enabled="false"
+            android:exported="false"
+            directBootAware="false">
+            <intent-filter>
+                <action android:name="android.intent.action.DEVICE_STORAGE_LOW"/>
+                <action android:name="android.intent.action.DEVICE_STORAGE_OK"/>
+            </intent-filter>
+        </receiver>
+        <receiver
+            name="androidx.work.impl.background.systemalarm.ConstraintProxy$NetworkStateProxy"
+            enabled="false"
+            android:exported="false"
+            directBootAware="false">
+            <intent-filter>
+                <action android:name="android.net.conn.CONNECTIVITY_CHANGE"/>
+            </intent-filter>
+        </receiver>
+        <receiver
+            name="androidx.work.impl.background.systemalarm.RescheduleReceiver"
+            enabled="false"
+            android:exported="false"
+            directBootAware="false">
+            <intent-filter>
+                <action android:name="android.intent.action.BOOT_COMPLETED"/>
+                <action android:name="android.intent.action.TIME_SET"/>
+                <action android:name="android.intent.action.TIMEZONE_CHANGED"/>
+            </intent-filter>
+        </receiver>
+        <receiver
+            name="androidx.work.impl.background.systemalarm.ConstraintProxyUpdateReceiver"
+            enabled="@bool/enable_system_alarm_service_default"
+            android:exported="false"
+            directBootAware="false">
+            <intent-filter>
+                <action android:name="androidx.work.impl.background.systemalarm.UpdateProxies"/>
+            </intent-filter>
+        </receiver>
+        <receiver
+            name="androidx.work.impl.diagnostics.DiagnosticsReceiver"
+            permission="android.permission.DUMP"
+            enabled="true"
+            android:exported="true"
+            directBootAware="false">
+            <intent-filter>
+                <action android:name="androidx.work.diagnostics.REQUEST_DIAGNOSTICS"/>
+            </intent-filter>
+        </receiver>
+        <provider
+            name="com.squareup.picasso.PicassoProvider"
+            android:exported="false"
+            authorities="br.com.rico.mobile.com.squareup.picasso"/>
+        <receiver
+            name="androidx.profileinstaller.ProfileInstallReceiver"
+            permission="android.permission.DUMP"
+            enabled="true"
+            android:exported="true"
+            directBootAware="false">
+            <intent-filter>
+                <action android:name="androidx.profileinstaller.action.INSTALL_PROFILE"/>
+            </intent-filter>
+            <intent-filter>
+                <action android:name="androidx.profileinstaller.action.SKIP_FILE"/>
+            </intent-filter>
+            <intent-filter>
+                <action android:name="androidx.profileinstaller.action.SAVE_PROFILE"/>
+            </intent-filter>
+            <intent-filter>
+                <action android:name="androidx.profileinstaller.action.BENCHMARK_OPERATION"/>
+            </intent-filter>
+        </receiver>
+        <service
+            name="androidx.room.MultiInstanceInvalidationService"
+            android:exported="false"
+            directBootAware="true"/>
+        <service
+            name="com.google.android.datatransport.runtime.backends.TransportBackendDiscovery"
+            android:exported="false">
+            <meta-data
+                name="backend:com.google.android.datatransport.cct.CctBackendFactory"
+                value="cct"/>
+        </service>
+        <service
+            name="com.google.android.datatransport.runtime.scheduling.jobscheduling.JobInfoSchedulerService"
+            permission="android.permission.BIND_JOB_SERVICE"
+            android:exported="false"/>
+        <receiver
+            name="com.google.android.datatransport.runtime.scheduling.jobscheduling.AlarmManagerSchedulerBroadcastReceiver"
+            android:exported="false"/>
+        <activity
+            android:name="br.com.oiti.certiface.FaceCaptchaActivity"
+            screenOrientation="1"/>
+        <activity
+            theme="@style/XpIncCommons.InAppReviewerTheme"
+            android:name="br.com.xpinc.mobile.commons.inappreview.InAppReviewActivity"
+            android:exported="true"
+            screenOrientation="1">
+            <intent-filter>
+                <action android:name="android.intent.action.VIEW"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+                <category android:name="android.intent.category.BROWSABLE"/>
+                <data
+                    android:scheme="rico"
+                    android:host="in-app-review"/>
+            </intent-filter>
+        </activity>
+        <activity
+            theme="@style/zxing_CaptureTheme"
+            android:name="com.journeyapps.barcodescanner.CaptureActivity"
+            clearTaskOnLaunch="true"
+            stateNotNeeded="true"
+            screenOrientation="6"
+            windowSoftInputMode="0x3"/>
+        <activity
+            theme="@style/WebViewTheme"
+            android:name="br.com.topaz.heartbeat.calleridwatchlist.CallActionActivity"
+            android:exported="false"/>
+        <activity
+            theme="@style/WebViewTheme"
+            android:name="br.com.topaz.heartbeat.securecall.SecureCallActivity"
+            android:exported="false"/>
+        <service
+            name="br.com.topaz.heartbeat.notification.NotificationListener"
+            permission="android.permission.BIND_NOTIFICATION_LISTENER_SERVICE"
+            android:exported="false">
+            <intent-filter>
+                <action android:name="android.service.notification.NotificationListenerService"/>
+            </intent-filter>
+        </service>
+        <service
+            name="br.com.topaz.heartbeat.sosus.ScreenSupervisorIntentService"
+            android:exported="false"/>
+        <receiver
+            name="br.com.topaz.heartbeat.broadcast.OnBootScheduler"
+            enabled="true"
+            android:exported="false">
+            <intent-filter>
+                <action android:name="android.intent.action.BOOT_COMPLETED"/>
+            </intent-filter>
+        </receiver>
+        <receiver name="br.com.topaz.heartbeat.broadcast.CronListener"/>
+        <receiver
+            name="br.com.topaz.heartbeat.broadcast.PackageListener"
+            android:exported="false">
+            <intent-filter>
+                <action android:name="android.intent.action.PACKAGE_INSTALL"/>
+                <action android:name="android.intent.action.PACKAGE_ADDED"/>
+                <action android:name="android.intent.action.PACKAGE_REMOVED"/>
+                <data scheme="package"/>
+            </intent-filter>
+        </receiver>
+        <receiver
+            name="br.com.topaz.heartbeat.broadcast.CallListener"
+            android:exported="false">
+            <intent-filter>
+                <action android:name="android.intent.action.PHONE_STATE"/>
+            </intent-filter>
+        </receiver>
+        <activity
+            theme="@style/Terms.Policy.Theme"
+            android:name="br.com.xpinc.termspolicy.ui.detail.TermsPolicyDetailActivity"
+            screenOrientation="1"/>
+        <activity
+            theme="@style/Theme.AppCompat.Translucent"
+            android:name="com.facetec.sdk.FaceTecSessionActivity"
+            excludeFromRecents="true"
+            configChanges="0x4a0"
+            windowSoftInputMode="0x20"
+            supportsRtl="true"
+            resizeableActivity="false"/>
+        <activity
+            theme="@style/Qualtrics.Theme.Transparent"
+            android:name="com.qualtrics.digital.QualtricsEmbeddedFeedbackActivity"/>
+        <receiver
+            name="com.qualtrics.digital.QualtricsNotificationManager"
+            enabled="true"
+            android:exported="false">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN"/>
+            </intent-filter>
+        </receiver>
+        <activity
+            theme="@style/Theme.PlayCore.Transparent"
+            android:name="com.google.android.play.core.common.PlayCoreDialogWrapperActivity"
+            android:exported="false"
+            stateNotNeeded="true"/>
+        <activity
+            theme="@style/txy_huiyan_activity_style"
+            android:name="com.tencent.could.huiyansdk.activitys.MainAuthActivity"
+            launchMode="1"
+            configChanges="0x40000db4"
+            windowSoftInputMode="0x3"
+            hardwareAccelerated="false"/>
+        <activity
+            theme="@style/txy_huiyan_activity_style"
+            android:name="com.tencent.could.huiyansdk.activitys.LandMainAuthActivity"
+            launchMode="1"
+            configChanges="0x40000db4"
+            windowSoftInputMode="0x3"/>
+        <meta-data
+            android:name="com.android.vending.splits.required"
+            android:value="true"/>
+        <meta-data
+            android:name="com.android.stamp.source"
+            android:value="https://play.google.com/store"/>
+        <meta-data
+            android:name="com.android.stamp.type"
+            android:value="STAMP_TYPE_DISTRIBUTION_APK"/>
+        <meta-data
+            android:name="com.android.vending.splits"
+            android:resource="@xml/splits0"/>
+        <meta-data
+            android:name="com.android.vending.derived.apk.id"
+            android:value="2"/>
+    </application>
+</manifest>

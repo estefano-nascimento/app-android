@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.xpinc.soma.cells.SomaCellItemView xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto"
+    id="@+id/somaCellItemView"
+    tag="layout/item_cell_transaction_0"
+    background="?attr/selectableItemBackground"
+    layout_width="-1"
+    layout_height="-2"
+    forceDarkAllowed="false"
+    NOT_FOUND_0x6="true"
+    NOT_FOUND_0x7="true"
+    NOT_FOUND_0x8="?attr/soma_color_brand_pure"
+    style="@style/Soma.CellTheme.Inverse"/>

@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto"
+    background="?attr/somaXpListHeaderBackgroundColor"
+    layout_width="-1"
+    layout_height="-2">
+    <View
+        id="@+id/itemDivider"
+        background="?attr/somaXpListDividerColor"
+        layout_width="0dp"
+        layout_height="?attr/soma_border_width_thin"
+        layout_marginLeft="?attr/soma_spacing_inline_xs"
+        layout_marginRight="?attr/soma_spacing_inline_xs"
+        layout_marginStart="?attr/soma_spacing_inline_xs"
+        layout_marginEnd="?attr/soma_spacing_inline_xs"
+        NOT_FOUND_0xf="0"
+        NOT_FOUND_0x10="0"
+        NOT_FOUND_0x12="0"/>
+    <com.xpinc.soma.typography.SomaTextView
+        textStyle="0x1"
+        gravity="0x10"
+        id="@+id/tvLabel"
+        paddingTop="?attr/soma_spacing_inline_xxs"
+        paddingBottom="?attr/soma_spacing_stack_xxs"
+        layout_width="0dp"
+        layout_height="-1"
+        paddingStart="?attr/soma_spacing_stack_xs"
+        paddingEnd="?attr/soma_spacing_stack_xs"
+        NOT_FOUND_0xe="0"
+        NOT_FOUND_0x10="0"
+        NOT_FOUND_0x11="@+id/itemDivider"
+        style="@style/SomaXp.List.Label"/>
+    <com.xpinc.soma.typography.SomaTextView
+        gravity="0x10"
+        id="@+id/tvSubtitle"
+        paddingBottom="?attr/soma_spacing_stack_xxxs"
+        layout_width="0dp"
+        layout_height="-1"
+        paddingStart="?attr/soma_spacing_stack_xs"
+        paddingEnd="?attr/soma_spacing_stack_xs"
+        NOT_FOUND_0xe="0"
+        NOT_FOUND_0xf="0"
+        NOT_FOUND_0x12="0"
+        style="@style/SomaXp.List.Value"/>
+</androidx.constraintlayout.widget.ConstraintLayout>

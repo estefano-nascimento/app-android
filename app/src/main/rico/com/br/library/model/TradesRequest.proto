@@ -1,0 +1,10 @@
+syntax = "proto3";
+package rico.com.br.library.model;
+
+option java_package = "rico.com.br.library.model";
+
+message TradesRequest {
+    repeated string Stock = 1;
+    int32 Deep = 2;
+    string TradeID = 3;
+}

@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.cardview.widget.CardView xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto"
+    focusable="true"
+    clickable="true"
+    layout_width="-1"
+    layout_height="-2"
+    foreground="?android:attr/selectableItemBackground">
+    <androidx.constraintlayout.widget.ConstraintLayout
+        paddingTop="@dimen/margin_16"
+        paddingBottom="@dimen/margin_16"
+        layout_width="-1"
+        layout_height="-1"
+        paddingStart="@dimen/margin_24"
+        paddingEnd="@dimen/margin_24">
+        <TextView
+            textColor="@color/deprecated_gray_17"
+            ellipsize="3"
+            id="@+id/textViewLoginActivityUserName"
+            layout_width="0dp"
+            layout_height="-2"
+            maxLines="1"
+            layout_marginEnd="@dimen/margin_16"
+            NOT_FOUND_0xe="0"
+            NOT_FOUND_0x10="0"
+            style="@style/XPTextAppearance.H5"/>
+        <TextView
+            textColor="@color/black_xp"
+            ellipsize="3"
+            id="@+id/textViewLoginActivityUserAccount"
+            layout_width="0dp"
+            layout_height="-2"
+            maxLines="1"
+            layout_marginEnd="@dimen/margin_16"
+            NOT_FOUND_0xe="0"
+            NOT_FOUND_0xf="@+id/textViewLoginActivityUserName"
+            style="@style/XPTextAppearance.H2"/>
+    </androidx.constraintlayout.widget.ConstraintLayout>
+</androidx.cardview.widget.CardView>

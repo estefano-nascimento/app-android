@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="utf-8"?>
+<merge xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <androidx.appcompat.widget.AppCompatImageView
+        id="@+id/soma_shortcut_lg_icon"
+        layout_width="-2"
+        layout_height="-2"
+        importantForAccessibility="2"
+        NOT_FOUND_0xc="0"
+        NOT_FOUND_0xe="0"/>
+    <com.xpinc.soma.typography.SomaTextView
+        ellipsize="3"
+        gravity="0x50"
+        id="@+id/soma_shortcut_lg_title"
+        layout_width="-2"
+        layout_height="-2"
+        lines="2"
+        importantForAccessibility="2"
+        NOT_FOUND_0x8="0"
+        NOT_FOUND_0xc="0"
+        NOT_FOUND_0xd="@+id/soma_shortcut_lg_icon"
+        NOT_FOUND_0xf="1"/>
+    <com.xpinc.soma.typography.SomaBadgeNotification
+        gravity="0x11"
+        id="@+id/soma_shortcut_lg_badge"
+        layout_width="-2"
+        layout_height="-2"
+        importantForAccessibility="2"
+        textAlignment="4"
+        NOT_FOUND_0x9="0"
+        NOT_FOUND_0xa="1"
+        NOT_FOUND_0xb="@+id/soma_shortcut_lg_icon"
+        NOT_FOUND_0xe="0"/>
+</merge>

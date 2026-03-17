@@ -1,0 +1,20 @@
+package br.com.oiti.certiface.data;
+
+import kotlin.Metadata;
+
+/* JADX INFO: loaded from: classes6.dex */
+@Metadata(bv = {1, 0, 3}, d1 = {"\u0000\f\n\u0002\u0018\u0002\n\u0002\u0010\u0010\n\u0002\b\u000e\b\u0086\u0001\u0018\u00002\b\u0012\u0004\u0012\u00020\u00000\u0001B\t\b\u0002¢\u0006\u0004\b\u0002\u0010\u0003j\u0002\b\u0004j\u0002\b\u0005j\u0002\b\u0006j\u0002\b\u0007j\u0002\b\bj\u0002\b\tj\u0002\b\nj\u0002\b\u000bj\u0002\b\fj\u0002\b\rj\u0002\b\u000ej\u0002\b\u000f"}, d2 = {"Lbr/com/oiti/certiface/data/FaceCaptchaErrorCode;", "", "<init>", "(Ljava/lang/String;I)V", "WakelockPlusApiCompanion", "ColorUtilsCompanion", "FlutterError", "ToggleMessage", "ToggleMessageCompanion", "Messages_gKt", "WakelockPlusApiCompanionExternalSyntheticLambda0", "ArtificialStackFrames", "IsEnabledMessageCompanion", "WakelockPlusApi", "IsEnabledMessage", "ColorUtils"}, k = 1, mv = {1, 4, 2})
+public enum FaceCaptchaErrorCode {
+    INVALID_BUNDLE_PARAMS,
+    INVALID_APP_KEY,
+    CERTIFACE_OFF,
+    NO_FRONT_CAMERA,
+    NO_CAMERA_PERMISSION,
+    NO_INTERNET_CONNECTION,
+    PHONE_CALL_IN_PROGRESS,
+    REQUEST_ERROR,
+    CHALLENGE_INTERRUPTED,
+    LOW_MEMORY,
+    ERROR_CAMERA_SETUP,
+    ERROR_CAPTURE_PICTURE
+}

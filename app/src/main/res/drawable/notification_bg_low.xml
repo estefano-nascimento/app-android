@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<selector xmlns:android="http://schemas.android.com/apk/res/android" exitFadeDuration="@android:integer/config_mediumAnimTime">
+    <item
+        state_pressed="true"
+        drawable="0x7f08072c"/>
+    <item
+        state_pressed="false"
+        drawable="0x7f08072b"/>
+</selector>

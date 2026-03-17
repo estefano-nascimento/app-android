@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<selector xmlns:android="http://schemas.android.com/apk/res/android">
+    <item state_pressed="true">
+        <shape shape="0">
+            <corners radius="?attr/soma_border_radius_medium"/>
+            <solid color="?attr/soma_color_neutral_dark_2"/>
+            <stroke
+                width="1dp"
+                color="?attr/soma_color_neutral_dark_2"/>
+        </shape>
+    </item>
+    <item>
+        <shape shape="0">
+            <corners radius="?attr/soma_border_radius_medium"/>
+            <stroke
+                width="1dp"
+                color="?attr/soma_color_neutral_dark_2"/>
+        </shape>
+    </item>
+</selector>

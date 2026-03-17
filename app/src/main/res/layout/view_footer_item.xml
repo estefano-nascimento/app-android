@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto"
+    orientation="1"
+    tag="layout/view_footer_item_0"
+    layout_width="-1"
+    layout_height="-1"
+    layout_marginBottom="?attr/soma_spacing_inset_xs">
+    <TextView
+        textColor="?android:attr/textColorSecondary"
+        id="@+id/textViewTitle"
+        tag="binding_1"
+        layout_width="0dp"
+        layout_height="-2"
+        NOT_FOUND_0x9="@+id/textViewValue"
+        NOT_FOUND_0xb="0"
+        NOT_FOUND_0xc="0"
+        style="@style/XPTextAppearance.H5"/>
+    <TextView
+        textColor="?android:attr/textColorPrimary"
+        id="@+id/textViewValue"
+        tag="binding_2"
+        layout_width="-2"
+        layout_height="-2"
+        NOT_FOUND_0x7="@+id/textViewTitle"
+        NOT_FOUND_0x8="0"
+        NOT_FOUND_0xa="@+id/textViewTitle"
+        NOT_FOUND_0xc="@+id/textViewTitle"
+        style="@style/XPTextAppearance.H5.Bold"/>
+</androidx.constraintlayout.widget.ConstraintLayout>

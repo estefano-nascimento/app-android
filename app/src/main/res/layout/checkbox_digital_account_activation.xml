@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    orientation="0"
+    tag="layout/checkbox_digital_account_activation_0"
+    layout_width="-1"
+    layout_height="-2">
+    <LinearLayout
+        orientation="0"
+        id="@+id/checkbox"
+        layout_width="-1"
+        layout_height="-2">
+        <com.xpinc.soma.toggles.SomaCheckBox
+            id="@+id/soma_check_box"
+            layout_width="-2"
+            layout_height="-2"/>
+    </LinearLayout>
+    <br.com.xpinc.mobile.soma.toggles.SomaXpCheckboxTermConditionsView
+        id="@+id/soma_xp_checkbox_termconditions_view"
+        visibility="2"
+        layout_width="-1"
+        layout_height="-2"/>
+</LinearLayout>

@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto"
+    orientation="1"
+    layout_width="-1"
+    layout_height="?attr/soma_spacing_stack_xl">
+    <com.xpinc.soma.textfield.SomaInputLayout
+        id="@+id/inputLayout"
+        layout_width="-1"
+        layout_height="-1"
+        NOT_FOUND_0x7="0dp"
+        NOT_FOUND_0x8="@style/Soma.TextInput"
+        style="@style/Soma.TextInput">
+        <com.xpinc.soma.textfield.SomaEditText
+            gravity="0x3"
+            id="@+id/editText"
+            layout_width="-1"
+            layout_height="-2"
+            inputType="0x2"
+            imeOptions="0x6"
+            style="@style/Soma.TextInput.EditText"/>
+    </com.xpinc.soma.textfield.SomaInputLayout>
+</androidx.constraintlayout.widget.ConstraintLayout>

@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto"
+    orientation="1"
+    paddingBottom="@dimen/margin_16"
+    layout_width="-1"
+    layout_height="-2"
+    foreground="?attr/selectableItemBackground"
+    paddingStart="@dimen/margin_24"
+    paddingEnd="@dimen/margin_24">
+    <View
+        id="@+id/separator"
+        background="?attr/colorSecondaryLight"
+        layout_width="-1"
+        layout_height="@dimen/oneDP"
+        NOT_FOUND_0xd="0"
+        NOT_FOUND_0xe="0"
+        NOT_FOUND_0xf="0"/>
+    <TextView
+        textColor="?attr/textColorLightPrimary"
+        id="@+id/textViewDynamicTitle"
+        layout_width="-1"
+        layout_height="-2"
+        layout_marginTop="@dimen/margin_16"
+        drawablePadding="@dimen/margin_8"
+        style="@style/XPTextAppearance.H5"/>
+    <TextView
+        textColor="?attr/textColorLightPrimary"
+        id="@+id/textViewDynamicValue"
+        layout_width="-1"
+        layout_height="-2"
+        layout_below="@+id/textViewDynamicTitle"
+        style="@style/XPTextAppearance.H4"/>
+</RelativeLayout>

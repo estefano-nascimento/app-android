@@ -1,0 +1,104 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto"
+    orientation="1"
+    layout_width="-1"
+    layout_height="-2"
+    layout_marginBottom="@dimen/margin_16">
+    <include
+        id="@+id/includeToolbar"
+        layout="@layout/toolbar_white"/>
+    <ScrollView
+        layout_width="-1"
+        layout_height="-2"
+        layout_below="@+id/includeToolbar">
+        <androidx.constraintlayout.widget.ConstraintLayout
+            layout_width="-1"
+            layout_height="-2"
+            layout_marginStart="44dp"
+            layout_marginEnd="44dp">
+            <TextView
+                id="@+id/textViewMonth"
+                layout_width="-1"
+                layout_height="-2"
+                layout_marginTop="@dimen/margin_24"
+                text="Para realizar seus investimentos, primeiro defina seu perfil de investidor."
+                NOT_FOUND_0xe="0"
+                NOT_FOUND_0xf="0"
+                NOT_FOUND_0x11="0"
+                style="@style/XPTextAppearance.H2"/>
+            <TextView
+                id="@+id/textView1"
+                layout_width="-1"
+                layout_height="-2"
+                layout_marginTop="@dimen/margin_16"
+                text="Você ainda não tem um perfil de investidor definido na XP. Ele é necessário para que você possa ter acesso aos investimentos mais adequados aos seus objetivos."
+                NOT_FOUND_0xe="0"
+                NOT_FOUND_0xf="0"
+                NOT_FOUND_0x10="@+id/textViewMonth"
+                style="@style/XPTextAppearance.H4"/>
+            <TextView
+                id="@+id/textView2"
+                layout_width="-1"
+                layout_height="-2"
+                layout_marginTop="@dimen/margin_32"
+                text="Para defini-lo, siga os passos abaixo:"
+                NOT_FOUND_0xe="0"
+                NOT_FOUND_0xf="0"
+                NOT_FOUND_0x10="@+id/textView1"
+                style="@style/XPTextAppearance.H4.Bold"/>
+            <TextView
+                id="@+id/textView3"
+                layout_width="-1"
+                layout_height="-2"
+                layout_marginTop="@dimen/margin_16"
+                text="1. Toque “Definir perfil” para ser direcionado ao portal XP na web;"
+                NOT_FOUND_0x10="@+id/textView2"
+                style="@style/XPTextAppearance.H4"/>
+            <TextView
+                id="@+id/textView4"
+                layout_width="-1"
+                layout_height="-2"
+                layout_marginTop="@dimen/margin_16"
+                text="2. Faça seu login novamente. Não se preocupe, pois você estará em uma área segura;"
+                NOT_FOUND_0x10="@+id/textView3"
+                style="@style/XPTextAppearance.H4"/>
+            <TextView
+                id="@+id/textView5"
+                layout_width="-1"
+                layout_height="-2"
+                layout_marginTop="@dimen/margin_16"
+                text="3. Acesse o ícone do menu no topo direito da tela e toque no link “Perfil do investidor”;"
+                NOT_FOUND_0x10="@+id/textView4"
+                style="@style/XPTextAppearance.H4"/>
+            <TextView
+                id="@+id/textView6"
+                layout_width="-1"
+                layout_height="-2"
+                layout_marginTop="@dimen/margin_16"
+                text="4. Ao entrar na página, responda nosso questionário para definir seu perfil de investidor;"
+                NOT_FOUND_0x10="@+id/textView5"
+                style="@style/XPTextAppearance.H4"/>
+            <TextView
+                id="@+id/textView7"
+                layout_width="-1"
+                layout_height="-2"
+                layout_marginTop="@dimen/margin_16"
+                layout_marginBottom="70dp"
+                text="5. Depois disso, você poderá realizar seus investimentos no App Minha Carteira."
+                NOT_FOUND_0xd="0"
+                NOT_FOUND_0xe="0"
+                NOT_FOUND_0x10="@+id/textView6"
+                style="@style/XPTextAppearance.H4"/>
+        </androidx.constraintlayout.widget.ConstraintLayout>
+    </ScrollView>
+    <br.com.xp.components.XPButton
+        id="@+id/xpbuttonCreateProfile"
+        layout_width="-1"
+        layout_height="@dimen/button_large_height"
+        layout_marginBottom="@dimen/margin_16"
+        baselineAligned="false"
+        layout_alignParentBottom="true"
+        layout_marginStart="@dimen/margin_16"
+        layout_marginEnd="@dimen/margin_16"
+        NOT_FOUND_0xc="Definir Perfil"/>
+</RelativeLayout>

@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto"
+    orientation="1"
+    id="@+id/root"
+    layout_width="-1"
+    layout_height="-2"
+    animateLayoutChanges="true">
+    <br.com.xp.components.chart.bar.XPBarChart
+        id="@+id/barChart"
+        layout_width="-1"
+        layout_height="134dp"
+        layout_marginBottom="@dimen/margin_16"
+        paddingStart="@dimen/margin_24"
+        paddingEnd="@dimen/margin_24"
+        NOT_FOUND_0x8="?attr/colorPrimaryDark"
+        NOT_FOUND_0x9="@color/white_xp_alpha_20"
+        NOT_FOUND_0xa="0.5dp"
+        NOT_FOUND_0xb="0dp"
+        NOT_FOUND_0xc="0dp"/>
+    <androidx.recyclerview.widget.RecyclerView
+        id="@+id/wealthRecyclerView"
+        layout_width="-1"
+        layout_height="-2"/>
+</LinearLayout>

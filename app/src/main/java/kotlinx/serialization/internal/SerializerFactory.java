@@ -1,0 +1,11 @@
+package kotlinx.serialization.internal;
+
+import kotlin.Deprecated;
+import kotlin.DeprecationLevel;
+import kotlin.Metadata;
+
+/* JADX INFO: loaded from: classes2.dex */
+@Deprecated(level = DeprecationLevel.HIDDEN, message = "Inserted into generated code and should not be used directly")
+@Metadata(d1 = {"\u0000\b\n\u0002\u0018\u0002\n\u0002\u0010\u0000\bg\u0018\u00002\u00020\u0001"}, d2 = {"Lkotlinx/serialization/internal/SerializerFactory;", ""}, k = 1, mv = {1, 7, 1}, xi = 48)
+public interface SerializerFactory {
+}

@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto"
+    orientation="0"
+    layout_width="-2"
+    layout_height="-2"
+    baselineAligned="false"
+    layoutDirection="0"
+    NOT_FOUND_0x8="0"
+    NOT_FOUND_0x9="0"
+    NOT_FOUND_0xa="0">
+    <include
+        id="@+id/material_clock_period_toggle"
+        layout_width="@dimen/material_clock_period_toggle_width"
+        layout_height="@dimen/material_clock_period_toggle_height"
+        layout_marginStart="0dp"
+        layout_marginEnd="@dimen/material_clock_period_toggle_margin_left"
+        layout="@layout/material_clock_period_toggle"/>
+    <include layout="@layout/material_timepicker_textinput_display"/>
+</LinearLayout>

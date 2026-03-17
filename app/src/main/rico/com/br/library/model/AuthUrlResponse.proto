@@ -1,0 +1,11 @@
+syntax = "proto3";
+package rico.com.br.library.model;
+
+option java_package = "rico.com.br.library.model";
+
+import "rico/com/br/library/model/ProviderConnectionEntity.proto";
+
+message AuthUrlResponse {
+    int64 Version = 1;
+    repeated ProviderConnectionEntity ProviderConnection = 2;
+}

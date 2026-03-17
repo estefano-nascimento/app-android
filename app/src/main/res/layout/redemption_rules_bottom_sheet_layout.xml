@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto"
+    tag="layout/redemption_rules_bottom_sheet_layout_0"
+    layout_width="-1"
+    layout_height="-2">
+    <com.xpinc.soma.typography.SomaTextView
+        id="@+id/disclaimer"
+        padding="@dimen/soma_spacing_inline_xs"
+        layout_width="-1"
+        layout_height="-2"
+        text="@string/redemption_rules_bottom_sheet_disclaimer"
+        NOT_FOUND_0x7="0"
+        NOT_FOUND_0x8="0"
+        NOT_FOUND_0xa="0"
+        style="@style/Soma.Description"/>
+    <com.xpinc.soma.buttons.SomaButton
+        id="@+id/btn_understood"
+        layout_width="-1"
+        layout_height="-2"
+        text="@string/button_understood"
+        NOT_FOUND_0x6="0"
+        NOT_FOUND_0x7="0"
+        NOT_FOUND_0x8="0"
+        NOT_FOUND_0x9="@+id/disclaimer"
+        style="@style/Soma.Button.Primary.MD"/>
+</androidx.constraintlayout.widget.ConstraintLayout>

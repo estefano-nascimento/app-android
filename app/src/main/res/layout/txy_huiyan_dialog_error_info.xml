@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto"
+    layout_width="-1"
+    layout_height="-1">
+    <TextView
+        textSize="16sp"
+        textStyle="0x1"
+        textColor="@color/txy_black"
+        id="@+id/txy_huiyan_dialog_title"
+        layout_width="-2"
+        layout_height="-2"
+        layout_marginTop="@dimen/txy_protocol_line_space"
+        text="@string/txy_show_dialog_notice_title"
+        NOT_FOUND_0xd="0"
+        NOT_FOUND_0xe="0"
+        NOT_FOUND_0x10="0"/>
+    <Button
+        textColor="@color/txy_white"
+        id="@+id/txy_auth_dialog_ok_btn"
+        background="@color/txy_btn_bg"
+        layout_width="180dp"
+        layout_height="40dp"
+        layout_marginTop="30dp"
+        layout_marginBottom="@dimen/txy_protocol_line_space"
+        text="@string/txy_dialog_ok"
+        NOT_FOUND_0xb="0"
+        NOT_FOUND_0xd="0"
+        NOT_FOUND_0xe="0"/>
+    <TextView
+        textColor="@color/txy_black"
+        gravity="0x11"
+        id="@+id/txy_error_msg_text"
+        layout_width="-1"
+        layout_height="-2"
+        layout_marginTop="25dp"
+        layout_marginBottom="36dp"
+        NOT_FOUND_0xc="@+id/txy_auth_dialog_ok_btn"
+        NOT_FOUND_0xf="@+id/txy_huiyan_dialog_title"/>
+</androidx.constraintlayout.widget.ConstraintLayout>

@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.appcompat.widget.Toolbar xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto"
+    id="@+id/toolbar"
+    background="?attr/colorPrimary"
+    layout_width="-1"
+    layout_height="?attr/actionBarSize"
+    NOT_FOUND_0x4="1"
+    NOT_FOUND_0x5="@drawable/ic_arrow_left_white"
+    NOT_FOUND_0x6="@style/XPTextAppearance.H4"
+    NOT_FOUND_0x7="?android:attr/textColorPrimary"/>

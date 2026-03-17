@@ -1,0 +1,51 @@
+syntax = "proto3";
+package rico.com.br.library.model;
+
+option java_package = "rico.com.br.library.model";
+
+import "rico/com/br/library/model/AuthUrlResponse.proto";
+import "rico/com/br/library/model/HandShakeResponse.proto";
+import "rico/com/br/library/model/ListClientsResponse.proto";
+import "rico/com/br/library/model/QuoteResponse.proto";
+import "rico/com/br/library/model/ListLimitResponse.proto";
+import "rico/com/br/library/model/SubscriberResponse.proto";
+import "rico/com/br/library/model/WatchDogResponse.proto";
+import "rico/com/br/library/model/SearchStockResponse.proto";
+import "rico/com/br/library/model/TradesResponse.proto";
+import "rico/com/br/library/model/SecurityListResponse.proto";
+import "rico/com/br/library/model/OfferBookResponse.proto";
+import "rico/com/br/library/model/OrderResponse.proto";
+import "rico/com/br/library/model/ListOrdersResponse.proto";
+import "rico/com/br/library/model/CancelOrderResponse.proto";
+import "rico/com/br/library/model/ChangeOrderResponse.proto";
+import "rico/com/br/library/model/ListCustodyMainResponse.proto";
+import "rico/com/br/library/model/FactorStressResponse.proto";
+import "rico/com/br/library/model/PushConfirmationResponse.proto";
+import "rico/com/br/library/model/GenioSimulateResponse.proto";
+
+message ResponseBase {
+    fixed32 RequestId = 1;
+    fixed32 Code = 2;
+    string CodeMsg = 3;
+    int32 Piece = 4;
+    bool IsLastPiece = 5;
+    AuthUrlResponse AuthUrlResponse = 1018;
+    HandShakeResponse HandShakeResponse = 1013;
+    ListClientsResponse ListClientsResponse = 1024;
+    QuoteResponse QuoteResponse = 1012;
+    ListLimitResponse ListLimitResponse = 1014;
+    SearchStockResponse SearchStockResponse = 1025;
+    SubscriberResponse SubscriberResponse = 1020;
+    WatchDogResponse WatchDogResponse = 1038;
+    TradesResponse TradesResponse = 1017;
+    SecurityListResponse SecurityListResponse = 1015;
+    OfferBookResponse OfferBookResponse = 1007;
+    OrderResponse OrderResponse = 1010;
+    ListOrdersResponse ListOrdersResponse = 1002;
+    CancelOrderResponse CancelOrderResponse = 1001;
+    ListCustodyMainResponse ListCustodyMainResponse = 1011;
+    FactorStressResponse FactorStressResponse = 1027;
+    ChangeOrderResponse ChangeOrderResponse = 1006;
+    PushConfirmationResponse PushConfirmationResponse = 1065;
+    GenioSimulateResponse GenioSimulateResponse = 1067;
+}

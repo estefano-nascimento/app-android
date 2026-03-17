@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<selector xmlns:android="http://schemas.android.com/apk/res/android">
+    <item
+        state_enabled="true"
+        drawable="@drawable/txy_default_btn_common_bg"/>
+    <item
+        state_pressed="true"
+        drawable="@drawable/txy_default_btn_selected_bg"/>
+    <item
+        state_enabled="false"
+        drawable="@drawable/txy_default_btn_state_disenable_bg"/>
+</selector>

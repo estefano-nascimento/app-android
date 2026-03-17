@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <plurals name="mtrl_badge_content_description">
+        <item quantity="one">%d new notification</item>
+        <item quantity="other">%d new notifications</item>
+    </plurals>
+    <plurals name="numberOfDays">
+        <item quantity="one">%d dia</item>
+        <item quantity="other">%d dias</item>
+    </plurals>
+    <plurals name="remaining_seconds">
+        <item quantity="one">Para sua segurança, por favor, aguarde %d segundo para tentar novamente essa transação.</item>
+        <item quantity="other">Para sua segurança, por favor, aguarde %d segundos para tentar novamente essa transação.</item>
+    </plurals>
+    <plurals name="soma_tab_layout_content_description">
+        <item quantity="one">%s, aba %d de %d item</item>
+        <item quantity="other">%s, aba %d de %d itens</item>
+    </plurals>
+</resources>

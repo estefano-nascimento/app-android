@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    theme="@style/CreditAppTheme"
+    gravity="0x11"
+    orientation="0"
+    tag="layout/view_info_pill_0"
+    background="@drawable/info_background"
+    paddingTop="?attr/soma_spacing_stack_xxxs"
+    paddingBottom="?attr/soma_spacing_stack_xxxs"
+    layout_width="-2"
+    layout_height="-2"
+    paddingStart="?attr/soma_spacing_stack_xxs"
+    paddingEnd="?attr/soma_spacing_stack_xxs">
+    <com.xpinc.soma.typography.SomaTextView
+        textColor="?attr/creditPillTextColor"
+        id="@+id/pill_title"
+        layout_width="-2"
+        layout_height="-2"
+        style="@style/Soma.Caption"/>
+    <ImageView
+        id="@+id/pill_icon"
+        visibility="2"
+        layout_width="@dimen/icon_small"
+        layout_height="@dimen/icon_small"
+        tint="?attr/creditPillIconColor"
+        layout_marginStart="?attr/soma_spacing_stack_xxxs"/>
+</LinearLayout>

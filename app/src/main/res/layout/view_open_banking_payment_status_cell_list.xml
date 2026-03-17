@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto"
+    tag="layout/view_open_banking_payment_status_cell_list_0"
+    paddingLeft="?attr/soma_spacing_inline_xs"
+    paddingTop="?attr/soma_spacing_inline_sm"
+    paddingRight="?attr/soma_spacing_inline_xs"
+    layout_width="-1"
+    layout_height="-2">
+    <androidx.appcompat.widget.AppCompatImageView
+        id="@+id/imageViewIconStatus"
+        visibility="2"
+        layout_width="@dimen/icon_small"
+        layout_height="@dimen/icon_small"
+        NOT_FOUND_0x9="@+id/somaTextViewStatus"
+        NOT_FOUND_0xb="0"
+        NOT_FOUND_0xd="@+id/somaTextViewStatus"/>
+    <com.xpinc.soma.typography.SomaTextView
+        id="@+id/somaTextViewStatus"
+        layout_width="-2"
+        layout_height="-2"
+        NOT_FOUND_0xa="@+id/imageViewIconStatus"
+        NOT_FOUND_0xd="0"
+        style="@style/Soma.Heading4"/>
+    <com.xpinc.soma.typography.SomaTextView
+        id="@+id/somaTextViewContent"
+        layout_width="-2"
+        layout_height="-2"
+        layout_marginTop="?attr/soma_spacing_inset_md"
+        NOT_FOUND_0xb="0"
+        NOT_FOUND_0xc="@+id/somaTextViewStatus"
+        style="@style/Soma.Description"/>
+</androidx.constraintlayout.widget.ConstraintLayout>

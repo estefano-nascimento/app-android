@@ -1,0 +1,15 @@
+syntax = "proto3";
+package rico.com.br.library.model;
+
+option java_package = "rico.com.br.library.model";
+
+message CancelOrderRequest {
+    int64 ClientCode = 1;
+    int64 VerifyingDigit = 2;
+    string ClOrderID = 3;
+    string Comment = 4;
+    string SenderModule = 5;
+    fixed32 OrderTicket = 6;
+    string ComponentId = 7;
+    bool AdvisorForClient = 8;
+}

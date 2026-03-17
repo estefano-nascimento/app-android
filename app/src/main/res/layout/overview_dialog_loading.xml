@@ -1,0 +1,57 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto"
+    orientation="1"
+    tag="layout/overview_dialog_loading_0"
+    background="@drawable/drawer_handler"
+    layout_width="-1"
+    layout_height="-2">
+    <View
+        layout_gravity="0x1"
+        id="@+id/bottom_handler"
+        background="@drawable/drawer_handler"
+        layout_width="?attr/somaBottomSheetHandlerWidthToken"
+        layout_height="?attr/somaBottomSheetHandlerHeightToken"
+        layout_marginTop="?attr/soma_spacing_stack_xxs"/>
+    <androidx.constraintlayout.widget.ConstraintLayout
+        id="@+id/fragment_bottom"
+        padding="?attr/soma_spacing_inline_xs"
+        paddingTop="?attr/soma_spacing_inline_sm"
+        layout_width="-1"
+        layout_height="-2">
+        <androidx.cardview.widget.CardView
+            id="@+id/icon"
+            layout_width="?attr/soma_spacing_inline_xs"
+            layout_height="?attr/soma_spacing_inline_xs"
+            NOT_FOUND_0xb="?attr/colorSecondary"
+            NOT_FOUND_0xc="?attr/soma_border_radius_medium"
+            NOT_FOUND_0xe="0"
+            NOT_FOUND_0x10="0"/>
+        <androidx.cardview.widget.CardView
+            id="@+id/title"
+            layout_width="?attr/soma_spacing_stack_xxxl"
+            layout_height="?attr/soma_spacing_inline_xs"
+            NOT_FOUND_0xb="?attr/colorSecondary"
+            NOT_FOUND_0xc="?attr/soma_border_radius_medium"
+            NOT_FOUND_0xd="0"
+            NOT_FOUND_0xe="0"
+            NOT_FOUND_0x10="0"/>
+        <androidx.appcompat.widget.LinearLayoutCompat
+            orientation="1"
+            tag="binding_1"
+            paddingBottom="?attr/soma_spacing_inline_xxs"
+            layout_width="-1"
+            layout_height="-2"
+            layout_marginTop="@dimen/margin_12"
+            NOT_FOUND_0xd="0"
+            NOT_FOUND_0xe="0"
+            NOT_FOUND_0xf="@+id/icon">
+            <include layout="@layout/overview_dialog_item_loading"/>
+            <include layout="@layout/overview_dialog_item_loading"/>
+            <include layout="@layout/overview_dialog_item_loading"/>
+            <include layout="@layout/overview_dialog_item_loading"/>
+            <include layout="@layout/overview_dialog_item_loading"/>
+            <include layout="@layout/overview_dialog_item_loading"/>
+            <include layout="@layout/overview_dialog_item_loading"/>
+        </androidx.appcompat.widget.LinearLayoutCompat>
+    </androidx.constraintlayout.widget.ConstraintLayout>
+</LinearLayout>

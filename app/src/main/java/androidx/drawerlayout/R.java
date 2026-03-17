@@ -1,0 +1,70 @@
+package androidx.drawerlayout;
+
+/* JADX INFO: loaded from: classes6.dex */
+public final class R {
+
+    public static final class styleable {
+        public static final int ColorUtilsCompanion = 0;
+        public static final int[] IsEnabledMessage = {android.R.attr.color, android.R.attr.alpha, android.R.attr.lStar, br.com.rico.mobile.R.attr.alpha, br.com.rico.mobile.R.attr.lStar};
+        public static final int[] FlutterError = {br.com.rico.mobile.R.attr.elevation};
+        public static final int[] IsEnabledMessageCompanion = {br.com.rico.mobile.R.attr.fontProviderAuthority, br.com.rico.mobile.R.attr.fontProviderCerts, br.com.rico.mobile.R.attr.fontProviderFetchStrategy, br.com.rico.mobile.R.attr.fontProviderFetchTimeout, br.com.rico.mobile.R.attr.fontProviderPackage, br.com.rico.mobile.R.attr.fontProviderQuery, br.com.rico.mobile.R.attr.fontProviderSystemFontFamily};
+        public static final int[] ColorUtils = {android.R.attr.font, android.R.attr.fontWeight, android.R.attr.fontStyle, android.R.attr.ttcIndex, android.R.attr.fontVariationSettings, br.com.rico.mobile.R.attr.font, br.com.rico.mobile.R.attr.fontStyle, br.com.rico.mobile.R.attr.fontVariationSettings, br.com.rico.mobile.R.attr.fontWeight, br.com.rico.mobile.R.attr.ttcIndex};
+        public static final int[] ToggleMessageCompanion = {android.R.attr.startColor, android.R.attr.endColor, android.R.attr.type, android.R.attr.centerX, android.R.attr.centerY, android.R.attr.gradientRadius, android.R.attr.tileMode, android.R.attr.centerColor, android.R.attr.startX, android.R.attr.startY, android.R.attr.endX, android.R.attr.endY};
+        public static final int[] WakelockPlusApi = {android.R.attr.color, android.R.attr.offset};
+
+        private styleable() {
+        }
+    }
+
+    public static final class attr {
+        public static final int IsEnabledMessage = 0x7f040296;
+
+        private attr() {
+        }
+    }
+
+    public static final class color {
+        private color() {
+        }
+    }
+
+    public static final class dimen {
+        public static final int IsEnabledMessage = 0x7f0700c4;
+
+        private dimen() {
+        }
+    }
+
+    public static final class drawable {
+        private drawable() {
+        }
+    }
+
+    public static final class id {
+        private id() {
+        }
+    }
+
+    public static final class integer {
+        private integer() {
+        }
+    }
+
+    public static final class layout {
+        private layout() {
+        }
+    }
+
+    public static final class string {
+        private string() {
+        }
+    }
+
+    public static final class style {
+        private style() {
+        }
+    }
+
+    private R() {
+    }
+}

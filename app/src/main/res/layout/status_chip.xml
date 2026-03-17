@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto"
+    background="@drawable/round_outline"
+    paddingTop="?attr/soma_border_width_thick"
+    paddingBottom="?attr/soma_border_width_thick"
+    layout_width="-2"
+    layout_height="-2"
+    paddingStart="?attr/soma_spacing_inline_xxs"
+    paddingEnd="?attr/soma_spacing_inline_xxs">
+    <androidx.appcompat.widget.AppCompatImageView
+        id="@+id/status_image"
+        layout_width="?attr/soma_spacing_stack_xxs"
+        layout_height="?attr/soma_spacing_stack_xxs"
+        src="@drawable/circle_status"
+        NOT_FOUND_0xb="0"
+        NOT_FOUND_0xe="0"
+        NOT_FOUND_0xf="0"/>
+    <com.xpinc.soma.typography.SomaTextView
+        textColor="?attr/textColorLightPrimary"
+        id="@+id/status_text"
+        layout_width="-2"
+        layout_height="-2"
+        layout_marginStart="?attr/soma_spacing_inline_xxs"
+        NOT_FOUND_0xb="0"
+        NOT_FOUND_0xc="0"
+        NOT_FOUND_0xd="@+id/status_image"
+        NOT_FOUND_0xf="0"
+        style="@style/Soma.Caption"/>
+</androidx.constraintlayout.widget.ConstraintLayout>

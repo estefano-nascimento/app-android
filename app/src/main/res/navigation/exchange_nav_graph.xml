@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<navigation xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto"
+    id="@+id/exchange_core_graph"
+    NOT_FOUND_0x5="@+id/exchange_home_fragment">
+    <fragment
+        label="ExchangeHomeFragment"
+        name="br.com.xpinc.stock.presentation.StockMarketFragment"
+        id="@+id/exchange_home_fragment">
+        <argument
+            name="tab_index"
+            defaultValue="0"
+            NOT_FOUND_0x4="integer"/>
+        <argument
+            name="index-marginloan"
+            defaultValue="0"
+            NOT_FOUND_0x4="integer"/>
+    </fragment>
+</navigation>

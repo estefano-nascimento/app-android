@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto"
+    gravity="0x10"
+    orientation="0"
+    layout_width="-1"
+    layout_height="-2">
+    <ImageView
+        id="@+id/ivBullet"
+        layout_width="-2"
+        layout_height="-2"
+        contentDescription="@null"
+        layout_marginEnd="?attr/soma_spacing_inset_sm"
+        NOT_FOUND_0xc="@drawable/shape_circle_transparent_8dp"/>
+    <com.xpinc.soma.typography.SomaTextView
+        id="@+id/tvSubtitleText"
+        layout_width="-1"
+        layout_height="-2"
+        maxLines="1"
+        NOT_FOUND_0x8="?attr/soma_font_size_xxxs"
+        NOT_FOUND_0x9="@dimen/soma_subtitle_text_size_min"
+        NOT_FOUND_0xa="@dimen/soma_subtitle_text_granularity"
+        NOT_FOUND_0xb="1"
+        style="@style/Soma.Description"/>
+</LinearLayout>

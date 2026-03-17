@@ -1,0 +1,16 @@
+syntax = "proto3";
+package rico.com.br.library.model;
+
+option java_package = "rico.com.br.library.model";
+
+message LimitEntity {
+    fixed32 ClientCode = 1;
+    double CurrentAccountBalance = 2;
+    double WarrantiesAvailable = 3;
+    double TotalPatrimony = 4;
+    double DirectionalHazard = 5;
+    double Hedge = 6;
+    double WarrantiesUsed = 7;
+    double Exposition = 8;
+    double CheckSpecial = 9;
+}

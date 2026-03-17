@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    orientation="1"
+    layout_width="-1"
+    layout_height="24dp">
+    <LinearLayout
+        gravity="0x51"
+        orientation="0"
+        id="@+id/parentView"
+        padding="@dimen/margin_8"
+        layout_width="-1"
+        layout_height="-1"
+        layout_centerVertical="true"
+        layout_alignParentStart="true"/>
+</LinearLayout>

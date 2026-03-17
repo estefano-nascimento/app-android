@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    layout_gravity="0x11"
+    id="@+id/defaultButtonContainer"
+    layout_width="-2"
+    layout_height="-2">
+    <Button
+        layout_gravity="0x11"
+        id="@+id/defaultButton"
+        layout_width="-2"
+        layout_height="-2"
+        style="@style/Lgpd.Button.Primary"/>
+    <ProgressBar
+        layout_gravity="0x11"
+        id="@+id/defaultButtonLoading"
+        layout_width="-2"
+        layout_height="-2"
+        indeterminate="true"/>
+</FrameLayout>

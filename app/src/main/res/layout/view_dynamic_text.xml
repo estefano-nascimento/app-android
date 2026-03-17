@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    orientation="1"
+    layout_width="-1"
+    layout_height="-2">
+    <br.com.xp.dynamic.component.XPDynamicTextView
+        id="@+id/xtTextView"
+        layout_width="-1"
+        layout_height="-1"
+        layout_marginTop="@dimen/margin_16"
+        layout_marginBottom="@dimen/margin_16"
+        paddingStart="@dimen/margin_24"
+        paddingEnd="@dimen/margin_24"
+        style="@style/XPTextAppearance.H4"/>
+</LinearLayout>

@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<animated-vector xmlns:android="http://schemas.android.com/apk/res/android" drawable="@drawable/tp_issuer_progress">
+    <target
+        name="green_path"
+        animation="@animator/tp_progress_animation"/>
+</animated-vector>

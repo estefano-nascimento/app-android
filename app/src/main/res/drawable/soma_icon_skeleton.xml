@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<shape xmlns:android="http://schemas.android.com/apk/res/android" shape="1">
+    <stroke
+        width="?attr/soma_border_width_thin"
+        color="?attr/soma_color_neutral_dark_1"/>
+</shape>

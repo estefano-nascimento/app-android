@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto"
+    tag="layout/item_preference_center_channel_0"
+    layout_width="-1"
+    layout_height="-2">
+    <androidx.constraintlayout.widget.ConstraintLayout
+        layout_width="-1"
+        layout_height="-2"
+        layout_marginTop="?attr/soma_spacing_inline_xs"
+        layout_marginBottom="?attr/soma_spacing_inline_xs"
+        layout_marginStart="?attr/soma_spacing_inline_xs"
+        layout_marginEnd="?attr/soma_spacing_inline_xs">
+        <com.xpinc.soma.typography.SomaTextView
+            id="@+id/titleTextView"
+            layout_width="-2"
+            layout_height="-2"
+            NOT_FOUND_0x9="0"
+            NOT_FOUND_0xa="0"
+            NOT_FOUND_0xc="0"
+            style="@style/Soma.Paragraph"/>
+        <com.xpinc.soma.toggles.SomaCheckBox
+            id="@+id/channelCheckBox"
+            layout_width="-2"
+            layout_height="-2"
+            checked="false"
+            NOT_FOUND_0x9="0"
+            NOT_FOUND_0xb="0"
+            NOT_FOUND_0xc="0"
+            style="@style/Soma.CheckBox"/>
+    </androidx.constraintlayout.widget.ConstraintLayout>
+</FrameLayout>

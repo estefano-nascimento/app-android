@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto"
+    orientation="0"
+    background="?attr/soma_color_neutral_light_1"
+    layout_width="-1"
+    layout_height="-2">
+    <com.xpinc.soma.typography.SomaTextView
+        textColor="?attr/soma_color_neutral_dark_1"
+        id="@+id/redemption_deflector_info_label"
+        paddingTop="@dimen/redemption_deflector_block_vertical_margin"
+        paddingBottom="@dimen/redemption_deflector_block_vertical_margin"
+        layout_width="-2"
+        layout_height="-2"
+        layout_marginStart="?attr/soma_spacing_stack_xs"
+        paddingVertical="@dimen/redemption_deflector_block_vertical_margin"
+        NOT_FOUND_0xb="0"
+        NOT_FOUND_0xd="0"
+        NOT_FOUND_0xe="0"
+        style="@style/Soma.Description"/>
+    <com.xpinc.soma.typography.SomaTextView
+        textColor="?attr/soma_color_neutral_dark_pure"
+        id="@+id/redemption_deflector_info_value"
+        paddingTop="@dimen/redemption_deflector_block_vertical_margin"
+        paddingBottom="@dimen/redemption_deflector_block_vertical_margin"
+        layout_width="-2"
+        layout_height="-2"
+        layout_marginEnd="?attr/soma_spacing_stack_xs"
+        paddingVertical="@dimen/redemption_deflector_block_vertical_margin"
+        NOT_FOUND_0xb="0"
+        NOT_FOUND_0xc="0"
+        NOT_FOUND_0xe="0"
+        style="@style/Soma.Description"/>
+</androidx.constraintlayout.widget.ConstraintLayout>

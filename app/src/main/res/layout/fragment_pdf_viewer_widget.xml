@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ViewFlipper xmlns:android="http://schemas.android.com/apk/res/android"
+    id="@+id/viewFlipper"
+    background="?attr/soma_color_neutral_light_pure"
+    layout_width="-1"
+    layout_height="-1">
+    <include
+        id="@+id/loading"
+        layout_width="-1"
+        layout_height="-1"
+        layout_marginTop="?attr/soma_spacing_inline_xxl"
+        layout="@layout/pdf_viewer_skeleton"/>
+    <include
+        id="@+id/success"
+        layout="@layout/pdf_viewer_data"/>
+    <include
+        id="@+id/error"
+        layout="@layout/pdf_viewer_error"/>
+</ViewFlipper>

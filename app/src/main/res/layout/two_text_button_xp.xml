@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto"
+    background="?attr/selectableItemBackground"
+    focusable="true"
+    clickable="true"
+    longClickable="true"
+    layout_width="-1"
+    layout_height="-2">
+    <androidx.constraintlayout.widget.ConstraintLayout
+        id="@+id/viewGroup"
+        layout_width="-1"
+        layout_height="-1">
+        <TextView
+            textStyle="0x1"
+            id="@+id/textTop"
+            layout_width="-2"
+            layout_height="-2"
+            layout_marginTop="@dimen/margin_16"
+            layout_marginBottom="@dimen/margin_4"
+            NOT_FOUND_0xb="@+id/textBottom"
+            NOT_FOUND_0xc="0"
+            NOT_FOUND_0xd="0"
+            NOT_FOUND_0xf="0"/>
+        <TextView
+            textStyle="0x1"
+            id="@+id/textBottom"
+            layout_width="-2"
+            layout_height="-2"
+            layout_marginTop="@dimen/margin_4"
+            layout_marginBottom="@dimen/margin_16"
+            NOT_FOUND_0xa="0"
+            NOT_FOUND_0xc="0"
+            NOT_FOUND_0xd="0"
+            NOT_FOUND_0xe="@+id/textTop"/>
+    </androidx.constraintlayout.widget.ConstraintLayout>
+</FrameLayout>

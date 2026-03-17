@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<layer-list xmlns:android="http://schemas.android.com/apk/res/android">
+    <item id="@+id/gradientDrawable">
+        <shape shape="0">
+            <stroke
+                width="1dp"
+                color="@color/facetec_full_black"/>
+            <corners
+                topLeftRadius="3dp"
+                topRightRadius="3dp"
+                bottomLeftRadius="3dp"
+                bottomRightRadius="3dp"/>
+            <solid color="@color/facetec_transparent"/>
+        </shape>
+    </item>
+</layer-list>

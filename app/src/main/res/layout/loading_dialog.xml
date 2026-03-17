@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    layout_width="-1"
+    layout_height="-1">
+    <ProgressBar
+        layout_width="140dp"
+        layout_height="140dp"
+        layout_centerInParent="true"/>
+</RelativeLayout>

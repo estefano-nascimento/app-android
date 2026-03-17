@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto"
+    gravity="0x11"
+    orientation="1"
+    id="@+id/containerNewError"
+    tag="layout/container_new_error_0"
+    layout_width="-1"
+    layout_height="-1"
+    paddingStart="@dimen/paddingStartAndEnd"
+    paddingEnd="@dimen/paddingStartAndEnd">
+    <ImageView
+        layout_width="@dimen/progress_small_size"
+        layout_height="@dimen/progress_small_size"
+        layout_marginTop="@dimen/imageViewMarginTop"
+        contentDescription="@string/refresh_image_content_description"
+        NOT_FOUND_0xb="@drawable/ic_md_refresh_cw"
+        NOT_FOUND_0xc="?attr/colorAccent"/>
+    <TextView
+        textColor="?android:attr/textColorSecondary"
+        gravity="0x11"
+        id="@+id/textViewContainerNewErrorMessage"
+        layout_width="-1"
+        layout_height="-2"/>
+</LinearLayout>

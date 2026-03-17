@@ -1,0 +1,285 @@
+<?xml version="1.0" encoding="utf-8"?>
+<MotionScene xmlns:android="http://schemas.android.com/apk/res/android" xmlns:motion="http://schemas.android.com/apk/res-auto">
+    <ConstraintSet android:id="@+id/theInvestorsDigitalAccountStart">
+        <Constraint android:id="@+id/imageViewDollarSign">
+            <Layout
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="16dp"
+                motion:layout_constraintBottom_toTopOf="@+id/textViewHeading"
+                motion:layout_constraintEnd_toEndOf="parent"
+                motion:layout_constraintStart_toStartOf="parent"/>
+            <PropertySet android:alpha="0"/>
+        </Constraint>
+        <Constraint android:id="@+id/imageViewPieChartIcon">
+            <Layout
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginStart="32dp"
+                motion:layout_constraintEnd_toStartOf="parent"
+                motion:layout_constraintTop_toTopOf="@+id/imageViewDollarSign"/>
+            <PropertySet android:alpha="0"/>
+            <Transform android:translationY="-16dp"/>
+        </Constraint>
+        <Constraint android:id="@+id/imageViewSummaryIcon">
+            <Layout
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                motion:layout_constraintEnd_toStartOf="parent"
+                motion:layout_constraintTop_toTopOf="@+id/imageViewDollarSign"/>
+            <PropertySet android:alpha="1"/>
+            <Transform android:translationX="-24dp"/>
+        </Constraint>
+        <Constraint android:id="@+id/imageViewChangeIcon">
+            <Layout
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="32dp"
+                motion:layout_constraintEnd_toStartOf="parent"
+                motion:layout_constraintTop_toBottomOf="@+id/imageViewPieChartIcon"/>
+            <PropertySet android:alpha="0"/>
+            <Transform android:translationX="-12dp"/>
+        </Constraint>
+        <Constraint android:id="@+id/imageViewTransactionIcon">
+            <Layout
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginStart="16dp"
+                motion:layout_constraintEnd_toStartOf="parent"
+                motion:layout_constraintTop_toBottomOf="@+id/imageViewTransferIcon"/>
+            <PropertySet android:alpha="0"/>
+            <Transform android:translationY="-16dp"/>
+        </Constraint>
+        <Constraint android:id="@+id/imageViewTransferIcon">
+            <Layout
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="32dp"
+                android:layout_marginEnd="24dp"
+                motion:layout_constraintEnd_toStartOf="parent"
+                motion:layout_constraintTop_toBottomOf="@+id/imageViewChangeIcon"/>
+            <PropertySet android:alpha="0"/>
+        </Constraint>
+        <Constraint android:id="@+id/imageViewReceiptIcon">
+            <Layout
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                motion:layout_constraintBottom_toBottomOf="@+id/imageViewDollarSign"
+                motion:layout_constraintStart_toEndOf="parent"/>
+            <PropertySet android:alpha="0"/>
+            <Transform android:translationX="24dp"/>
+        </Constraint>
+        <Constraint android:id="@+id/imageViewScheduleIcon">
+            <Layout
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginStart="8dp"
+                motion:layout_constraintBottom_toBottomOf="@+id/imageViewDollarSign"
+                motion:layout_constraintStart_toEndOf="parent"/>
+            <PropertySet android:alpha="0"/>
+        </Constraint>
+        <Constraint android:id="@+id/imageViewPayIcon">
+            <Layout
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="24dp"
+                android:layout_marginEnd="24dp"
+                motion:layout_constraintBottom_toTopOf="@+id/imageViewDollarSign"
+                motion:layout_constraintStart_toEndOf="parent"/>
+            <PropertySet android:alpha="0"/>
+        </Constraint>
+        <Constraint android:id="@+id/imageViewProfileIcon">
+            <Layout
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginBottom="32dp"
+                motion:layout_constraintBottom_toTopOf="@+id/imageViewPhoneIcon"
+                motion:layout_constraintStart_toEndOf="parent"/>
+            <PropertySet android:alpha="0"/>
+        </Constraint>
+        <Constraint android:id="@+id/imageViewPhoneIcon">
+            <Layout
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginBottom="12dp"
+                android:layout_marginStart="4dp"
+                motion:layout_constraintBottom_toTopOf="@+id/imageViewReceiptIcon"
+                motion:layout_constraintStart_toEndOf="parent"/>
+            <PropertySet android:alpha="0"/>
+        </Constraint>
+        <Constraint android:id="@+id/imageViewChevronDown">
+            <Layout
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginBottom="24dp"
+                motion:layout_constraintEnd_toEndOf="parent"
+                motion:layout_constraintStart_toStartOf="parent"
+                motion:layout_constraintTop_toBottomOf="@+id/textViewParagraph"/>
+            <PropertySet android:alpha="0"/>
+        </Constraint>
+        <Constraint android:id="@+id/textViewHeading">
+            <Layout
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_marginStart="16dp"
+                android:layout_marginEnd="16dp"
+                motion:layout_constraintEnd_toEndOf="parent"
+                motion:layout_constraintStart_toStartOf="parent"
+                motion:layout_constraintTop_toBottomOf="parent"/>
+            <PropertySet android:alpha="0"/>
+        </Constraint>
+        <Constraint android:id="@+id/textViewParagraph">
+            <Layout
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_marginStart="16dp"
+                android:layout_marginEnd="16dp"
+                motion:layout_constraintEnd_toEndOf="parent"
+                motion:layout_constraintStart_toStartOf="parent"
+                motion:layout_constraintTop_toBottomOf="@+id/textViewHeading"/>
+            <PropertySet android:alpha="0"/>
+        </Constraint>
+    </ConstraintSet>
+    <ConstraintSet android:id="@+id/theInvestorsDigitalAccountMid">
+        <Constraint android:id="@+id/imageViewDollarSign">
+            <Layout
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="16dp"
+                motion:layout_constraintBottom_toTopOf="@+id/textViewHeading"
+                motion:layout_constraintEnd_toEndOf="parent"
+                motion:layout_constraintStart_toStartOf="parent"
+                motion:layout_constraintTop_toTopOf="parent"/>
+            <PropertySet android:alpha="1"/>
+        </Constraint>
+        <Constraint android:id="@+id/imageViewChangeIcon">
+            <Layout
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="32dp"
+                motion:layout_constraintStart_toStartOf="@+id/imageViewDollarSign"
+                motion:layout_constraintTop_toBottomOf="@+id/imageViewPieChartIcon"/>
+            <PropertySet android:alpha="1"/>
+            <Transform android:translationX="-12dp"/>
+        </Constraint>
+        <Constraint android:id="@+id/imageViewPieChartIcon">
+            <Layout
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginStart="32dp"
+                motion:layout_constraintStart_toStartOf="@+id/imageViewDollarSign"
+                motion:layout_constraintTop_toTopOf="@+id/imageViewDollarSign"/>
+            <Transform android:translationY="-16dp"/>
+            <PropertySet android:alpha="1"/>
+        </Constraint>
+        <Constraint android:id="@+id/imageViewTransactionIcon">
+            <Layout
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginStart="16dp"
+                motion:layout_constraintStart_toStartOf="parent"
+                motion:layout_constraintTop_toBottomOf="@+id/imageViewTransferIcon"/>
+            <PropertySet android:alpha="1"/>
+            <Transform android:translationY="-16dp"/>
+        </Constraint>
+        <Constraint android:id="@+id/imageViewTransferIcon">
+            <Layout
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                motion:layout_constraintStart_toStartOf="@+id/imageViewDollarSign"
+                motion:layout_constraintTop_toBottomOf="@+id/imageViewChangeIcon"/>
+            <PropertySet android:alpha="1"/>
+        </Constraint>
+        <Constraint android:id="@+id/imageViewSummaryIcon">
+            <Layout
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                motion:layout_constraintStart_toStartOf="parent"
+                motion:layout_constraintTop_toTopOf="@+id/imageViewDollarSign"/>
+            <PropertySet android:alpha="1"/>
+            <Transform android:translationX="-24dp"/>
+        </Constraint>
+        <Constraint android:id="@+id/imageViewReceiptIcon">
+            <Layout
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                motion:layout_constraintBottom_toBottomOf="@+id/imageViewDollarSign"
+                motion:layout_constraintEnd_toEndOf="parent"/>
+            <PropertySet android:alpha="1"/>
+            <Transform android:translationX="24dp"/>
+        </Constraint>
+        <Constraint android:id="@+id/imageViewScheduleIcon">
+            <Layout
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                motion:layout_constraintBottom_toBottomOf="@+id/imageViewDollarSign"
+                motion:layout_constraintEnd_toEndOf="@+id/imageViewDollarSign"/>
+            <PropertySet android:alpha="1"/>
+        </Constraint>
+        <Constraint android:id="@+id/imageViewPayIcon">
+            <Layout
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                motion:layout_constraintBottom_toTopOf="@+id/imageViewDollarSign"
+                motion:layout_constraintEnd_toEndOf="@+id/imageViewDollarSign"/>
+            <PropertySet android:alpha="1"/>
+        </Constraint>
+        <Constraint android:id="@+id/imageViewProfileIcon">
+            <Layout
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginBottom="32dp"
+                motion:layout_constraintBottom_toTopOf="@+id/imageViewPhoneIcon"
+                motion:layout_constraintStart_toEndOf="@+id/imageViewPhoneIcon"/>
+            <PropertySet android:alpha="1"/>
+        </Constraint>
+        <Constraint android:id="@+id/imageViewPhoneIcon">
+            <Layout
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginBottom="12dp"
+                android:layout_marginStart="4dp"
+                motion:layout_constraintBottom_toTopOf="@+id/imageViewReceiptIcon"
+                motion:layout_constraintStart_toEndOf="@+id/imageViewDollarSign"/>
+            <PropertySet android:alpha="1"/>
+        </Constraint>
+        <Constraint android:id="@+id/imageViewChevronDown">
+            <Layout
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginBottom="16dp"
+                motion:layout_constraintBottom_toBottomOf="parent"
+                motion:layout_constraintEnd_toEndOf="parent"
+                motion:layout_constraintStart_toStartOf="parent"/>
+            <PropertySet android:alpha="1"/>
+        </Constraint>
+        <Constraint android:id="@+id/textViewHeading">
+            <Layout
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_marginBottom="0x7f070502"
+                android:layout_marginStart="16dp"
+                android:layout_marginEnd="16dp"
+                motion:layout_constraintBottom_toTopOf="@+id/textViewParagraph"
+                motion:layout_constraintEnd_toEndOf="parent"
+                motion:layout_constraintStart_toStartOf="parent"/>
+            <PropertySet android:alpha="1"/>
+        </Constraint>
+        <Constraint android:id="@+id/textViewParagraph">
+            <Layout
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="0x7f070502"
+                android:layout_marginBottom="0x7f070504"
+                android:layout_marginStart="16dp"
+                android:layout_marginEnd="16dp"
+                motion:layout_constraintBottom_toTopOf="@+id/imageViewChevronDown"
+                motion:layout_constraintEnd_toEndOf="parent"
+                motion:layout_constraintStart_toStartOf="parent"/>
+            <PropertySet android:alpha="1"/>
+        </Constraint>
+    </ConstraintSet>
+    <Transition
+        motion:constraintSetEnd="@+id/theInvestorsDigitalAccountMid"
+        motion:constraintSetStart="@+id/theInvestorsDigitalAccountStart"/>
+</MotionScene>

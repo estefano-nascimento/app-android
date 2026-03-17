@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto"
+    tag="layout/fragment_watchlists_bottom_sheet_list_button_0"
+    layout_width="-1"
+    layout_height="-2">
+    <br.com.xpinc.stock.widget.xpviewcomponents.XPUnderButtonStock
+        layout_gravity="0x1"
+        id="@+id/underButtonCreate"
+        layout_width="-2"
+        layout_height="-2"
+        layout_marginTop="?attr/soma_spacing_inline_xs"
+        layout_marginBottom="?attr/soma_spacing_inline_xs"
+        NOT_FOUND_0x7="@string/fragment_watchlists_bottom_sheet_list_button_text"
+        NOT_FOUND_0x8="?android:attr/textColorPrimary"/>
+</FrameLayout>

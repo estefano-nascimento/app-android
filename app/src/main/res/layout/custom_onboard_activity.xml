@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto"
+    layout_width="-1"
+    layout_height="-1">
+    <Button
+        textColor="?attr/colorAccent"
+        id="@+id/buttonSeeLater"
+        layout_width="-2"
+        layout_height="-2"
+        text="Ver depois"
+        NOT_FOUND_0xa="0"
+        NOT_FOUND_0xd="0"
+        style="@style/Base.Widget.AppCompat.Button.Borderless"/>
+    <FrameLayout
+        id="@+id/content"
+        layout_width="-1"
+        layout_height="0dp"
+        layout_marginBottom="@dimen/margin_32"
+        NOT_FOUND_0x9="@+id/XPViewPagerIndicator"
+        NOT_FOUND_0xa="0"
+        NOT_FOUND_0xb="0"
+        NOT_FOUND_0xc="@+id/buttonSeeLater"/>
+    <br.com.xp.components.XPViewPagerIndicator
+        id="@+id/XPViewPagerIndicator"
+        layout_width="-1"
+        layout_height="@dimen/margin_8"
+        layout_marginBottom="@dimen/margin_24"
+        NOT_FOUND_0x6="?attr/colorAccent"
+        NOT_FOUND_0x7="@color/deprecated_gray_11"
+        NOT_FOUND_0x8="0"
+        NOT_FOUND_0xa="0"
+        NOT_FOUND_0xb="0"
+        NOT_FOUND_0xe="1"/>
+</androidx.constraintlayout.widget.ConstraintLayout>

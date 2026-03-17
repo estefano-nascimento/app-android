@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    layout_width="-1"
+    layout_height="-1">
+    <RelativeLayout
+        id="@+id/input_quantity_top_container"
+        layout_width="-1"
+        layout_height="50dp">
+        <View
+            id="@+id/input_quantity_title"
+            background="?attr/soma_color_neutral_dark_1"
+            layout_width="100dp"
+            layout_height="25dp"/>
+        <View
+            background="?attr/soma_color_neutral_dark_1"
+            layout_width="100dp"
+            layout_height="25dp"
+            layout_marginEnd="0dp"
+            layout_alignParentEnd="true"/>
+    </RelativeLayout>
+    <RelativeLayout
+        layout_width="-1"
+        layout_height="25dp"
+        layout_below="@+id/input_quantity_top_container">
+        <View
+            background="?attr/soma_color_neutral_dark_1"
+            layout_width="-1"
+            layout_height="-1"
+            layout_marginLeft="100dp"/>
+    </RelativeLayout>
+</RelativeLayout>

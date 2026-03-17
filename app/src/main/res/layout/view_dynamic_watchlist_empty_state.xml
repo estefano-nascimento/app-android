@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    orientation="1"
+    tag="layout/view_dynamic_watchlist_empty_state_0"
+    layout_width="-1"
+    layout_height="-2">
+    <com.xpinc.soma.typography.SomaTextView
+        textColor="?attr/textColorLightSecondary"
+        gravity="0x11"
+        tag="binding_1"
+        layout_width="-1"
+        layout_height="-2"
+        layout_marginTop="150dp"
+        style="@style/Soma.Description"/>
+</LinearLayout>

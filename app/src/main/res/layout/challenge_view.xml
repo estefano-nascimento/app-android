@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    id="@+id/challengeContainer"
+    background="@android:color/transparent"
+    visibility="2"
+    layout_width="-1"
+    layout_height="-2"
+    layout_alignParentTop="true"
+    keepScreenOn="true">
+    <ImageView
+        id="@+id/iconView"
+        layout_width="35dp"
+        layout_height="35dp"
+        layout_marginTop="16dp"
+        layout_centerHorizontal="true"/>
+    <ImageView
+        id="@+id/messageView"
+        layout_width="-1"
+        layout_height="18dp"
+        layout_marginTop="8dp"
+        scaleType="fitStart"
+        adjustViewBounds="true"
+        layout_below="@+id/iconView"
+        layout_centerHorizontal="true"
+        layout_marginStart="8dp"
+        layout_marginEnd="8dp"/>
+</RelativeLayout>

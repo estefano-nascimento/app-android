@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto"
+    background="@drawable/st_footer_gradient"
+    layout_width="-1"
+    layout_height="-2">
+    <ImageView
+        id="@+id/st_play_pause"
+        layout_width="36dp"
+        layout_height="36dp"
+        layout_marginTop="2dp"
+        layout_marginBottom="2dp"
+        adjustViewBounds="true"
+        layout_alignParentTop="true"
+        layout_marginStart="8dp"
+        layout_alignParentStart="true"
+        NOT_FOUND_0x1a="@drawable/st_video_play_pause_selector"/>
+    <SeekBar
+        id="@+id/st_seek_bar"
+        layout_width="-1"
+        layout_height="-2"
+        max="100"
+        progressDrawable="@drawable/st_video_seek_bar"
+        thumb="@drawable/st_video_seek_bar_thumb"
+        layout_alignTop="@+id/st_play_pause"
+        layout_alignBottom="@+id/st_play_pause"
+        layout_toStartOf="@+id/st_seek_bar_time"
+        layout_toEndOf="@+id/st_play_pause"/>
+    <TextView
+        textSize="14dp"
+        textStyle="0x1"
+        textColor="@android:color/white"
+        gravity="0x11"
+        id="@+id/st_seek_bar_time"
+        layout_width="-2"
+        layout_height="-2"
+        text="@string/st_default_long_video_time_text"
+        lines="1"
+        layout_alignTop="@+id/st_play_pause"
+        layout_alignBottom="@+id/st_play_pause"
+        textAlignment="4"
+        layout_marginEnd="8dp"
+        layout_alignParentEnd="true"/>
+</RelativeLayout>

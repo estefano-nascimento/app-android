@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<inset xmlns:android="http://schemas.android.com/apk/res/android"
+    drawable="@drawable/item_divider_dark_grey"
+    insetLeft="@dimen/text_h3"
+    insetRight="@dimen/text_h3"/>

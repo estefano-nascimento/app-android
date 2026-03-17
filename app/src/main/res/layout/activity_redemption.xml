@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    orientation="1"
+    background="@color/white_xp"
+    layout_width="-1"
+    layout_height="-1">
+    <FrameLayout
+        id="@+id/frameLayout"
+        layout_width="-1"
+        layout_height="-1"
+        layout_marginTop="56dp"/>
+    <include
+        id="@+id/includeToolbar"
+        layout="@layout/toolbar_expandable"/>
+</RelativeLayout>

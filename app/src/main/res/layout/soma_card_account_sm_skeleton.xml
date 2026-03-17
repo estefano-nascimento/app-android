@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8"?>
+<merge xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <androidx.constraintlayout.widget.ConstraintLayout
+        id="@+id/soma_card_skeleton_container"
+        layout_width="-1"
+        layout_height="@dimen/soma_card_sm_account_skeleton_container_height">
+        <View
+            background="@drawable/soma_skeleton_text"
+            layout_width="@dimen/soma_card_sm_account_skeleton_title_width"
+            layout_height="?attr/soma_font_size_xxxs"
+            layout_marginLeft="?attr/soma_spacing_stack_xxs"
+            NOT_FOUND_0x6="0"
+            NOT_FOUND_0x8="0"
+            NOT_FOUND_0x9="0"/>
+        <View
+            background="@drawable/soma_skeleton_text"
+            paddingLeft="?attr/soma_spacing_stack_xxs"
+            layout_width="@dimen/soma_card_sm_account_skeleton_value_width"
+            layout_height="?attr/soma_font_size_xxxs"
+            NOT_FOUND_0x6="0"
+            NOT_FOUND_0x7="0"
+            NOT_FOUND_0x9="0"/>
+    </androidx.constraintlayout.widget.ConstraintLayout>
+</merge>

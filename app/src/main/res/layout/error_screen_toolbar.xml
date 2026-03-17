@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto"
+    background="?attr/soma_color_neutral_dark_pure"
+    padding="?attr/soma_spacing_inset_lg"
+    layout_width="-1"
+    layout_height="-2">
+    <ImageView
+        id="@+id/closeBtn"
+        focusable="true"
+        clickable="true"
+        layout_width="?attr/soma_spacing_inline_sm"
+        layout_height="?attr/soma_spacing_inline_sm"
+        layout_marginBottom="?attr/soma_spacing_stack_md"
+        src="@drawable/ic_md_close"
+        NOT_FOUND_0xd="?attr/soma_color_neutral_light_pure"/>
+    <com.xpinc.soma.typography.SomaTextView
+        textColor="?attr/soma_color_neutral_light_pure"
+        ellipsize="3"
+        id="@+id/toolbarTitle"
+        layout_width="-1"
+        layout_height="-2"
+        NOT_FOUND_0xc="@+id/closeBtn"
+        style="@style/Soma.Heading.4"/>
+    <ImageView
+        id="@+id/rightIcon"
+        focusable="true"
+        visibility="2"
+        clickable="true"
+        layout_width="?attr/soma_spacing_inline_sm"
+        layout_height="?attr/soma_spacing_inline_sm"
+        layout_marginBottom="?attr/soma_spacing_stack_md"
+        src="@drawable/ic_md_message_square"
+        NOT_FOUND_0xd="?attr/soma_color_neutral_light_pure"/>
+</androidx.constraintlayout.widget.ConstraintLayout>

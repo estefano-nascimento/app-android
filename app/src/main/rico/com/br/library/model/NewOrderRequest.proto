@@ -1,0 +1,35 @@
+syntax = "proto3";
+package rico.com.br.library.model;
+
+option java_package = "rico.com.br.library.model";
+
+message NewOrderRequest {
+    int32 ClientCode = 1;
+    int32 VerifyingDigit = 2;
+    fixed32 Side = 3;
+    string Stock = 4;
+    double Quantity = 5;
+    double EntryLimitPrice = 6;
+    fixed32 TimeInForce = 7;
+    fixed64 ValidityDate = 8;
+    fixed32 Module = 13;
+    double EntryTriggerPrice = 14;
+    double ReductionLimitPrice = 15;
+    double ReductionTriggerPrice = 16;
+    double ObjectiveLimitPrice = 17;
+    double ObjectiveTriggerPrice = 18;
+    double StopLimitPrice = 19;
+    double StopTriggerPrice = 20;
+    fixed32 TypeStop = 21;
+    fixed32 OrderTicket = 22;
+    fixed32 ExecutionType = 24;
+    double ReductionQuantity = 25;
+    fixed64 ConfirmationTimeout = 26;
+    string ComponentId = 27;
+    fixed32 Suitability = 28;
+    bool AdvisorForClient = 29;
+    fixed64 ValidityDateUnix = 30;
+    string Signature = 31;
+    bool SkipCheckAuthorizerSuitability = 32;
+    bool CustomByPassIntention = 34;
+}

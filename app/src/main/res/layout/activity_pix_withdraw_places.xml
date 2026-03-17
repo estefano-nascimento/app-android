@@ -1,0 +1,46 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto"
+    orientation="1"
+    tag="layout/activity_pix_withdraw_places_0"
+    background="?attr/somaBackgroundColor"
+    layout_width="-1"
+    layout_height="-1">
+    <com.xpinc.soma.toolbar.SomaToolbar
+        id="@+id/somaToolbar"
+        layout_width="-1"
+        layout_height="-2"
+        style="@style/Soma.Toolbar"/>
+    <ViewFlipper
+        tag="binding_1"
+        layout_width="-1"
+        layout_height="-1">
+        <androidx.recyclerview.widget.RecyclerView
+            orientation="1"
+            id="@+id/recyclerView"
+            paddingLeft="?attr/soma_spacing_inline_xs"
+            paddingRight="?attr/soma_spacing_inline_xs"
+            paddingBottom="?attr/soma_spacing_inline_xxs"
+            clipChildren="false"
+            clipToPadding="false"
+            layout_width="-1"
+            layout_height="-1"
+            overScrollMode="2"
+            paddingHorizontal="?attr/soma_spacing_inline_xs"
+            NOT_FOUND_0x13="androidx.recyclerview.widget.LinearLayoutManager"/>
+        <include
+            paddingBottom="?attr/soma_spacing_inline_xs"
+            layout_width="-1"
+            layout_height="-1"
+            layout_marginLeft="?attr/soma_spacing_inline_xxs"
+            layout_marginRight="?attr/soma_spacing_inline_xxs"
+            layout_marginHorizontal="?attr/soma_spacing_inline_xxs"
+            layout="@layout/activity_pix_withdraw_places_skeleton"/>
+        <br.com.xpinc.mobile.soma.error.SomaXpErrorView
+            tag="binding_2"
+            layout_width="-1"
+            layout_height="-1"
+            layout_marginTop="?attr/soma_spacing_inline_md"
+            NOT_FOUND_0x11="@string/default_error"
+            NOT_FOUND_0x12="@string/default_error_title"/>
+    </ViewFlipper>
+</LinearLayout>

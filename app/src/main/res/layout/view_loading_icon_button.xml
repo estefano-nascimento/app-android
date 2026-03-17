@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto"
+    tag="layout/view_loading_icon_button_0"
+    layout_width="-2"
+    layout_height="-2">
+    <com.xpinc.soma.buttons.SomaIconButton
+        id="@+id/soma_icon_button"
+        background="@android:color/transparent"
+        visibility="0"
+        layout_width="-2"
+        layout_height="-2"
+        NOT_FOUND_0x6="@drawable/ic_md_download"
+        NOT_FOUND_0x7="0x3"
+        NOT_FOUND_0x8="?attr/soma_color_brand_pure"
+        NOT_FOUND_0xb="0"
+        NOT_FOUND_0xc="0"/>
+    <com.xpinc.soma.progress.SomaProgressView
+        id="@+id/soma_progress"
+        visibility="2"
+        layout_width="-2"
+        layout_height="-2"
+        NOT_FOUND_0x9="0"
+        NOT_FOUND_0xa="0"
+        NOT_FOUND_0xb="0"
+        NOT_FOUND_0xc="0"
+        style="@style/Soma.ProgressView.MD"/>
+</androidx.constraintlayout.widget.ConstraintLayout>

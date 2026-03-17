@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    orientation="1"
+    background="?attr/soma_color_neutral_light_pure"
+    layout_width="-1"
+    layout_height="-1">
+    <ViewFlipper
+        id="@+id/viewFlipper"
+        layout_width="-1"
+        layout_height="-1">
+        <include
+            id="@+id/skeletonContainer"
+            layout="@layout/fragment_treasury_checkout_skeleton"/>
+        <include
+            id="@+id/contentContainer"
+            layout="@layout/fragment_treasury_checkout_content"/>
+        <br.com.xpinc.acquisition.base.error.presentation.AcquisitionErrorView
+            id="@+id/errorView"
+            layout_width="-1"
+            layout_height="-1"/>
+    </ViewFlipper>
+</androidx.constraintlayout.widget.ConstraintLayout>

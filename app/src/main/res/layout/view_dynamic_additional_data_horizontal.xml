@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    orientation="0"
+    layout_width="-1"
+    layout_height="-2">
+    <TextView
+        textColor="@color/deprecated_gray_5"
+        ellipsize="3"
+        id="@+id/tv_key"
+        layout_width="0dp"
+        layout_height="-2"
+        layout_marginTop="@dimen/margin_16"
+        text="@{vo.label}"
+        layout_weight="1"
+        textAlignment="2"
+        style="@style/XPTextAppearance.H5"/>
+    <TextView
+        textSize="@dimen/text_h4"
+        textColor="@color/black_xp"
+        ellipsize="3"
+        gravity="0x800005"
+        id="@+id/tv_value"
+        layout_width="0dp"
+        layout_height="-2"
+        layout_marginTop="@dimen/margin_16"
+        text="@{vo.value}"
+        layout_weight="1"
+        style="@style/XPTextAppearance.H4"/>
+</LinearLayout>

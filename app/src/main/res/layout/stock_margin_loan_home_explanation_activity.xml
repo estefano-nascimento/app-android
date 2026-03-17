@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto"
+    orientation="1"
+    background="?attr/somaBackgroundColor"
+    layout_width="-1"
+    layout_height="-1">
+    <com.xpinc.soma.toolbar.SomaToolbar
+        id="@+id/toolbar"
+        NOT_FOUND_0xb="@drawable/ic_sm_close"
+        style="@style/Soma.Toolbar"/>
+    <com.xpinc.soma.typography.SomaTextView
+        id="@+id/explanation_title"
+        layout_width="-1"
+        layout_height="-2"
+        layout_marginLeft="?attr/soma_spacing_stack_xs"
+        layout_marginTop="?attr/soma_spacing_stack_sm"
+        layout_marginRight="?attr/soma_spacing_stack_xs"
+        layout_marginHorizontal="?attr/soma_spacing_stack_xs"
+        style="@style/Soma.Heading.3"/>
+    <ScrollView
+        layout_width="-1"
+        layout_height="0dp"
+        layout_marginLeft="?attr/soma_spacing_stack_xs"
+        layout_marginTop="?attr/soma_spacing_stack_sm"
+        layout_marginRight="?attr/soma_spacing_stack_xs"
+        layout_weight="1"
+        layout_marginHorizontal="?attr/soma_spacing_stack_xs">
+        <com.xpinc.soma.typography.SomaTextView
+            id="@+id/explanation"
+            layout_width="-1"
+            layout_height="-2"
+            style="@style/Soma.Paragraph"/>
+    </ScrollView>
+    <com.xpinc.soma.buttons.SomaButton
+        id="@+id/confirm_button"
+        layout_width="-1"
+        text="@string/stock_margin_loan_home_explanation_button_text"
+        style="@style/Soma.Button.Primary.Blocked"/>
+</LinearLayout>

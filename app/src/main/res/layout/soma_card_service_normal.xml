@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="utf-8"?>
+<merge xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto"
+    padding="@dimen/soma_spacing_inset_md"
+    layout_width="-1"
+    layout_height="-2">
+    <androidx.appcompat.widget.AppCompatImageView
+        id="@+id/soma_card_service_icon"
+        layout_width="-2"
+        layout_height="-2"
+        importantForAccessibility="2"
+        NOT_FOUND_0x9="0"
+        NOT_FOUND_0xb="0"/>
+    <com.xpinc.soma.typography.SomaBadgeNotification
+        id="@+id/soma_card_service_label"
+        layout_width="-2"
+        layout_height="-2"
+        importantForAccessibility="2"
+        NOT_FOUND_0x7="@+id/soma_card_service_icon"
+        NOT_FOUND_0x8="0"
+        NOT_FOUND_0xb="@+id/soma_card_service_icon"
+        style="@style/Soma.Badge.Notification"/>
+    <com.xpinc.soma.typography.SomaTextView
+        id="@+id/soma_card_service_title"
+        layout_width="0dp"
+        layout_height="-2"
+        layout_marginTop="@dimen/soma_spacing_stack_xxs"
+        importantForAccessibility="2"
+        NOT_FOUND_0x8="0"
+        NOT_FOUND_0x9="0"
+        NOT_FOUND_0xa="@+id/soma_card_service_icon"
+        style="@style/Soma.Heading4"/>
+    <com.xpinc.soma.typography.SomaTextView
+        ellipsize="4"
+        id="@+id/soma_card_service_description"
+        layout_width="0dp"
+        layout_height="-2"
+        layout_marginTop="@dimen/soma_spacing_stack_xs"
+        importantForAccessibility="2"
+        NOT_FOUND_0x7="0"
+        NOT_FOUND_0x8="0"
+        NOT_FOUND_0x9="0"
+        NOT_FOUND_0xa="@+id/soma_card_service_title"
+        NOT_FOUND_0xc="1"
+        style="@style/Soma.Description"/>
+</merge>

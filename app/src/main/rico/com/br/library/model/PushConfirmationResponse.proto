@@ -1,0 +1,6 @@
+syntax = "proto3";
+package rico.com.br.library.model;
+
+option java_package = "rico.com.br.library.model";
+
+message PushConfirmationResponse {}

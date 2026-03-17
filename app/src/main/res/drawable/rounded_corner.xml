@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<shape xmlns:android="http://schemas.android.com/apk/res/android">
+    <corners
+        topLeftRadius="4dp"
+        topRightRadius="4dp"
+        bottomLeftRadius="4dp"
+        bottomRightRadius="4dp"/>
+    <stroke
+        width="1dp"
+        color="?attr/soma_color_neutral_light_2"/>
+</shape>

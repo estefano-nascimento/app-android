@@ -1,0 +1,199 @@
+[
+{
+    "title":"1D",
+    "intervals":[
+    {
+        "title":"1 minuto",
+        "periodicity":1,
+        "quantity":480,
+        "isDefault": false
+    },
+    {
+        "title":"5 minutos",
+        "periodicity":5,
+        "quantity": 96,
+        "isDefault": false
+    },
+    {
+        "title":"10 minutos",
+        "periodicity":10,
+        "quantity": 48,
+        "isDefault": false
+    },
+    {
+        "title":"15 minutos",
+        "periodicity":15,
+        "quantity": 32,
+        "isDefault": false
+    },
+    {
+        "title":"30 minutos",
+        "periodicity":30,
+        "quantity":16,
+        "isDefault": true
+    },
+    {
+        "title":"1 hora",
+        "periodicity":60,
+        "quantity":8,
+        "isDefault": false
+    }
+    ]
+},
+{
+    "title":"1S",
+    "intervals":[
+    {
+        "title":"30 minutos",
+        "periodicity":30,
+        "quantity":96,
+        "isDefault": false
+    },
+    {
+        "title":"1 hora",
+        "periodicity":60,
+        "quantity":40,
+        "isDefault": true
+    },
+    {
+        "title":"Dia",
+        "periodicity":1440,
+        "quantity":5,
+        "isDefault": false
+    }
+    ]
+},
+{
+    "title":"1M",
+    "intervals":[
+    {
+        "title":"1 hora",
+        "periodicity":60,
+        "quantity":180,
+        "isDefault": false
+    },
+    {
+        "title":"Dia",
+        "periodicity":1440,
+        "quantity":24,
+        "isDefault": true
+    },
+    {
+        "title":"Semana",
+        "periodicity":10080,
+        "quantity":5,
+        "isDefault": false
+    }
+    ]
+},
+{
+    "title":"3M",
+    "intervals":[
+    {
+        "title":"Dia",
+        "periodicity":1440,
+        "quantity":66,
+        "isDefault": true
+    },
+    {
+        "title":"Semana",
+        "periodicity":10080,
+        "quantity":12,
+        "isDefault": false
+    },
+    {
+        "title":"Mês",
+        "periodicity":40320,
+        "quantity":3,
+        "isDefault": false
+    }
+    ]
+},
+{
+    "title":"6M",
+    "intervals":[
+    {
+        "title":"Dia",
+        "periodicity":1440,
+        "quantity":180,
+        "isDefault": false
+    },
+    {
+        "title":"Semana",
+        "periodicity":10080,
+        "quantity":26,
+        "isDefault": true
+    },
+    {
+        "title":"Mês",
+        "periodicity":40320,
+        "quantity":6,
+        "isDefault": false
+    },
+    {
+        "title":"3 meses",
+        "periodicity":120960,
+        "quantity":2,
+        "isDefault": false
+    }
+    ]
+},
+{
+    "title":"12M",
+    "intervals":[
+    {
+        "title":"Dia",
+        "periodicity":1440,
+        "quantity":255,
+        "isDefault": false
+    },
+    {
+        "title":"Semana",
+        "periodicity":10080,
+        "quantity":52,
+        "isDefault": true
+    },
+    {
+        "title":"Mês",
+        "periodicity":40320,
+        "quantity":12,
+        "isDefault": false
+    },
+    {
+        "title":"3 meses",
+        "periodicity":120960,
+        "quantity":4,
+        "isDefault": false
+    }
+    ]
+},
+{
+    "title":"24M",
+    "intervals":[
+    {
+        "title":"Dia",
+        "periodicity":1440,
+        "quantity":510,
+        "isDefault": false
+    },
+    {
+        "title":"Semana",
+        "periodicity":10080,
+        "quantity":104,
+        "isDefault": false
+    },
+    {
+        "title":"Mês",
+        "periodicity":40320,
+        "quantity":24,
+        "isDefault": true
+    },
+    {
+        "title":"3 meses",
+        "periodicity":120960,
+        "quantity":8,
+        "isDefault": false
+    }
+    ]
+}
+]

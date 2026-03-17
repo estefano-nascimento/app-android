@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto"
+    id="@+id/container"
+    tag="layout/view_dynamic_product_detail_text_0"
+    layout_width="-1"
+    layout_height="-2"
+    layout_marginTop="?attr/soma_spacing_inset_md"
+    layout_marginStart="?attr/soma_spacing_inset_md"
+    layout_marginEnd="?attr/soma_spacing_inset_md">
+    <TextView
+        textColor="?android:attr/textColorSecondary"
+        id="@+id/textViewName"
+        tag="binding_1"
+        layout_width="-2"
+        layout_height="-2"
+        NOT_FOUND_0x9="@+id/textViewAction"
+        NOT_FOUND_0xa="0"
+        NOT_FOUND_0xb="0"
+        NOT_FOUND_0xc="0"
+        NOT_FOUND_0xe="0"
+        style="@style/XPTextAppearance.H5"/>
+    <TextView
+        textColor="?android:attr/textColorPrimary"
+        id="@+id/textViewAction"
+        tag="binding_2"
+        layout_width="-1"
+        layout_height="-2"
+        NOT_FOUND_0x8="0"
+        NOT_FOUND_0xa="0"
+        NOT_FOUND_0xc="0"
+        NOT_FOUND_0xd="@+id/textViewName"
+        style="@style/XPTextAppearance.H5"/>
+</androidx.constraintlayout.widget.ConstraintLayout>

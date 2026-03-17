@@ -1,0 +1,31 @@
+package com.google.firebase.internal;
+
+import com.google.android.gms.common.internal.Objects;
+
+/* JADX INFO: loaded from: classes10.dex */
+public class InternalTokenResult {
+    private String zza;
+
+    public boolean equals(Object obj) {
+        if (obj instanceof InternalTokenResult) {
+            return Objects.equal(this.zza, ((InternalTokenResult) obj).zza);
+        }
+        return false;
+    }
+
+    public int hashCode() {
+        return Objects.hashCode(this.zza);
+    }
+
+    public String toString() {
+        return Objects.toStringHelper(this).add("token", this.zza).toString();
+    }
+
+    public String getToken() {
+        return this.zza;
+    }
+
+    public InternalTokenResult(String str) {
+        this.zza = str;
+    }
+}

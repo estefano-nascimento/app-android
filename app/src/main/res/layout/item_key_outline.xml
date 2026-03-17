@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<br.com.xp.components.XPButtonBorderless xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto"
+    id="@+id/xpButtonKey"
+    focusable="true"
+    clickable="true"
+    longClickable="true"
+    layout_width="-1"
+    layout_height="@dimen/button_regular_height"
+    foreground="?android:attr/selectableItemBackground"
+    NOT_FOUND_0x7="14"/>

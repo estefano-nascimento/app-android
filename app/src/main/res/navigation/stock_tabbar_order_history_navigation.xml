@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<navigation xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto"
+    id="@+id/stock_tabbar_order_history_graph"
+    NOT_FOUND_0x8="@+id/stocks_tabbar_host">
+    <fragment
+        label="StockTabBarHostFragment"
+        name="br.com.xpinc.stock.tabbar.StockTabBarHostFragment"
+        id="@+id/stocks_tabbar_host">
+        <argument
+            name="stockPage"
+            defaultValue="stocks_order_history"
+            NOT_FOUND_0x4="string"/>
+        <action
+            id="@+id/to_stocks_flutter_order_history"
+            NOT_FOUND_0x5="@+id/stocks_flutter_order_history"
+            NOT_FOUND_0x6="@+id/stock_tabbar_order_history_graph"
+            NOT_FOUND_0x7="true"/>
+    </fragment>
+    <fragment
+        label="StockTabBarOrderHistoryFlutterFragment"
+        name="br.com.xpinc.stock.tabbar.tabs.StockTabBarOrderHistoryFlutterFragment"
+        id="@+id/stocks_flutter_order_history"/>
+</navigation>

@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<br.com.xpinc.soma.riskgenius.SomaCardRisk xmlns:android="http://schemas.android.com/apk/res/android"
+    id="@+id/summary_card_risk"
+    tag="layout/portfolio_risk_summary_0"
+    layout_width="-1"
+    layout_height="-1"/>

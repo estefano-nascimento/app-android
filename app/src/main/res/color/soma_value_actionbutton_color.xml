@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<selector xmlns:android="http://schemas.android.com/apk/res/android">
+    <item
+        state_selected="true"
+        color="@color/soma_color_neutral_dark_pure"/>
+    <item
+        state_pressed="true"
+        color="@color/soma_color_neutral_light_2"/>
+    <item color="@color/soma_color_neutral_light_pure"/>
+</selector>

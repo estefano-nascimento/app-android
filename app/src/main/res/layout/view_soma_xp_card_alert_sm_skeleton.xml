@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.facebook.shimmer.ShimmerFrameLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    padding="?attr/soma_spacing_inset_md"
+    layout_width="-1"
+    layout_height="-2"
+    importantForAccessibility="2">
+    <FrameLayout
+        orientation="0"
+        id="@+id/skeletonViewRoot"
+        padding="?attr/soma_spacing_inset_xs"
+        layout_width="-1"
+        layout_height="-2"
+        importantForAccessibility="2">
+        <View
+            layout_gravity="0x800003"
+            background="?attr/soma_color_neutral_dark_2"
+            layout_width="@dimen/soma_skeleton_long_text"
+            layout_height="?attr/soma_spacing_inset_md"
+            importantForAccessibility="2"
+            layout_marginEnd="?attr/soma_spacing_inline_xxl"/>
+        <View
+            layout_gravity="0x5"
+            background="?attr/soma_color_neutral_dark_2"
+            layout_width="@dimen/soma_skeleton_short_text"
+            layout_height="?attr/soma_spacing_inset_md"
+            importantForAccessibility="2"/>
+    </FrameLayout>
+</com.facebook.shimmer.ShimmerFrameLayout>

@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto"
+    orientation="1"
+    id="@+id/bottom_sheet_custom"
+    background="?attr/soma_color_neutral_light_pure"
+    layout_width="-1"
+    layout_height="-1">
+    <RelativeLayout
+        orientation="0"
+        layout_width="-1"
+        layout_height="-1">
+        <androidx.appcompat.widget.AppCompatImageView
+            id="@+id/closeBtn"
+            visibility="2"
+            layout_width="-2"
+            layout_height="-2"
+            layout_marginStart="?attr/soma_spacing_inline_xxs"
+            NOT_FOUND_0xa="0"
+            NOT_FOUND_0xb="0"
+            NOT_FOUND_0xc="?attr/soma_color_neutral_dark_pure"/>
+        <com.xpinc.soma.typography.SomaTextView
+            gravity="0x11"
+            id="@+id/title"
+            layout_width="-1"
+            layout_height="-2"
+            layout_marginTop="?attr/soma_spacing_stack_lg"
+            style="@style/Soma.Heading3"/>
+    </RelativeLayout>
+    <LinearLayout
+        orientation="1"
+        id="@+id/contentContainer"
+        layout_width="-2"
+        layout_height="-2"/>
+    <LinearLayout
+        orientation="1"
+        id="@+id/footerContainer"
+        layout_width="-1"
+        layout_height="-2"
+        NOT_FOUND_0x9="0"/>
+</LinearLayout>

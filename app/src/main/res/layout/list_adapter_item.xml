@@ -1,0 +1,47 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto"
+    theme="?attr/somaXpListViewTheme"
+    paddingTop="?attr/soma_spacing_inline_xs"
+    paddingBottom="?attr/soma_spacing_inline_xs"
+    layout_width="-1"
+    layout_height="-2">
+    <TextView
+        textColor="?attr/somaXpListIconTextColor"
+        gravity="0x11"
+        id="@+id/tvAbbreviation"
+        background="?attr/somaXpListIconBackground"
+        layout_width="@dimen/soma_list_icon_width"
+        layout_height="@dimen/soma_list_icon_height"
+        maxLength="2"
+        importantForAccessibility="2"
+        NOT_FOUND_0xf="@+id/iconContainer"
+        NOT_FOUND_0x10="@+id/iconContainer"
+        NOT_FOUND_0x12="@+id/iconContainer"
+        NOT_FOUND_0x14="@+id/iconContainer"/>
+    <FrameLayout
+        id="@+id/iconContainer"
+        layout_width="@dimen/logo_transaction_width"
+        layout_height="@dimen/logo_transaction_height"
+        NOT_FOUND_0xf="0"
+        NOT_FOUND_0x12="0"
+        NOT_FOUND_0x14="0">
+        <ImageView
+            layout_gravity="0x11"
+            id="@+id/ivIcon"
+            layout_width="-2"
+            layout_height="-2"
+            NOT_FOUND_0x15="?attr/somaXpListItemIconColor"/>
+    </FrameLayout>
+    <LinearLayout
+        orientation="1"
+        id="@+id/container"
+        layout_width="0dp"
+        layout_height="-2"
+        layout_marginLeft="?attr/soma_spacing_inline_xs"
+        layout_marginStart="?attr/soma_spacing_inline_xs"
+        NOT_FOUND_0xf="0"
+        NOT_FOUND_0x10="0"
+        NOT_FOUND_0x11="@+id/iconContainer"
+        NOT_FOUND_0x13="0"
+        NOT_FOUND_0x14="0"/>
+</androidx.constraintlayout.widget.ConstraintLayout>

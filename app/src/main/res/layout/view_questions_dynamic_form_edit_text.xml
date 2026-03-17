@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.xpinc.soma.textfield.SomaInputLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    id="@+id/somaInputLayout"
+    tag="layout/view_questions_dynamic_form_edit_text_0"
+    layout_width="-1"
+    layout_height="-2"
+    style="@style/Soma.TextInput">
+    <com.xpinc.soma.textfield.SomaEditText
+        textColor="?attr/soma_color_neutral_dark_pure"
+        id="@+id/somaEditText"
+        nextFocusDown="@null"
+        layout_width="-1"
+        layout_height="-2"
+        singleLine="true"
+        style="@style/Soma.TextInput.EditText"/>
+</com.xpinc.soma.textfield.SomaInputLayout>

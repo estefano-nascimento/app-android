@@ -1,0 +1,10 @@
+syntax = "proto3";
+package rico.com.br.library.model;
+
+option java_package = "rico.com.br.library.model";
+
+message SearchStockRequest {
+    string Term = 1;
+    int32 PageSize = 2;
+    int32 Page = 3;
+}

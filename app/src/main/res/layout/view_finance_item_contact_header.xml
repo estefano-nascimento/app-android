@@ -1,0 +1,55 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto"
+    tag="layout/view_finance_item_contact_header_0"
+    layout_width="-1"
+    layout_height="-2">
+    <ImageView
+        id="@+id/image_view_abbreviation_background"
+        layout_width="?attr/soma_spacing_stack_xl"
+        layout_height="?attr/soma_spacing_stack_xl"
+        layout_marginTop="?attr/soma_spacing_stack_sm"
+        layout_alignParentTop="true"
+        NOT_FOUND_0xf="0"
+        NOT_FOUND_0x10="0"
+        NOT_FOUND_0x12="0"
+        NOT_FOUND_0x13="@drawable/finance_shape_circle"
+        NOT_FOUND_0x14="?attr/soma_color_neutral_light_1"/>
+    <com.xpinc.soma.typography.SomaTextView
+        textStyle="0x1"
+        textColor="?attr/soma_color_neutral_dark_1"
+        gravity="0x11"
+        id="@+id/stv_name_abbreviation"
+        layout_width="?attr/soma_spacing_stack_xl"
+        layout_height="?attr/soma_spacing_stack_xl"
+        maxLength="2"
+        layout_alignTop="@+id/image_view_abbreviation_background"
+        layout_alignBottom="@+id/image_view_abbreviation_background"
+        textAllCaps="true"
+        NOT_FOUND_0xe="@+id/image_view_abbreviation_background"
+        NOT_FOUND_0xf="@+id/image_view_abbreviation_background"
+        NOT_FOUND_0x10="@+id/image_view_abbreviation_background"
+        NOT_FOUND_0x12="@+id/image_view_abbreviation_background"
+        style="@style/Soma.Subtitle1"/>
+    <com.xpinc.soma.typography.SomaTextView
+        gravity="0x11"
+        id="@+id/textViewContactName"
+        layout_width="0dp"
+        layout_height="-2"
+        layout_marginTop="?attr/soma_spacing_inline_xs"
+        text="Guilherme Batista"
+        NOT_FOUND_0xf="0"
+        NOT_FOUND_0x10="0"
+        NOT_FOUND_0x11="@+id/image_view_abbreviation_background"
+        style="@style/Soma.Heading3"/>
+    <com.xpinc.soma.typography.SomaTextView
+        gravity="0x11"
+        id="@+id/textViewContactDocument"
+        layout_width="0dp"
+        layout_height="-2"
+        layout_marginTop="?attr/soma_spacing_inline_xxs"
+        text="CPF: •••.307.561-••"
+        NOT_FOUND_0xf="0"
+        NOT_FOUND_0x10="0"
+        NOT_FOUND_0x11="@+id/textViewContactName"
+        style="@style/Soma.Description"/>
+</androidx.constraintlayout.widget.ConstraintLayout>

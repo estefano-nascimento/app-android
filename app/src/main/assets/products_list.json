@@ -1,0 +1,70 @@
+[
+  {
+    "key": "OptionPreview",
+    "value": {
+      "action": "realodAllService",
+      "title": "Escolha por",
+      "filters": [
+        {
+          "key": "OptionFilter",
+          "title": "Categoria",
+          "queryString": "XXX"
+        }
+      ]
+    }
+  },
+  {
+    "key": "ProductCircleChart",
+    "value": {
+      "title": "Renda fixa",
+      "value": "CDB, CRI, CRA, Debênture, LC, LCA, LCI, LF e LFSN",
+      "prefix": "RF",
+      "action": "appxpinvestimentos://asset-list?productType=2"
+    }
+  },
+  {
+    "key": "ProductCircleChart",
+    "value": {
+      "title": "Tesouro Direto",
+      "value": "Selic, IPCA e Prefixado",
+      "prefix": "TD",
+      "action": "appxpinvestimentos://asset-list?productType=5"
+    }
+  },
+  {
+    "key": "ProductCircleChart",
+    "value": {
+      "title": "Fundos de Investimentos",
+      "value": "Fundos de Renda Fixa, Multimercado, Ações, Cambial e Internacional",
+      "prefix": "F",
+      "action": "appxpinvestimentos://asset-list?productType=1"
+    }
+  },
+  {
+    "key": "ProductCircleChart",
+    "value": {
+      "title": "COE",
+      "value": "COE ligados à Ações e Fundos",
+      "prefix": "C",
+      "action": "appxpinvestimentos://asset-list?productType=3"
+    }
+  },
+  {
+    "key": "ProductCircleChart",
+    "value": {
+      "title": "Previdência Privada",
+      "value": "Previdências em Renda Fixa Pós e Pré, Multimercados Macro e outros",
+      "prefix": "PP",
+      "action": "appxpinvestimentos://asset-list?productType=4"
+    }
+  },
+  {
+    "key": "ProductCircleChart",
+    "value": {
+      "title": "Renda Variável",
+      "value": "Ações, ETFs, Fundos Imobiliários, Aluguel de ações (BTC) e IPOs",
+      "prefix": "RV",
+      "action": "appxpinvestimentos://asset-list?productType=6"
+    }
+  }
+]

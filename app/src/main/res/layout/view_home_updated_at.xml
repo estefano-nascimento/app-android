@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto"
+    background="@color/deprecated_gray_3"
+    paddingTop="@dimen/margin_16"
+    paddingBottom="@dimen/margin_16"
+    layout_width="-1"
+    layout_height="-2"
+    paddingStart="@dimen/margin_24"
+    paddingEnd="@dimen/margin_24">
+    <ViewFlipper
+        id="@+id/viewFlipper"
+        tag="viewFlipper"
+        layout_width="-2"
+        layout_height="-2"
+        layout_centerVertical="true"
+        layout_alignParentEnd="true">
+        <ImageView
+            layout_gravity="0x11"
+            id="@+id/imageViewRefresh"
+            layout_width="@dimen/progress_small_size"
+            layout_height="@dimen/progress_small_size"
+            NOT_FOUND_0x12="@drawable/ic_refresh"
+            NOT_FOUND_0x13="?attr/colorAccent"/>
+        <ProgressBar
+            id="@+id/progressBarIndeterminate"
+            layout_width="@dimen/progress_small_size"
+            layout_height="@dimen/progress_small_size"
+            indeterminate="true"
+            indeterminateDrawable="@drawable/progress_circular_indeterminate"
+            indeterminateDuration="2000"/>
+    </ViewFlipper>
+    <TextView
+        textColor="@color/deprecated_gray_17"
+        gravity="0x800013"
+        id="@+id/textViewDynamicTitle"
+        layout_width="-1"
+        layout_height="-2"
+        layout_centerVertical="true"
+        paddingEnd="@dimen/margin_24"
+        layout_toStartOf="@+id/viewFlipper"
+        style="@style/XPTextAppearance.H6"/>
+</RelativeLayout>

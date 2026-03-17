@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<layer-list xmlns:android="http://schemas.android.com/apk/res/android">
+    <item>
+        <shape
+            shape="3"
+            useLevel="false"
+            innerRadius="0dp"
+            thickness="?attr/soma_spacing_inline_xxxs">
+            <size
+                height="?attr/soma_spacing_inline_xs"
+                width="?attr/soma_spacing_inline_xs"/>
+            <solid color="?attr/soma_color_neutral_dark_1"/>
+        </shape>
+    </item>
+</layer-list>

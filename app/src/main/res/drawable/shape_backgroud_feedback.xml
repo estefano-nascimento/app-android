@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<shape xmlns:android="http://schemas.android.com/apk/res/android" shape="1">
+    <solid color="?attr/somaXpFeedbackIconBackgroundColor"/>
+    <size
+        layout_width="@dimen/soma_xp_feedback_icon_background_size_xl"
+        layout_height="@dimen/soma_xp_feedback_icon_background_size_xl"/>
+</shape>

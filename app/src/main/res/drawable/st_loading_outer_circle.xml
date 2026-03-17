@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<layer-list xmlns:android="http://schemas.android.com/apk/res/android">
+    <item>
+        <shape shape="0">
+            <size
+                height="50dp"
+                width="50dp"/>
+        </shape>
+    </item>
+    <item>
+        <inset>
+            <shape
+                shape="1"
+                useLevel="false">
+                <stroke
+                    width="3dp"
+                    color="@color/loading_progress_bar_outer_circle"
+                    dashWidth="90dp"
+                    dashGap="132dp"/>
+            </shape>
+        </inset>
+    </item>
+</layer-list>

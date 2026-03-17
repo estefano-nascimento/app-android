@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.xpinc.soma.typography.SomaTextView xmlns:android="http://schemas.android.com/apk/res/android"
+    id="@+id/textInterval"
+    paddingTop="?attr/soma_spacing_inset_xs"
+    paddingBottom="?attr/soma_spacing_inset_xs"
+    layout_width="-2"
+    layout_height="-2"
+    textAllCaps="false"
+    paddingStart="?attr/soma_spacing_inset_sm"
+    paddingEnd="?attr/soma_spacing_inset_sm"
+    style="@style/Soma.Paragraph"/>

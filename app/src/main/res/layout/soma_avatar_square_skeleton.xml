@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.facebook.shimmer.ShimmerFrameLayout xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto"
+    layout_gravity="0x11"
+    id="@+id/shimmer"
+    layout_width="-2"
+    layout_height="-2"
+    NOT_FOUND_0x5="true">
+    <LinearLayout
+        layout_gravity="0x11"
+        orientation="1"
+        id="@+id/soma_square_linear_skeleton"
+        layout_width="-2"
+        layout_height="-2">
+        <androidx.cardview.widget.CardView
+            layout_gravity="0x11"
+            id="@+id/soma_square_skeleton_bg"
+            layout_width="-2"
+            layout_height="-2"/>
+        <androidx.cardview.widget.CardView
+            layout_gravity="0x11"
+            id="@+id/soma_square_skeleton_text"
+            layout_width="-2"
+            layout_height="-2"/>
+    </LinearLayout>
+</com.facebook.shimmer.ShimmerFrameLayout>

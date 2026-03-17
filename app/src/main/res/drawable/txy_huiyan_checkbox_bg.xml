@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<selector xmlns:android="http://schemas.android.com/apk/res/android">
+    <item
+        state_checked="false"
+        drawable="@drawable/txy_huiyan_check_bg"/>
+    <item
+        state_checked="true"
+        drawable="@drawable/txy_huiyan_check_success"/>
+    <item
+        state_pressed="true"
+        drawable="@drawable/txy_huiyan_check_success"/>
+    <item drawable="@drawable/txy_huiyan_check_bg"/>
+</selector>

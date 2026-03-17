@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <style name="Base.Theme.SplashScreen" parent="@android:style/Theme.DeviceDefault.DayNight">
+        <item name="android:windowLayoutInDisplayCutoutMode">1</item>
+        <item name="android:enforceStatusBarContrast">false</item>
+        <item name="android:enforceNavigationBarContrast">false</item>
+    </style>
+    <style name="Base.Theme.SplashScreen.Light" parent="@style/Base.Theme.SplashScreen">
+    </style>
+    <style name="Soma.Theme" parent="@style/Theme.MaterialComponents.Light.NoActionBar.Bridge">
+        <item name="android:forceDarkAllowed">false</item>
+        <item name="somaAlertLoadingTheme">@style/Soma.AlertThemeLoading</item>
+        <item name="somaAlertTheme">@style/Soma.AlertTheme</item>
+        <item name="somaInputTextTheme">@style/Soma.TextInputTheme</item>
+        <item name="somaTabSelectedTextColor">?attr/soma_color_neutral_dark_pure</item>
+        <item name="somaTabTextColor">?attr/soma_color_neutral_light_3</item>
+        <item name="somaTabTheme">@style/Soma.TabLayoutTheme</item>
+        <item name="somaTagFilterTheme">@style/Soma.TagFilterTheme</item>
+        <item name="somaXpActionSheetViewTheme">@style/ActionSheetTheme</item>
+        <item name="somaXpBannerButtonViewDefaultStyle">@style/SomaXp.SomaXpBannerButtonView</item>
+        <item name="somaXpCellStatusTheme">@style/SomaXp.CellStatusTheme</item>
+        <item name="somaXpCheckboxTermConditionsLabelColor">?attr/soma_color_neutral_dark_pure</item>
+        <item name="somaXpErrorViewTheme">@style/SomaXp.ErrorViewTheme</item>
+        <item name="somaXpInfoSheetViewTheme">@style/SomaXp.InfoSheetViewTheme</item>
+        <item name="somaXpListTheme">@style/SomaXp.ListTheme</item>
+    </style>
+    <style name="Theme.AppCompat.Translucent" parent="@style/Theme.AppCompat">
+        <item name="android:windowBackground">@android:color/transparent</item>
+        <item name="android:windowNoTitle">true</item>
+        <item name="android:windowIsTranslucent">true</item>
+        <item name="android:windowAnimationStyle">@android:style/Animation</item>
+        <item name="android:colorBackgroundCacheHint">@null</item>
+        <item name="android:forceDarkAllowed">false</item>
+    </style>
+</resources>

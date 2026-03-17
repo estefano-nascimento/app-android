@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto"
+    orientation="1"
+    id="@+id/multipleLineChartDatabindingRoot"
+    tag="layout/view_dynamic_multiple_line_chart_data_binding_0"
+    layout_width="-1"
+    layout_height="-2"
+    animateLayoutChanges="true">
+    <br.com.xp.dynamic.component.XPDynamicMultipleLineChartView
+        id="@+id/lineChartView"
+        tag="binding_1"
+        layout_width="-1"
+        layout_height="-2"
+        layout_marginStart="@dimen/margin_24"
+        layout_marginEnd="@dimen/margin_24"
+        NOT_FOUND_0x8="@string/chart_header_profitability"
+        NOT_FOUND_0x9="0"
+        NOT_FOUND_0xa="0"
+        NOT_FOUND_0xb="0"/>
+</LinearLayout>

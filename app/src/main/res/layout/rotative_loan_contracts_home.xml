@@ -1,0 +1,46 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto"
+    layout_width="-1"
+    layout_height="-1">
+    <com.xpinc.soma.toolbar.SomaToolbar
+        id="@+id/toolbar"
+        layout_width="0dp"
+        layout_height="-2"
+        NOT_FOUND_0x8="0"
+        NOT_FOUND_0x9="0"
+        NOT_FOUND_0xb="0"
+        NOT_FOUND_0xc="@drawable/ic_md_chevron_left"
+        style="@style/Soma.Toolbar"/>
+    <com.xpinc.soma.tablayout.SomaTabLayout
+        id="@+id/tab_layout"
+        layout_width="-1"
+        layout_height="-2"
+        NOT_FOUND_0xa="@+id/toolbar"
+        NOT_FOUND_0xd="1"
+        style="@style/Soma.TabLayout"/>
+    <View
+        id="@+id/divider"
+        background="?attr/soma_color_neutral_dark_1"
+        layout_width="-1"
+        layout_height="?attr/soma_border_width_thin"
+        NOT_FOUND_0x8="0"
+        NOT_FOUND_0x9="0"
+        NOT_FOUND_0xa="@+id/tab_layout"/>
+    <androidx.viewpager2.widget.ViewPager2
+        theme="@style/Theme.CreditApp.Light"
+        orientation="0"
+        id="@+id/view_pager"
+        layout_width="-1"
+        layout_height="0dp"
+        NOT_FOUND_0x7="0"
+        NOT_FOUND_0xa="@+id/divider"/>
+    <com.xpinc.soma.progress.SomaProgressView
+        id="@+id/loading_view"
+        visibility="2"
+        layout_width="-2"
+        layout_height="-2"
+        NOT_FOUND_0x7="0"
+        NOT_FOUND_0x8="0"
+        NOT_FOUND_0x9="0"
+        NOT_FOUND_0xb="0"/>
+</androidx.constraintlayout.widget.ConstraintLayout>

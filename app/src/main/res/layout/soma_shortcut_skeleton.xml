@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.facebook.shimmer.ShimmerFrameLayout xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto"
+    layout_width="-1"
+    layout_height="-1">
+    <androidx.constraintlayout.widget.ConstraintLayout
+        id="@+id/root"
+        layout_width="-1"
+        layout_height="-1">
+        <androidx.cardview.widget.CardView
+            id="@+id/soma_shortcut_icon"
+            layout_width="-2"
+            layout_height="-2"
+            NOT_FOUND_0x5="0"
+            NOT_FOUND_0x6="0"/>
+        <com.xpinc.soma.typography.SomaTextView
+            id="@+id/soma_shortcut_title"
+            layout_width="-1"
+            layout_height="-2"
+            importantForAccessibility="2"
+            NOT_FOUND_0x4="0"
+            NOT_FOUND_0x5="0"/>
+    </androidx.constraintlayout.widget.ConstraintLayout>
+</com.facebook.shimmer.ShimmerFrameLayout>

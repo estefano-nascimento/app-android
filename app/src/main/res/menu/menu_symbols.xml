@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <group id="@+id/group_filter_search">
+        <item
+            icon="@android:color/transparent"
+            id="@+id/app_bar_search"
+            title="Busca"
+            NOT_FOUND_0x3="androidx.appcompat.widget.SearchView"
+            NOT_FOUND_0x4="0x2"/>
+    </group>
+</menu>

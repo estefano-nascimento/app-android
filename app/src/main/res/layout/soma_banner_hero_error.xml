@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.cardview.widget.CardView xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto"
+    id="@+id/soma_hero_error_bg"
+    layout_width="-1"
+    layout_height="-1"
+    NOT_FOUND_0x6="true"
+    NOT_FOUND_0x7="true">
+    <LinearLayout
+        gravity="0x11"
+        orientation="1"
+        layout_width="-1"
+        layout_height="-1">
+        <ImageView
+            id="@+id/soma_hero_erro_img"
+            layout_width="-2"
+            layout_height="-2"/>
+        <com.xpinc.soma.typography.SomaTextView
+            textColor="?attr/soma_color_neutral_light_pure"
+            id="@+id/soma_hero_erro_msg"
+            layout_width="-2"
+            layout_height="-2"
+            style="@style/Soma.Caption"/>
+    </LinearLayout>
+</androidx.cardview.widget.CardView>

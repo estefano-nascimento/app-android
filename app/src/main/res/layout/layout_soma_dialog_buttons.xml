@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto"
+    paddingBottom="?attr/soma_spacing_inset_sm"
+    layout_width="-1"
+    layout_height="-2">
+    <com.xpinc.soma.buttons.SomaButton
+        id="@+id/leftButton"
+        visibility="2"
+        layout_width="0dp"
+        layout_marginEnd="?attr/soma_spacing_inline_xxs"
+        NOT_FOUND_0x7="0"
+        NOT_FOUND_0x9="@+id/rightButton"
+        NOT_FOUND_0xb="0"
+        NOT_FOUND_0xc="0"
+        NOT_FOUND_0xd="0dp"
+        style="@style/Soma.Button.Secondary.SM"/>
+    <com.xpinc.soma.buttons.SomaButton
+        id="@+id/rightButton"
+        visibility="2"
+        layout_width="0dp"
+        layout_marginStart="?attr/soma_spacing_inline_xxs"
+        NOT_FOUND_0x7="0"
+        NOT_FOUND_0x8="0"
+        NOT_FOUND_0xa="@+id/leftButton"
+        NOT_FOUND_0xc="0"
+        NOT_FOUND_0xe="0dp"
+        style="@style/Soma.Button.Primary.SM"/>
+</androidx.constraintlayout.widget.ConstraintLayout>

@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto"
+    id="@+id/expandableToolbarRoot"
+    layout_width="-1"
+    layout_height="-2">
+    <com.xpinc.soma.toolbar.SomaToolbar
+        id="@+id/somaToolbar"
+        layout_width="-1"
+        layout_height="-2"
+        NOT_FOUND_0xb="0"
+        style="?attr/somaToolbarTheme"/>
+    <FrameLayout
+        id="@+id/containerInfoItems"
+        background="?android:attr/windowBackground"
+        layout_width="-1"
+        layout_height="1dp"
+        NOT_FOUND_0xa="@+id/somaToolbar">
+        <LinearLayout
+            orientation="1"
+            id="@+id/linearInfoItems"
+            paddingTop="?attr/soma_spacing_stack_xxs"
+            paddingBottom="?attr/soma_spacing_stack_xxs"
+            layout_width="-1"
+            layout_height="-2"
+            alpha="0"
+            paddingStart="?attr/soma_spacing_stack_sm"
+            paddingEnd="?attr/soma_spacing_stack_sm"/>
+    </FrameLayout>
+</androidx.constraintlayout.widget.ConstraintLayout>

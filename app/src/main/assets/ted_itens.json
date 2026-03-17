@@ -1,0 +1,24 @@
+{
+  "data": [
+    {
+      "key": "SimpleItem",
+      "title": "Tipo de transferência",
+      "value": "TED para contas de mesma titularidade"
+    },
+    {
+      "key": "SimpleItem",
+      "title": "Conta corrente",
+      "value": "CPF/CNPJ do favorecido"
+    },
+    {
+      "key": "SimpleItem",
+      "title": "ISPB*",
+      "value": "02.332.886"
+    },
+    {
+      "key": "UnderlineButton",
+      "title": "Informações complementares",
+      "value": "appxpinvestimentos://ted_info"
+    }
+  ]
+}

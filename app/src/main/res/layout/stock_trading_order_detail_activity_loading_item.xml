@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto"
+    id="@+id/item"
+    padding="?attr/soma_spacing_inline_xs"
+    layout_width="-1"
+    layout_height="-2">
+    <androidx.cardview.widget.CardView
+        id="@+id/box_key_1"
+        layout_width="@dimen/stock_loading_card_view_width"
+        layout_height="?attr/soma_spacing_inline_xs"
+        NOT_FOUND_0x4="?attr/colorSecondary"
+        NOT_FOUND_0x5="?attr/soma_border_radius_small"
+        NOT_FOUND_0x7="0"
+        NOT_FOUND_0x8="0"/>
+    <androidx.cardview.widget.CardView
+        id="@+id/box_value_1"
+        layout_width="@dimen/stock_loading_card_view_width"
+        layout_height="?attr/soma_spacing_inline_xs"
+        NOT_FOUND_0x4="?attr/colorSecondary"
+        NOT_FOUND_0x5="?attr/soma_border_radius_small"
+        NOT_FOUND_0x6="0"
+        NOT_FOUND_0x8="0"/>
+</androidx.constraintlayout.widget.ConstraintLayout>

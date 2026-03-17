@@ -1,0 +1,46 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto"
+    orientation="1"
+    background="?attr/soma_color_neutral_light_pure"
+    focusable="true"
+    clickable="true"
+    layout_width="-1"
+    layout_height="-2"
+    importantForAccessibility="1">
+    <ImageView
+        id="@+id/firstImage"
+        focusable="false"
+        clickable="false"
+        layout_width="?attr/soma_spacing_inline_sm"
+        layout_height="?attr/soma_spacing_inline_sm"
+        src="@drawable/ic_lg_thumbs_up"
+        importantForAccessibility="2"
+        NOT_FOUND_0xa="0"
+        NOT_FOUND_0xe="0"
+        NOT_FOUND_0xf="0"
+        NOT_FOUND_0x10="?attr/soma_color_brand_2"/>
+    <com.xpinc.soma.typography.SomaTextView
+        id="@+id/title"
+        focusable="false"
+        clickable="false"
+        layout_width="-2"
+        layout_height="-2"
+        text="Text"
+        importantForAccessibility="1"
+        NOT_FOUND_0xa="0"
+        NOT_FOUND_0xc="@+id/secondImage"
+        NOT_FOUND_0xd="@+id/firstImage"
+        NOT_FOUND_0xf="0"/>
+    <ImageView
+        id="@+id/secondImage"
+        focusable="false"
+        clickable="false"
+        layout_width="-2"
+        layout_height="?attr/soma_spacing_inline_xs"
+        src="@drawable/ic_md_chevron_right"
+        importantForAccessibility="2"
+        NOT_FOUND_0xa="0"
+        NOT_FOUND_0xb="0"
+        NOT_FOUND_0xf="0"
+        NOT_FOUND_0x10="?attr/soma_color_neutral_dark_pure"/>
+</androidx.constraintlayout.widget.ConstraintLayout>

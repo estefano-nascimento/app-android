@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<br.com.xpinc.riskgenius.simulate.presentation.PortfolioRiskBottomSheetView xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto"
+    id="@+id/risk_bottom_sheet"
+    paddingBottom="@dimen/risk_genius_padding_bottom"
+    layout_width="-1"
+    layout_height="-2"
+    NOT_FOUND_0x4="false"
+    NOT_FOUND_0x5="@dimen/risk_genius_pick_height"
+    NOT_FOUND_0x6="@string/bottom_sheet_behavior"
+    style="@style/AcquisitionRiskBottomSheetTheme"/>

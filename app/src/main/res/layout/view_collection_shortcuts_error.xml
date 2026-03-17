@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto"
+    background="@drawable/background_rounded_collection_shortcuts"
+    layout_width="-1"
+    layout_height="-2"
+    layout_margin="?attr/soma_spacing_inset_md">
+    <ImageView
+        id="@+id/imageViewRefresh"
+        layout_width="-2"
+        layout_height="-2"
+        layout_marginTop="?attr/soma_spacing_stack_md"
+        importantForAccessibility="2"
+        NOT_FOUND_0xd="@+id/textErrorMessage"
+        NOT_FOUND_0xe="0"
+        NOT_FOUND_0xf="0"
+        NOT_FOUND_0x11="0"/>
+    <com.xpinc.soma.typography.SomaTextView
+        gravity="0x11"
+        id="@+id/textErrorMessage"
+        layout_width="-2"
+        layout_height="-2"
+        layout_marginTop="?attr/soma_spacing_stack_xs"
+        layout_marginBottom="?attr/soma_spacing_stack_md"
+        textAlignment="4"
+        layout_marginStart="?attr/soma_spacing_inline_xs"
+        layout_marginEnd="?attr/soma_spacing_inline_xs"
+        NOT_FOUND_0xc="0"
+        NOT_FOUND_0xe="0"
+        NOT_FOUND_0xf="0"
+        NOT_FOUND_0x10="@+id/imageViewRefresh"
+        style="@style/Soma.Caption"/>
+</androidx.constraintlayout.widget.ConstraintLayout>

@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto"
+    theme="?attr/somaXpActionSheetViewTheme"
+    layout_width="-1"
+    layout_height="56dp">
+    <androidx.appcompat.widget.AppCompatImageView
+        id="@+id/ivActionIcon"
+        layout_width="-2"
+        layout_height="-2"
+        layout_marginLeft="?attr/soma_spacing_inline_xs"
+        layout_marginRight="?attr/soma_spacing_inline_xxs"
+        tint="?attr/actionItemImageIconColor"
+        layout_marginStart="?attr/soma_spacing_inline_xs"
+        layout_marginEnd="?attr/soma_spacing_inline_xxs"
+        NOT_FOUND_0x9="0"
+        NOT_FOUND_0xd="0"
+        NOT_FOUND_0xe="0"/>
+    <com.xpinc.soma.typography.SomaTextView
+        id="@+id/tvActionLabel"
+        layout_width="0dp"
+        layout_height="-2"
+        layout_marginRight="?attr/soma_spacing_inline_xxs"
+        layout_marginEnd="?attr/soma_spacing_inline_xxs"
+        NOT_FOUND_0x9="0"
+        NOT_FOUND_0xb="@+id/ivActionArrow"
+        NOT_FOUND_0xc="@+id/ivActionIcon"
+        NOT_FOUND_0xe="0"
+        style="@style/SomaXp.ActionSheet.Description"/>
+    <androidx.appcompat.widget.AppCompatImageView
+        id="@+id/ivActionArrow"
+        layout_width="-2"
+        layout_height="-2"
+        tint="?attr/actionItemImageArrowColor"
+        layout_marginStart="?attr/soma_spacing_inline_xs"
+        layout_marginEnd="?attr/soma_spacing_inline_xs"
+        NOT_FOUND_0x9="0"
+        NOT_FOUND_0xa="0"
+        NOT_FOUND_0xe="0"
+        NOT_FOUND_0xf="@drawable/ic_sm_chevron_right"/>
+</androidx.constraintlayout.widget.ConstraintLayout>

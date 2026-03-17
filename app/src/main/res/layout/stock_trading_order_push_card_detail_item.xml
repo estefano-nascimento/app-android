@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    orientation="0"
+    layout_width="-1"
+    layout_height="-2"
+    layout_marginTop="?attr/soma_spacing_stack_xxxs">
+    <com.xpinc.soma.typography.SomaTextView
+        textColor="?attr/textColorLightSecondary"
+        id="@+id/key_text"
+        layout_width="-1"
+        layout_height="-2"
+        layout_weight="1"
+        layout_marginEnd="?attr/soma_spacing_stack_xxxs"
+        style="@style/Soma.Caption"/>
+    <com.xpinc.soma.typography.SomaTextView
+        textColor="?attr/textColorLightPrimary"
+        gravity="0x800005"
+        id="@+id/value_text"
+        layout_width="-1"
+        layout_height="-2"
+        layout_weight="1"
+        layout_marginStart="?attr/soma_spacing_stack_xxxs"
+        style="@style/Soma.Caption"/>
+</LinearLayout>

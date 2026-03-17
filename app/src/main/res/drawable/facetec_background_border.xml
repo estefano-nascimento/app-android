@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<shape xmlns:android="http://schemas.android.com/apk/res/android" shape="0">
+    <stroke
+        width="0dp"
+        color="@color/facetec_alert_green"/>
+    <corners
+        topLeftRadius="2dp"
+        topRightRadius="2dp"
+        bottomLeftRadius="2dp"
+        bottomRightRadius="2dp"/>
+    <gradient
+        startColor="@color/facetec_full_black"
+        endColor="@color/facetec_full_black"
+        angle="90"/>
+</shape>

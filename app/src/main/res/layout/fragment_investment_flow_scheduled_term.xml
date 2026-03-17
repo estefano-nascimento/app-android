@@ -1,0 +1,128 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto"
+    theme="@style/ProductOperationFlowTheme.Light"
+    background="?attr/soma_color_neutral_light_pure"
+    layout_width="-1"
+    layout_height="-1">
+    <ScrollView
+        layout_width="-1"
+        layout_height="-1"
+        NOT_FOUND_0x10="0"
+        NOT_FOUND_0x11="0"
+        NOT_FOUND_0x12="0">
+        <LinearLayout
+            orientation="1"
+            paddingBottom="108dp"
+            layout_width="-1"
+            layout_height="-2"
+            paddingStart="@dimen/margin_32"
+            paddingEnd="@dimen/margin_32">
+            <TextView
+                textColor="?attr/textColorLightPrimary"
+                id="@+id/textView10"
+                layout_width="-2"
+                layout_height="-2"
+                layout_marginTop="@dimen/margin_32"
+                text="Horário de agendamento em Renda Fixa: "
+                style="@style/XPTextAppearance.H2"/>
+            <TextView
+                textColor="?attr/textColorLightPrimary"
+                id="@+id/textView11"
+                layout_width="-2"
+                layout_height="-2"
+                layout_marginTop="@dimen/margin_24"
+                text="Você está inserindo uma ordem fora do horário de negociação, iremos agendá-la para execução posterior. Veja abaixo os horários e condições para o agendamento: "
+                style="@style/XPTextAppearance.H5"/>
+            <TextView
+                textColor="?attr/textColorLightPrimary"
+                id="@+id/textView12"
+                layout_width="-2"
+                layout_height="-2"
+                layout_marginTop="@dimen/margin_32"
+                text="Antes da abertura"
+                style="@style/XPTextAppearance.H4.Bold"/>
+            <TextView
+                textColor="?attr/textColorLightPrimary"
+                id="@+id/textView14"
+                layout_width="-2"
+                layout_height="-2"
+                layout_marginTop="@dimen/margin_8"
+                text="As operações solicitadas entre 00h00 e 10:02, em dias úteis, serão agendadas para realização até o fim do dia corrente"
+                style="@style/XPTextAppearance.H4"/>
+            <TextView
+                textColor="?attr/textColorLightPrimary"
+                id="@+id/textView13"
+                layout_width="-2"
+                layout_height="-2"
+                layout_marginTop="@dimen/margin_32"
+                text="Após fechamento"
+                style="@style/XPTextAppearance.H4.Bold"/>
+            <TextView
+                textColor="?attr/textColorLightPrimary"
+                layout_width="-2"
+                layout_height="-2"
+                layout_marginTop="@dimen/margin_8"
+                text="As operações solicitadas após 15:00 e até 23h59 serão executadas no próximo dia útil."
+                style="@style/XPTextAppearance.H4"/>
+            <TextView
+                textColor="?attr/textColorLightPrimary"
+                layout_width="-2"
+                layout_height="-2"
+                layout_marginTop="@dimen/margin_32"
+                text="Feriados e fins de semana"
+                style="@style/XPTextAppearance.H4.Bold"/>
+            <TextView
+                textColor="?attr/textColorLightPrimary"
+                layout_width="-2"
+                layout_height="-2"
+                layout_marginTop="@dimen/margin_8"
+                text="As operações solicitadas em dias não úteis serão executadas no próximo dia útil."
+                style="@style/XPTextAppearance.H4"/>
+            <TextView
+                textColor="?attr/textColorLightPrimary"
+                layout_width="-2"
+                layout_height="-2"
+                layout_marginTop="@dimen/margin_32"
+                text="Execução/Cancelamento"
+                style="@style/XPTextAppearance.H4.Bold"/>
+            <TextView
+                textColor="?attr/textColorLightPrimary"
+                layout_width="-2"
+                layout_height="-2"
+                layout_marginTop="@dimen/margin_8"
+                text="As ordens agendadas, somente serão executadas se atendidas às condições da solicitação, que são: a quantidade do ativo e taxa definida."
+                style="@style/XPTextAppearance.H4"/>
+            <TextView
+                textColor="?attr/textColorLightPrimary"
+                layout_width="-2"
+                layout_height="-2"
+                layout_marginTop="@dimen/margin_8"
+                text="A ordem será cancelada, automaticamente, caso não haja saldo suficiente no momento da execução da solicitação pela XP (15:00)."
+                style="@style/XPTextAppearance.H4"/>
+            <TextView
+                textColor="?attr/textColorLightPrimary"
+                layout_width="-2"
+                layout_height="-2"
+                layout_marginTop="@dimen/margin_32"
+                text="Declaro que li, estou ciente dos horários de agendamento, execução e cancelamento, e concordo com a realização do agendamento."
+                style="@style/XPTextAppearance.H4.Bold"/>
+        </LinearLayout>
+    </ScrollView>
+    <LinearLayout
+        background="?attr/colorPrimaryLight"
+        layout_width="-1"
+        layout_height="-2"
+        NOT_FOUND_0xf="0"
+        NOT_FOUND_0x10="0"
+        NOT_FOUND_0x11="0">
+        <com.xpinc.soma.buttons.SomaButton
+            id="@+id/XPButtonScheduledTermAccept"
+            layout_width="-1"
+            layout_marginTop="?attr/soma_spacing_stack_xs"
+            layout_marginBottom="?attr/soma_spacing_stack_xs"
+            text="@string/product_operations_agree_button"
+            layout_marginStart="?attr/soma_spacing_inline_xs"
+            layout_marginEnd="?attr/soma_spacing_inline_xs"
+            style="@style/Soma.Button.Primary.LG"/>
+    </LinearLayout>
+</androidx.constraintlayout.widget.ConstraintLayout>

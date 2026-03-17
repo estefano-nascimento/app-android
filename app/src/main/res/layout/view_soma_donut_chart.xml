@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<br.com.xp.xpcharts.chart.donut.DonutChartView xmlns:android="http://schemas.android.com/apk/res/android"
+    layout_gravity="0x11"
+    id="@+id/soma_donut_chart"
+    layout_width="-1"
+    layout_height="-1"/>

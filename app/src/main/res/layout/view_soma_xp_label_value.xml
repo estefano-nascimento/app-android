@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto"
+    layout_width="-1"
+    layout_height="-2">
+    <com.xpinc.soma.typography.SomaTextView
+        id="@+id/tvLabel"
+        layout_width="0dp"
+        layout_height="@dimen/transaction_label_height"
+        layout_marginLeft="?attr/soma_spacing_inset_sm"
+        layout_marginStart="?attr/soma_spacing_inset_sm"
+        NOT_FOUND_0x8="@+id/tvValue"
+        NOT_FOUND_0xa="0"
+        NOT_FOUND_0xb="0"
+        style="?attr/somaXpLabelStyle"/>
+    <com.xpinc.soma.typography.SomaTextView
+        id="@+id/tvValue"
+        layout_width="-2"
+        layout_height="@dimen/transaction_label_height"
+        layout_marginRight="?attr/soma_spacing_stack_xs"
+        layout_marginEnd="?attr/soma_spacing_stack_xs"
+        NOT_FOUND_0x7="0"
+        NOT_FOUND_0x9="@+id/tvLabel"
+        NOT_FOUND_0xb="0"
+        style="?attr/somaXpValueStyle"/>
+</androidx.constraintlayout.widget.ConstraintLayout>

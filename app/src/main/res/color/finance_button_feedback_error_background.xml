@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<selector xmlns:android="http://schemas.android.com/apk/res/android">
+    <item
+        state_enabled="false"
+        state_pressed="false"
+        color="?attr/soma_color_feedback_error"/>
+    <item
+        state_pressed="true"
+        color="?attr/soma_color_feedback_error"/>
+    <item color="?attr/soma_color_feedback_error"/>
+</selector>

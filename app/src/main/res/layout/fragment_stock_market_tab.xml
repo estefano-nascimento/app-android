@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto"
+    orientation="1"
+    tag="layout/fragment_stock_market_tab_0"
+    background="?attr/somaBackgroundColor"
+    paddingBottom="@dimen/bottomsheet_peek_heigth"
+    layout_width="-1"
+    layout_height="-2">
+    <com.xpinc.soma.toolbar.SomaToolbar
+        id="@+id/toolbar"
+        layout_width="-1"
+        layout_height="-2"
+        NOT_FOUND_0xd="?attr/colorAccent"
+        style="@style/Soma.Toolbar"/>
+    <com.xpinc.soma.tablayout.SomaTabLayout
+        id="@+id/tabLayoutStockMarket"
+        layout_width="-1"
+        layout_height="-2"
+        NOT_FOUND_0x9="0"
+        NOT_FOUND_0xa="0"
+        NOT_FOUND_0xc="0"
+        NOT_FOUND_0xe="0"
+        NOT_FOUND_0xf="0"
+        style="@style/Soma.TabLayout"/>
+    <br.com.xpinc.stock.widget.xpviewcomponents.XPViewPager
+        id="@+id/viewPagerStockMarket"
+        layout_width="-1"
+        layout_height="-1"
+        NOT_FOUND_0x8="0"
+        NOT_FOUND_0x9="0"
+        NOT_FOUND_0xa="0"
+        NOT_FOUND_0xb="@+id/tabLayoutStockMarket"/>
+    <br.com.xpinc.mobile.soma.feedbackmessage.SomaXpFeedbackMessageView
+        id="@+id/feedback_message"
+        layout_width="-1"
+        layout_height="-1"
+        layout_marginTop="?attr/soma_spacing_inset_xxl"/>
+</LinearLayout>

@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<selector xmlns:android="http://schemas.android.com/apk/res/android">
+    <item state_pressed="true">
+        <shape shape="0">
+            <solid color="?attr/somaShortcutBackgroundColorPressedToken"/>
+            <corners radius="?attr/somaShortcutBackgroundBorderRadiusToken"/>
+            <stroke
+                width="?attr/somaShortcutBackgroundBorderWidthToken"
+                color="?attr/somaShortcutBackgroundBorderColorToken"/>
+        </shape>
+    </item>
+    <item>
+        <shape shape="0">
+            <solid color="?attr/somaShortcutBackgroundColorToken"/>
+            <corners radius="?attr/somaShortcutBackgroundBorderRadiusToken"/>
+            <stroke
+                width="?attr/somaShortcutBackgroundBorderWidthToken"
+                color="?attr/somaShortcutBackgroundBorderColorToken"/>
+        </shape>
+    </item>
+</selector>

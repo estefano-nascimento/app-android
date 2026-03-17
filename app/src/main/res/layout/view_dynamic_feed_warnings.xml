@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto"
+    orientation="1"
+    tag="layout/view_dynamic_feed_warnings_0"
+    layout_width="-1"
+    layout_height="80dp">
+    <LinearLayout
+        orientation="0"
+        layout_width="-2"
+        layout_height="-2"
+        layout_margin="@dimen/margin_24"
+        layout_centerHorizontal="true"
+        layout_centerVertical="true">
+        <ImageView
+            layout_gravity="0x10"
+            layout_width="-2"
+            layout_height="-2"
+            NOT_FOUND_0xb="@drawable/ic_feed_warning"/>
+        <TextView
+            textColor="@color/gray_light"
+            id="@+id/tvWarningMessage"
+            tag="binding_1"
+            layout_width="-1"
+            layout_height="-2"
+            layout_marginStart="@dimen/margin_24"
+            style="@style/XPTextAppearance.H6"/>
+    </LinearLayout>
+</RelativeLayout>

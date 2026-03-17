@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto"
+    orientation="0"
+    paddingTop="?attr/soma_spacing_inset_md"
+    layout_width="-1"
+    layout_height="-2"
+    paddingStart="?attr/soma_spacing_inset_md"
+    paddingEnd="?attr/soma_spacing_inset_md">
+    <com.xpinc.soma.cards.SomaCardRecommendation
+        theme="@style/XpTheme.Dark"
+        id="@+id/card"
+        layout_width="-1"
+        layout_height="-2"
+        NOT_FOUND_0x8="?attr/colorAccent"
+        NOT_FOUND_0x9="true"/>
+</LinearLayout>

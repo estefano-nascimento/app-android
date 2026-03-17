@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto"
+    layout_width="-1"
+    layout_height="-1">
+    <androidx.recyclerview.widget.RecyclerView
+        id="@+id/recyclerViewPendingItems"
+        layout_width="-1"
+        layout_height="0dp"
+        layout_marginTop="@dimen/margin_16"
+        layout_marginBottom="@dimen/margin_8"/>
+    <TextView
+        gravity="0x11"
+        id="@+id/textViewEmptyListState"
+        visibility="2"
+        layout_width="-1"
+        layout_height="-2"
+        layout_marginTop="?attr/soma_spacing_stack_xs"
+        text="@string/push_no_results_found"
+        NOT_FOUND_0x8="0"
+        NOT_FOUND_0x9="0"
+        NOT_FOUND_0xa="0"
+        NOT_FOUND_0xb="0"
+        style="@style/XPTextAppearance.H4"/>
+    <include
+        id="@+id/layoutDefaultError"
+        visibility="2"
+        layout="@layout/container_wallet_error_white"/>
+</androidx.constraintlayout.widget.ConstraintLayout>

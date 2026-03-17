@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto"
+    tag="layout/activity_transference_using_agency_and_account_0"
+    background="?attr/somaBackgroundColor"
+    layout_width="-1"
+    layout_height="-1">
+    <com.xpinc.soma.toolbar.SomaToolbar
+        id="@+id/toolbar"
+        layout_width="0dp"
+        layout_height="-2"
+        NOT_FOUND_0x8="0"
+        NOT_FOUND_0x9="0"
+        NOT_FOUND_0xb="0"
+        style="@style/Soma.Toolbar"/>
+    <com.xpinc.soma.toolbar.SomaProgressBar
+        id="@+id/somaProgressBar"
+        layout_width="0dp"
+        NOT_FOUND_0x8="0"
+        NOT_FOUND_0x9="0"
+        NOT_FOUND_0xa="@+id/toolbar"
+        style="@style/Soma.ProgressBar"/>
+    <androidx.fragment.app.FragmentContainerView
+        name="androidx.navigation.fragment.NavHostFragment"
+        id="@+id/transferenceUsingAgencyAndAccountNavHost"
+        background="?attr/soma_color_neutral_light_pure"
+        layout_width="0dp"
+        layout_height="0dp"
+        NOT_FOUND_0x6="true"
+        NOT_FOUND_0x7="0"
+        NOT_FOUND_0x8="0"
+        NOT_FOUND_0x9="0"
+        NOT_FOUND_0xa="@+id/somaProgressBar"
+        NOT_FOUND_0xc="@navigation/transference_using_agency_and_account_navigation"/>
+</androidx.constraintlayout.widget.ConstraintLayout>

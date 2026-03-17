@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto"
+    layout_width="-1"
+    layout_height="-1">
+    <androidx.constraintlayout.widget.ConstraintLayout
+        layout_width="-1"
+        layout_height="-2"
+        layout_marginLeft="?attr/soma_spacing_inline_xs"
+        layout_marginRight="?attr/soma_spacing_inline_xs"
+        layout_marginHorizontal="?attr/soma_spacing_inline_xs">
+        <com.xpinc.soma.typography.SomaTextView
+            id="@+id/title"
+            layout_width="-1"
+            layout_height="-2"
+            layout_marginTop="?attr/soma_spacing_stack_md"
+            NOT_FOUND_0xa="0"
+            style="@style/Soma.Heading2"/>
+        <com.xpinc.soma.typography.SomaTextView
+            textColor="?attr/soma_color_neutral_dark_1"
+            id="@+id/content"
+            paddingBottom="?attr/soma_spacing_stack_xs"
+            layout_width="-1"
+            layout_height="-2"
+            layout_marginTop="?attr/soma_spacing_stack_xs"
+            NOT_FOUND_0x9="@+id/title"
+            style="@style/Soma.Paragraph"/>
+    </androidx.constraintlayout.widget.ConstraintLayout>
+</ScrollView>

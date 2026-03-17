@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.google.android.material.internal.CheckableImageButton xmlns:android="http://schemas.android.com/apk/res/android"
+    layout_gravity="0x800013"
+    id="@+id/text_input_start_icon"
+    background="?attr/actionBarItemBackground"
+    layout_width="-2"
+    layout_height="-2"
+    minWidth="48dp"
+    minHeight="48dp"
+    layout_marginEnd="@dimen/mtrl_textinput_start_icon_margin_end"/>

@@ -1,0 +1,51 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:height="48dp"
+    android:width="79dp"
+    android:viewportWidth="79"
+    android:viewportHeight="48">
+    <path
+        android:fillColor="#f5f5f5"
+        android:pathData="M4,0L75,0A4,4 0,0 1,79 4L79,44A4,4 0,0 1,75 48L4,48A4,4 0,0 1,0 44L0,4A4,4 0,0 1,4 0z"/>
+    <path
+        android:fillColor="#030028"
+        android:pathData="M8,8h16v4h-16z"/>
+    <path
+        android:fillColor="#9090a9"
+        android:pathData="M8,22h8v4h-8z"/>
+    <path
+        android:fillColor="#9090a9"
+        android:pathData="M20,22h8v4h-8z"/>
+    <path
+        android:fillColor="#9090a9"
+        android:pathData="M32,22h8v4h-8z"/>
+    <path
+        android:fillColor="#9090a9"
+        android:pathData="M43,22h8v4h-8z"/>
+    <path
+        android:fillColor="#030028"
+        android:pathData="M63,36h8v4h-8z"/>
+    <path
+        android:fillColor="#190564"
+        android:pathData="M0,4C0,1.7909 1.7909,0 4,0H75C77.2091,0 79,1.7909 79,4V44C79,46.2091 77.2091,48 75,48H4C1.7909,48 0,46.2091 0,44V4Z"
+        android:strokeAlpha="0.8"
+        android:fillAlpha="0.8"/>
+    <path
+        android:fillColor="#e17a00"
+        android:pathData="M40,8L40,8A16,16 0,0 1,56 24L56,24A16,16 0,0 1,40 40L40,40A16,16 0,0 1,24 24L24,24A16,16 0,0 1,40 8z"/>
+    <path
+        android:fillColor="#00000000"
+        android:pathData="M44.6667,23.3335H35.3333C34.597,23.3335 34,23.9304 34,24.6668V29.3335C34,30.0699 34.597,30.6668 35.3333,30.6668H44.6667C45.403,30.6668 46,30.0699 46,29.3335V24.6668C46,23.9304 45.403,23.3335 44.6667,23.3335Z"
+        android:strokeColor="#ffffff"
+        android:strokeWidth="1.5"/>
+    <path
+        android:fillColor="#00000000"
+        android:pathData="M40,26V28"
+        android:strokeColor="#ffffff"
+        android:strokeWidth="1.5"/>
+    <path
+        android:fillColor="#00000000"
+        android:pathData="M36.6666,23.3335V20.6668C36.6666,19.7828 37.0178,18.9349 37.6429,18.3098C38.2681,17.6847 39.1159,17.3335 40,17.3335C40.884,17.3335 41.7319,17.6847 42.357,18.3098C42.9821,18.9349 43.3333,19.7828 43.3333,20.6668V23.3335"
+        android:strokeColor="#ffffff"
+        android:strokeWidth="1.5"/>
+</vector>

@@ -1,0 +1,93 @@
+package kotlinx.coroutines.flow;
+
+import kotlin.Metadata;
+import kotlin.jvm.internal.Ref;
+
+/* JADX INFO: loaded from: classes5.dex */
+@Metadata(d1 = {"\u0000\f\n\u0002\b\u0002\n\u0002\u0010\u0002\n\u0002\b\u0002\u0010\u0003\u001a\u00020\u0002\"\u0004\b\u0000\u0010\u00002\u0006\u0010\u0001\u001a\u00028\u0000H\u008a@¢\u0006\u0004\b\u0003\u0010\u0004"}, d2 = {"T", "p0", "", "emit", "(Ljava/lang/Object;Lkotlin/coroutines/Continuation;)Ljava/lang/Object;"}, k = 3, mv = {1, 8, 0}, xi = 48)
+final class FlowKt__LimitKt$take$2$1<T> implements FlowCollector {
+    final /* synthetic */ Ref.IntRef $ColorUtils;
+    final /* synthetic */ int $FlutterError;
+    final /* synthetic */ FlowCollector<T> $IsEnabledMessage;
+
+    /* JADX WARN: Removed duplicated region for block: B:7:0x0014  */
+    @Override // kotlinx.coroutines.flow.FlowCollector
+    /*
+        Code decompiled incorrectly, please refer to instructions dump.
+        To view partially-correct code enable 'Show inconsistent code' option in preferences
+    */
+    public final java.lang.Object emit(T r6, kotlin.coroutines.Continuation<? super kotlin.Unit> r7) {
+        /*
+            r5 = this;
+            boolean r0 = r7 instanceof kotlinx.coroutines.flow.FlowKt__LimitKt$take$2$1$emit$1
+            if (r0 == 0) goto L14
+            r0 = r7
+            kotlinx.coroutines.flow.FlowKt__LimitKt$take$2$1$emit$1 r0 = (kotlinx.coroutines.flow.FlowKt__LimitKt$take$2$1$emit$1) r0
+            int r1 = r0.IsEnabledMessageCompanion
+            r2 = -2147483648(0xffffffff80000000, float:-0.0)
+            r1 = r1 & r2
+            if (r1 == 0) goto L14
+            int r7 = r0.IsEnabledMessageCompanion
+            int r7 = r7 + r2
+            r0.IsEnabledMessageCompanion = r7
+            goto L19
+        L14:
+            kotlinx.coroutines.flow.FlowKt__LimitKt$take$2$1$emit$1 r0 = new kotlinx.coroutines.flow.FlowKt__LimitKt$take$2$1$emit$1
+            r0.<init>(r5, r7)
+        L19:
+            java.lang.Object r7 = r0.FlutterError
+            java.lang.Object r1 = kotlin.coroutines.intrinsics.IntrinsicsKt.getCOROUTINE_SUSPENDED()
+            int r2 = r0.IsEnabledMessageCompanion
+            r3 = 2
+            r4 = 1
+            if (r2 == 0) goto L39
+            if (r2 == r4) goto L35
+            if (r2 != r3) goto L2d
+            kotlin.ResultKt.throwOnFailure(r7)
+            goto L64
+        L2d:
+            java.lang.IllegalStateException r6 = new java.lang.IllegalStateException
+            java.lang.String r7 = "call to 'resume' before 'invoke' with coroutine"
+            r6.<init>(r7)
+            throw r6
+        L35:
+            kotlin.ResultKt.throwOnFailure(r7)
+            goto L56
+        L39:
+            kotlin.ResultKt.throwOnFailure(r7)
+            kotlin.jvm.internal.Ref$IntRef r7 = r5.$ColorUtils
+            int r2 = r7.element
+            int r2 = r2 + r4
+            r7.element = r2
+            kotlin.jvm.internal.Ref$IntRef r7 = r5.$ColorUtils
+            int r7 = r7.element
+            int r2 = r5.$FlutterError
+            if (r7 >= r2) goto L59
+            kotlinx.coroutines.flow.FlowCollector<T> r7 = r5.$IsEnabledMessage
+            r0.IsEnabledMessageCompanion = r4
+            java.lang.Object r6 = r7.emit(r6, r0)
+            if (r6 != r1) goto L56
+            return r1
+        L56:
+            kotlin.Unit r6 = kotlin.Unit.INSTANCE
+            return r6
+        L59:
+            kotlinx.coroutines.flow.FlowCollector<T> r7 = r5.$IsEnabledMessage
+            r0.IsEnabledMessageCompanion = r3
+            java.lang.Object r6 = kotlinx.coroutines.flow.FlowKt__LimitKt.IsEnabledMessageCompanion(r7, r6, r0)
+            if (r6 != r1) goto L64
+            return r1
+        L64:
+            kotlin.Unit r6 = kotlin.Unit.INSTANCE
+            return r6
+        */
+        throw new UnsupportedOperationException("Method not decompiled: kotlinx.coroutines.flow.FlowKt__LimitKt$take$2$1.emit(java.lang.Object, kotlin.coroutines.Continuation):java.lang.Object");
+    }
+
+    /* JADX WARN: Multi-variable type inference failed */
+    FlowKt__LimitKt$take$2$1(Ref.IntRef intRef, int i, FlowCollector<? super T> flowCollector) {
+        this.$ColorUtils = intRef;
+        this.$FlutterError = i;
+        this.$IsEnabledMessage = flowCollector;
+    }
+}

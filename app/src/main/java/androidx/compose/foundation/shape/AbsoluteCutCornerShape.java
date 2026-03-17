@@ -1,0 +1,70 @@
+package androidx.compose.foundation.shape;
+
+import androidx.compose.ui.geometry.Size;
+import androidx.compose.ui.geometry.SizeKt;
+import androidx.compose.ui.graphics.AndroidPath_androidKt;
+import androidx.compose.ui.graphics.Outline;
+import androidx.compose.ui.graphics.Path;
+import androidx.compose.ui.unit.LayoutDirection;
+import kotlin.Metadata;
+import kotlin.jvm.internal.Intrinsics;
+
+/* JADX INFO: loaded from: classes6.dex */
+@Metadata(d1 = {"\u0000D\n\u0002\u0018\u0002\n\u0002\u0018\u0002\n\u0002\u0018\u0002\n\u0002\b\u0006\n\u0002\u0018\u0002\n\u0002\u0010\u0007\n\u0000\n\u0002\u0018\u0002\n\u0000\n\u0002\u0018\u0002\n\u0002\b\u0002\n\u0002\u0010\u0000\n\u0002\u0010\u000b\n\u0002\b\u0002\n\u0002\u0010\b\n\u0002\b\u0002\n\u0002\u0010\u000e\n\u0002\b\u0002\u0018\u00002\u00020\u0001B'\u0012\u0006\u0010\u0003\u001a\u00020\u0002\u0012\u0006\u0010\u0004\u001a\u00020\u0002\u0012\u0006\u0010\u0005\u001a\u00020\u0002\u0012\u0006\u0010\u0006\u001a\u00020\u0002¢\u0006\u0004\b\u0007\u0010\bJB\u0010\u000f\u001a\u00020\u000e2\u0006\u0010\u0003\u001a\u00020\t2\u0006\u0010\u0004\u001a\u00020\n2\u0006\u0010\u0005\u001a\u00020\n2\u0006\u0010\u0006\u001a\u00020\n2\u0006\u0010\u000b\u001a\u00020\n2\u0006\u0010\r\u001a\u00020\fH\u0016ø\u0001\u0000¢\u0006\u0004\b\u000f\u0010\u0010J\u001a\u0010\u0013\u001a\u00020\u00122\b\u0010\u0003\u001a\u0004\u0018\u00010\u0011H\u0096\u0002¢\u0006\u0004\b\u0013\u0010\u0014J\u000f\u0010\u0016\u001a\u00020\u0015H\u0016¢\u0006\u0004\b\u0016\u0010\u0017J\u000f\u0010\u0019\u001a\u00020\u0018H\u0016¢\u0006\u0004\b\u0019\u0010\u001a\u0082\u0002\u0007\n\u0005\b¡\u001e0\u0001"}, d2 = {"Landroidx/compose/foundation/shape/AbsoluteCutCornerShape;", "Landroidx/compose/foundation/shape/CornerBasedShape;", "Landroidx/compose/foundation/shape/CornerSize;", "p0", "p1", "p2", "p3", "<init>", "(Landroidx/compose/foundation/shape/CornerSize;Landroidx/compose/foundation/shape/CornerSize;Landroidx/compose/foundation/shape/CornerSize;Landroidx/compose/foundation/shape/CornerSize;)V", "Landroidx/compose/ui/geometry/Size;", "", "p4", "Landroidx/compose/ui/unit/LayoutDirection;", "p5", "Landroidx/compose/ui/graphics/Outline;", "FlutterError", "(JFFFFLandroidx/compose/ui/unit/LayoutDirection;)Landroidx/compose/ui/graphics/Outline;", "", "", "equals", "(Ljava/lang/Object;)Z", "", "hashCode", "()I", "", "toString", "()Ljava/lang/String;"}, k = 1, mv = {1, 8, 0}, xi = 48)
+public final class AbsoluteCutCornerShape extends CornerBasedShape {
+    private AbsoluteCutCornerShape(CornerSize cornerSize, CornerSize cornerSize2, CornerSize cornerSize3, CornerSize cornerSize4) {
+        super(cornerSize, cornerSize2, cornerSize3, cornerSize4);
+    }
+
+    @Override // androidx.compose.foundation.shape.CornerBasedShape
+    public final Outline FlutterError(long p0, float p1, float p2, float p3, float p4, LayoutDirection p5) {
+        if (p1 + p2 + p4 + p3 == 0.0f) {
+            return new Outline.Rectangle(SizeKt.FlutterError(p0));
+        }
+        Path pathColorUtilsCompanion = AndroidPath_androidKt.ColorUtilsCompanion();
+        pathColorUtilsCompanion.IsEnabledMessage(0.0f, p1);
+        pathColorUtilsCompanion.ColorUtilsCompanion(p1, 0.0f);
+        pathColorUtilsCompanion.ColorUtilsCompanion(Size.IsEnabledMessage(p0) - p2, 0.0f);
+        pathColorUtilsCompanion.ColorUtilsCompanion(Size.IsEnabledMessage(p0), p2);
+        pathColorUtilsCompanion.ColorUtilsCompanion(Size.IsEnabledMessage(p0), Size.FlutterError(p0) - p3);
+        pathColorUtilsCompanion.ColorUtilsCompanion(Size.IsEnabledMessage(p0) - p3, Size.FlutterError(p0));
+        pathColorUtilsCompanion.ColorUtilsCompanion(p4, Size.FlutterError(p0));
+        pathColorUtilsCompanion.ColorUtilsCompanion(0.0f, Size.FlutterError(p0) - p4);
+        pathColorUtilsCompanion.ColorUtilsCompanion();
+        return new Outline.Generic(pathColorUtilsCompanion);
+    }
+
+    public final String toString() {
+        StringBuilder sb = new StringBuilder("AbsoluteCutCornerShape(topLeft = ");
+        sb.append(getColorUtilsCompanion());
+        sb.append(", topRight = ");
+        sb.append(getFlutterError());
+        sb.append(", bottomRight = ");
+        sb.append(getColorUtils());
+        sb.append(", bottomLeft = ");
+        sb.append(getIsEnabledMessageCompanion());
+        sb.append(')');
+        return sb.toString();
+    }
+
+    public final boolean equals(Object p0) {
+        if (this == p0) {
+            return true;
+        }
+        if (!(p0 instanceof AbsoluteCutCornerShape)) {
+            return false;
+        }
+        AbsoluteCutCornerShape absoluteCutCornerShape = (AbsoluteCutCornerShape) p0;
+        return Intrinsics.areEqual(getColorUtilsCompanion(), absoluteCutCornerShape.getColorUtilsCompanion()) && Intrinsics.areEqual(getFlutterError(), absoluteCutCornerShape.getFlutterError()) && Intrinsics.areEqual(getColorUtils(), absoluteCutCornerShape.getColorUtils()) && Intrinsics.areEqual(getIsEnabledMessageCompanion(), absoluteCutCornerShape.getIsEnabledMessageCompanion());
+    }
+
+    public final int hashCode() {
+        int iHashCode = getColorUtilsCompanion().hashCode();
+        return (((((iHashCode * 31) + getFlutterError().hashCode()) * 31) + getColorUtils().hashCode()) * 31) + getIsEnabledMessageCompanion().hashCode();
+    }
+
+    @Override // androidx.compose.foundation.shape.CornerBasedShape
+    public final /* synthetic */ CornerBasedShape FlutterError(CornerSize cornerSize, CornerSize cornerSize2, CornerSize cornerSize3, CornerSize cornerSize4) {
+        return new AbsoluteCutCornerShape(cornerSize, cornerSize2, cornerSize3, cornerSize4);
+    }
+}

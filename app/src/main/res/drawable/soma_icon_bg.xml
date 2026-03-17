@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<selector xmlns:android="http://schemas.android.com/apk/res/android">
+    <item>
+        <shape shape="0">
+            <size
+                height="@dimen/icon_default"
+                width="@dimen/icon_default"/>
+            <corners radius="?attr/soma_border_radius_small"/>
+            <solid color="?attr/soma_color_brand_pure"/>
+        </shape>
+    </item>
+</selector>

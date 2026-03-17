@@ -1,0 +1,44 @@
+package com.google.android.gms.internal.gtm;
+
+/* JADX INFO: loaded from: classes9.dex */
+public final class zzyp extends zzuz<zzyp, zzym> implements zzwl {
+    private static final zzyp zza;
+    private byte zzf = 2;
+    private zzvh<zzyo> zze = zzag();
+
+    static {
+        zzyp zzypVar = new zzyp();
+        zza = zzypVar;
+        zzuz.zzak(zzyp.class, zzypVar);
+    }
+
+    private zzyp() {
+    }
+
+    @Override // com.google.android.gms.internal.gtm.zzuz
+    protected final Object zzb(int i, Object obj, Object obj2) {
+        int i2 = i - 1;
+        if (i2 == 0) {
+            return Byte.valueOf(this.zzf);
+        }
+        if (i2 == 2) {
+            return zzaj(zza, "\u0001\u0001\u0000\u0000\u0001\u0001\u0001\u0000\u0001\u0001\u0001Л", new Object[]{"zze", zzyo.class});
+        }
+        if (i2 == 3) {
+            return new zzyp();
+        }
+        zzyj zzyjVar = null;
+        if (i2 == 4) {
+            return new zzym(zzyjVar);
+        }
+        if (i2 == 5) {
+            return zza;
+        }
+        this.zzf = obj != null ? (byte) 1 : (byte) 0;
+        return null;
+    }
+
+    public static zzyp zze() {
+        return zza;
+    }
+}

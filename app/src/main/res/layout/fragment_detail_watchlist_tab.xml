@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto"
+    orientation="1"
+    tag="layout/fragment_detail_watchlist_tab_0"
+    layout_width="-1"
+    layout_height="-2">
+    <com.xpinc.soma.tablayout.SomaTabLayout
+        id="@+id/tabLayoutWatchlistDetail"
+        background="@drawable/tab_layout_divider"
+        layout_width="-1"
+        layout_height="-2"
+        NOT_FOUND_0x7="0"
+        NOT_FOUND_0x8="0"
+        NOT_FOUND_0xa="0"
+        NOT_FOUND_0xb="?android:attr/textColorPrimary"
+        NOT_FOUND_0xc="0"
+        NOT_FOUND_0xd="?android:attr/textColorPrimary"
+        NOT_FOUND_0xe="?android:attr/textColorSecondary"
+        style="@style/Soma.TabLayout"/>
+    <br.com.xpinc.stock.widget.xpviewcomponents.XPViewPager
+        id="@+id/viewPagerWatchlistDetail"
+        layout_width="-1"
+        layout_height="-1"
+        NOT_FOUND_0x6="0"
+        NOT_FOUND_0x7="0"
+        NOT_FOUND_0x8="0"
+        NOT_FOUND_0x9="@+id/tabLayoutStockMarket"/>
+</LinearLayout>

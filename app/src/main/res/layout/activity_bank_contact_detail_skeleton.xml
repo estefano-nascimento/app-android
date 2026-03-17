@@ -1,0 +1,52 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.facebook.shimmer.ShimmerFrameLayout xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto"
+    layout_width="-1"
+    layout_height="-1"
+    NOT_FOUND_0xc="true"
+    NOT_FOUND_0xd="0.5">
+    <LinearLayout
+        orientation="1"
+        layout_width="-1"
+        layout_height="-1">
+        <View
+            layout_gravity="0x11"
+            id="@+id/titleSkeleton"
+            background="@drawable/soma_xp_cell_circle_skeleton"
+            layout_width="64dp"
+            layout_height="64dp"
+            NOT_FOUND_0x7="0"
+            NOT_FOUND_0x9="0"
+            NOT_FOUND_0xb="0"/>
+        <View
+            layout_gravity="0x11"
+            id="@+id/view2"
+            background="?attr/soma_color_neutral_light_1"
+            layout_width="194dp"
+            layout_height="21dp"
+            layout_marginTop="?attr/soma_spacing_inline_sm"
+            NOT_FOUND_0x9="0"
+            NOT_FOUND_0xa="@+id/titleSkeleton"/>
+        <View
+            layout_gravity="0x11"
+            id="@+id/fieldSkeleton"
+            background="?attr/soma_color_neutral_light_1"
+            layout_width="103dp"
+            layout_height="16dp"
+            layout_marginTop="?attr/soma_spacing_inline_xxs"
+            NOT_FOUND_0x7="0"
+            NOT_FOUND_0x8="0"
+            NOT_FOUND_0x9="0"
+            NOT_FOUND_0xa="@+id/view2"/>
+        <View
+            layout_gravity="0x11"
+            id="@+id/fieldSkeleton3"
+            background="?attr/soma_color_neutral_light_1"
+            layout_width="90dp"
+            layout_height="16dp"
+            layout_marginTop="?attr/soma_spacing_inline_sm"
+            NOT_FOUND_0xa="@+id/view2"/>
+        <include layout="@layout/skeleton_soma_xp_cell_list_with_icon_two_line_default"/>
+        <include layout="@layout/skeleton_soma_xp_cell_list_with_icon_two_line_default"/>
+        <include layout="@layout/skeleton_soma_xp_cell_list_with_icon_two_line_default"/>
+    </LinearLayout>
+</com.facebook.shimmer.ShimmerFrameLayout>

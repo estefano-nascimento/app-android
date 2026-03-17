@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto"
+    orientation="1"
+    layout_width="-1"
+    layout_height="-1">
+    <TextView
+        textColor="?android:attr/textColorPrimary"
+        id="@+id/textFilter"
+        background="@drawable/border_bottom_yellow"
+        layout_width="-2"
+        layout_height="-2"
+        layout_marginTop="@dimen/margin_24"
+        NOT_FOUND_0x9="0"
+        NOT_FOUND_0xa="0"
+        NOT_FOUND_0xb="1"
+        NOT_FOUND_0xd="0"
+        NOT_FOUND_0xe="0"
+        style="@style/XPTextAppearance.H5"/>
+    <ImageView
+        layout_width="12dp"
+        layout_height="12dp"
+        contentDescription="@null"
+        layout_marginStart="@dimen/margin_8"
+        NOT_FOUND_0x9="@+id/textFilter"
+        NOT_FOUND_0xc="@+id/textFilter"
+        NOT_FOUND_0xe="@+id/textFilter"
+        NOT_FOUND_0xf="@drawable/ic_arrow_down"/>
+</androidx.constraintlayout.widget.ConstraintLayout>

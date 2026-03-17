@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto"
+    orientation="1"
+    layout_width="-1"
+    layout_height="-1">
+    <ViewFlipper
+        id="@+id/viewFlipperDynamic"
+        layout_width="-1"
+        layout_height="-2">
+        <androidx.constraintlayout.widget.ConstraintLayout
+            layout_width="-1"
+            layout_height="-2">
+            <include
+                id="@+id/toolbarDynamic"
+                layout_width="0dp"
+                layout_height="-2"
+                NOT_FOUND_0x4="0"
+                NOT_FOUND_0x5="0"
+                NOT_FOUND_0x7="0"
+                layout="@layout/toolbar_white"/>
+            <androidx.recyclerview.widget.RecyclerView
+                id="@+id/recyclerViewDynamic"
+                layout_width="-1"
+                layout_height="-2"
+                NOT_FOUND_0x6="@+id/toolbarDynamic"/>
+        </androidx.constraintlayout.widget.ConstraintLayout>
+        <include
+            id="@+id/containerError"
+            layout="@layout/container_wallet_error_white"/>
+    </ViewFlipper>
+</ScrollView>

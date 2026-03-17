@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto"
+    theme="@style/ProductOperationFlowTheme.Light"
+    gravity="0x10"
+    orientation="1"
+    padding="0x7f070314"
+    layout_width="-1"
+    layout_height="-1">
+    <ImageView
+        id="@+id/imageView"
+        layout_width="24dp"
+        layout_height="24dp"
+        NOT_FOUND_0xc="@drawable/ic_info_deprecated"
+        NOT_FOUND_0xd="@color/black_xp"/>
+    <TextView
+        id="@+id/textView5"
+        layout_width="-1"
+        layout_height="-2"
+        layout_marginTop="@dimen/margin_24"
+        text="@string/fragment_internet_failure_message"
+        style="@style/XPTextAppearance.H2"/>
+    <TextView
+        textColor="@color/deprecated_gray_13"
+        id="@+id/textView4"
+        layout_width="-1"
+        layout_height="-2"
+        layout_marginTop="@dimen/margin_16"
+        text="@string/fragment_failure_verify_connection"
+        style="@style/XPTextAppearance.H4"/>
+    <br.com.xp.components.XPUnderButton
+        id="@+id/buttonContainerErrorTryAgain"
+        layout_width="-2"
+        layout_height="-2"
+        layout_marginTop="@dimen/margin_32"
+        NOT_FOUND_0xa="@string/fragment_failure_message_try_again_button"
+        NOT_FOUND_0xb="16"/>
+</LinearLayout>

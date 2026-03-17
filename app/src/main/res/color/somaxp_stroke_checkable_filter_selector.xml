@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<selector xmlns:android="http://schemas.android.com/apk/res/android">
+    <item
+        state_checked="true"
+        color="?attr/soma_color_neutral_light_pure"/>
+    <item color="?attr/soma_color_neutral_dark_pure"/>
+</selector>

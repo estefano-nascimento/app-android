@@ -1,0 +1,23 @@
+{
+  "data":
+  [
+    {"key":"AccountItem",
+      "title" : "Extrato",
+      "value": {
+        "action" : "appxpinvestimentos://statement"
+      }
+    },
+    {"key":"AccountItem",
+      "title" : "Dados para depósito",
+      "value": {
+        "action" : "appxpinvestimentos://ted"
+      }
+    },
+    {"key":"AccountItem",
+      "title" : "Saldo projetado",
+      "value": {
+        "action" : "appxpinvestimentos://projected"
+      }
+    }
+  ]
+}

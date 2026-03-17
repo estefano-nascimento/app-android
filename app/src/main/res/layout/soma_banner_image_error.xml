@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto"
+    gravity="0x11"
+    orientation="1"
+    id="@+id/soma_banner_error_container"
+    visibility="0"
+    layout_width="-1"
+    layout_height="@dimen/soma_banner_container_height">
+    <androidx.appcompat.widget.AppCompatImageView
+        id="@+id/soma_banner_error_refresh"
+        layout_width="-2"
+        layout_height="-2"
+        importantForAccessibility="2"/>
+    <com.xpinc.soma.typography.SomaTextView
+        gravity="0x11"
+        id="@+id/soma_banner_error_message"
+        layout_width="-2"
+        layout_height="-2"
+        text="@string/soma_banner_error_description"/>
+</LinearLayout>

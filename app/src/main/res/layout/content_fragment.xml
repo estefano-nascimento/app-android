@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto"
+    background="?attr/somaBackgroundColor"
+    layout_width="-1"
+    layout_height="-2">
+    <com.xpinc.soma.typography.SomaTextView
+        id="@+id/title"
+        layout_width="-2"
+        layout_height="-2"
+        layout_marginStart="@dimen/soma_spacing_stack_xs"
+        NOT_FOUND_0xc="0"
+        NOT_FOUND_0xe="0"
+        style="@style/Soma.Heading.4"/>
+    <androidx.recyclerview.widget.RecyclerView
+        orientation="0"
+        id="@+id/contentItems"
+        clipToPadding="false"
+        layout_width="-1"
+        layout_height="-1"
+        layout_marginTop="?attr/soma_spacing_stack_xs"
+        layout_marginStart="?attr/soma_spacing_stack_xs"
+        layout_marginEnd="?attr/soma_spacing_stack_xxs"
+        nestedScrollingEnabled="false"
+        NOT_FOUND_0xa="androidx.recyclerview.widget.LinearLayoutManager"
+        NOT_FOUND_0xb="0"
+        NOT_FOUND_0xc="0"
+        NOT_FOUND_0xd="@+id/title"/>
+    <include
+        id="@+id/loadingContainer"
+        layout_width="-1"
+        layout_height="-2"
+        NOT_FOUND_0xb="0"
+        NOT_FOUND_0xc="0"
+        NOT_FOUND_0xe="0"
+        layout="@layout/content_loading"/>
+    <include
+        id="@+id/errorContainer"
+        layout_width="-1"
+        layout_height="-2"
+        layout_marginTop="?attr/soma_spacing_stack_xs"
+        NOT_FOUND_0xc="0"
+        NOT_FOUND_0xd="@+id/title"
+        layout="@layout/content_error"/>
+</androidx.constraintlayout.widget.ConstraintLayout>

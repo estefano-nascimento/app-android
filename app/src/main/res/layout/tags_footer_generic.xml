@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto"
+    layout_gravity="0x11"
+    orientation="0"
+    id="@+id/relative_footer"
+    background="#fafafafa"
+    paddingTop="@dimen/margin_24"
+    paddingBottom="@dimen/margin_24"
+    layout_width="-1"
+    layout_height="-2"
+    paddingStart="@dimen/margin_32"
+    paddingEnd="@dimen/margin_32">
+    <br.com.xp.components.XPTagsFilterButton
+        id="@+id/buttonRenda"
+        layout_width="132dp"
+        layout_height="@dimen/button_large_height"
+        foreground="?android:attr/selectableItemBackground"
+        layout_centerVertical="true"
+        layout_alignParentStart="true"
+        NOT_FOUND_0xd="true"
+        NOT_FOUND_0xe="Renda Fixa"
+        NOT_FOUND_0xf="16"
+        NOT_FOUND_0x10="0.14"/>
+</RelativeLayout>

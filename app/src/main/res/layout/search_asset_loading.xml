@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto"
+    id="@+id/containerLoading"
+    background="?attr/soma_color_neutral_light_pure"
+    layout_width="-1"
+    layout_height="-1">
+    <com.xpinc.soma.cells.cell.SomaCellSkeleton
+        id="@+id/shimmeringCell1"
+        layout_width="-1"
+        layout_height="-2"
+        NOT_FOUND_0x4="0"
+        NOT_FOUND_0x5="0"
+        NOT_FOUND_0x7="0"
+        NOT_FOUND_0x8="3"/>
+    <com.xpinc.soma.cells.cell.SomaCellSkeleton
+        id="@+id/shimmeringCell2"
+        layout_width="-1"
+        layout_height="-2"
+        NOT_FOUND_0x4="0"
+        NOT_FOUND_0x5="0"
+        NOT_FOUND_0x6="@+id/shimmeringCell1"
+        NOT_FOUND_0x8="3"/>
+    <com.xpinc.soma.cells.cell.SomaCellSkeleton
+        id="@+id/shimmeringCell3"
+        layout_width="-1"
+        layout_height="-2"
+        NOT_FOUND_0x4="0"
+        NOT_FOUND_0x5="0"
+        NOT_FOUND_0x6="@+id/shimmeringCell2"
+        NOT_FOUND_0x8="3"/>
+    <com.xpinc.soma.cells.cell.SomaCellSkeleton
+        id="@+id/shimmeringCell4"
+        layout_width="-1"
+        layout_height="-2"
+        NOT_FOUND_0x4="0"
+        NOT_FOUND_0x5="0"
+        NOT_FOUND_0x6="@+id/shimmeringCell3"
+        NOT_FOUND_0x8="3"/>
+</androidx.constraintlayout.widget.ConstraintLayout>

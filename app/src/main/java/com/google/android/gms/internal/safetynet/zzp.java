@@ -1,0 +1,29 @@
+package com.google.android.gms.internal.safetynet;
+
+import com.google.android.gms.common.api.Status;
+import com.google.android.gms.safetynet.SafetyNetApi;
+
+/* JADX INFO: loaded from: classes9.dex */
+final class zzp implements SafetyNetApi.AttestationResult {
+    private final Status zza;
+    private final com.google.android.gms.safetynet.zza zzb;
+
+    @Override // com.google.android.gms.common.api.Result
+    public final Status getStatus() {
+        return this.zza;
+    }
+
+    @Override // com.google.android.gms.safetynet.SafetyNetApi.AttestationResult
+    public final String getJwsResult() {
+        com.google.android.gms.safetynet.zza zzaVar = this.zzb;
+        if (zzaVar == null) {
+            return null;
+        }
+        return zzaVar.zza();
+    }
+
+    public zzp(Status status, com.google.android.gms.safetynet.zza zzaVar) {
+        this.zza = status;
+        this.zzb = zzaVar;
+    }
+}

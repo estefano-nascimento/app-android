@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto"
+    orientation="1"
+    id="@+id/root"
+    layout_width="-1"
+    layout_height="-2">
+    <LinearLayout
+        orientation="0"
+        layout_width="-1"
+        layout_height="-2">
+        <androidx.appcompat.widget.AppCompatImageView
+            id="@+id/imageViewIcon"
+            layout_width="-2"
+            layout_height="-2"
+            NOT_FOUND_0x8="@drawable/ic_sm_info_fill"/>
+        <com.xpinc.soma.typography.SomaTextView
+            gravity="0x10"
+            layout_gravity="0x10"
+            id="@+id/textViewText"
+            layout_width="-1"
+            layout_height="-2"
+            layout_marginStart="?attr/soma_spacing_inline_xxs"
+            style="@style/SomaXp.Heading6"/>
+    </LinearLayout>
+    <View
+        id="@+id/divider"
+        layout_width="-2"
+        layout_height="?attr/soma_border_width_thin"
+        layout_marginTop="?attr/soma_spacing_stack_xs"/>
+</LinearLayout>

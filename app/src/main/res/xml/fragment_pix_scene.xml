@@ -1,0 +1,220 @@
+<?xml version="1.0" encoding="utf-8"?>
+<MotionScene xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <ConstraintSet android:id="@+id/pixStart">
+        <Constraint android:id="@+id/imageViewIconPay">
+            <Layout
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                app:layout_constraintCircle="@+id/imageViewPixIcon"
+                app:layout_constraintCircleAngle="45"
+                app:layout_constraintCircleRadius="0x7f070132"/>
+            <Motion app:pathMotionArc="startHorizontal"/>
+        </Constraint>
+        <Constraint
+            android:id="@+id/imageViewEllipse"
+            android:layout_width="0dp"
+            android:layout_height="404dp"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toTopOf="@+id/somaTextViewParagraph">
+            <Layout
+                android:layout_width="0dp"
+                android:layout_height="404dp"
+                app:layout_constraintEnd_toEndOf="parent"
+                app:layout_constraintStart_toStartOf="parent"
+                app:layout_constraintTop_toTopOf="@+id/somaTextViewParagraph"/>
+        </Constraint>
+        <Constraint
+            android:id="@+id/imageViewDarkFade"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            app:layout_constraintTop_toTopOf="@+id/imageViewEllipse">
+            <Layout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:scaleType="fitXY"
+                app:layout_constraintTop_toTopOf="@+id/imageViewEllipse"/>
+        </Constraint>
+        <Constraint android:id="@+id/imageViewPixIcon">
+            <Layout
+                android:layout_width="110dp"
+                android:layout_height="110dp"
+                android:layout_marginTop="8dp"
+                android:layout_marginStart="6dp"
+                app:layout_constraintBottom_toBottomOf="@+id/imageViewEllipse"
+                app:layout_constraintEnd_toEndOf="@+id/imageViewEllipse"
+                app:layout_constraintStart_toStartOf="@+id/imageViewEllipse"
+                app:layout_constraintTop_toTopOf="@+id/imageViewEllipse"/>
+            <Motion app:pathMotionArc="startVertical"/>
+        </Constraint>
+        <Constraint android:id="@+id/imageViewDollarSign">
+            <Layout
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                app:layout_constraintCircle="@+id/imageViewPixIcon"
+                app:layout_constraintCircleAngle="15"
+                app:layout_constraintCircleRadius="0x7f070359"/>
+            <Motion app:pathMotionArc="startHorizontal"/>
+        </Constraint>
+        <Constraint android:id="@+id/imageViewIconCash">
+            <Layout
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                app:layout_constraintCircle="@+id/imageViewPixIcon"
+                app:layout_constraintCircleAngle="270"
+                app:layout_constraintCircleRadius="0x7f070508"/>
+            <Motion app:pathMotionArc="startVertical"/>
+        </Constraint>
+        <Constraint android:id="@+id/imageViewIconTransfer">
+            <Layout
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                app:layout_constraintCircle="@+id/imageViewPixIcon"
+                app:layout_constraintCircleAngle="300"
+                app:layout_constraintCircleRadius="0x7f070356"/>
+            <Motion app:pathMotionArc="startVertical"/>
+        </Constraint>
+        <Constraint android:id="@+id/imageViewIconExternalLink">
+            <Layout
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                app:layout_constraintCircle="@+id/imageViewPixIcon"
+                app:layout_constraintCircleAngle="45"
+                app:layout_constraintCircleRadius="0x7f070138"/>
+            <Motion app:pathMotionArc="startHorizontal"/>
+        </Constraint>
+        <Constraint android:id="@+id/imageViewRetangle">
+            <Layout
+                android:layout_width="0dp"
+                android:layout_height="0dp"
+                android:layout_marginStart="16dp"
+                android:layout_marginEnd="16dp"
+                app:layout_constraintEnd_toEndOf="parent"
+                app:layout_constraintStart_toStartOf="parent"
+                app:layout_constraintTop_toBottomOf="parent"/>
+            <PropertySet android:alpha="1"/>
+        </Constraint>
+    </ConstraintSet>
+    <ConstraintSet android:id="@+id/pixEnd">
+        <Constraint
+            android:id="@+id/imageViewEllipse"
+            android:layout_width="0dp"
+            android:layout_height="404dp"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toTopOf="@+id/somaTextViewParagraph">
+            <Layout
+                android:layout_width="0dp"
+                android:layout_height="404dp"
+                app:layout_constraintEnd_toEndOf="parent"
+                app:layout_constraintStart_toStartOf="parent"
+                app:layout_constraintTop_toTopOf="@+id/somaTextViewParagraph"/>
+        </Constraint>
+        <Constraint
+            android:id="@+id/imageViewDarkFade"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            app:layout_constraintTop_toTopOf="@+id/imageViewEllipse">
+            <Layout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:scaleType="fitXY"
+                app:layout_constraintTop_toTopOf="@+id/imageViewEllipse"/>
+        </Constraint>
+        <Constraint android:id="@+id/imageViewPixIcon">
+            <Layout
+                android:layout_width="110dp"
+                android:layout_height="110dp"
+                android:layout_marginTop="8dp"
+                android:layout_marginStart="6dp"
+                app:layout_constraintBottom_toBottomOf="@+id/imageViewEllipse"
+                app:layout_constraintEnd_toEndOf="@+id/imageViewEllipse"
+                app:layout_constraintStart_toStartOf="@+id/imageViewEllipse"
+                app:layout_constraintTop_toTopOf="@+id/imageViewEllipse"/>
+            <Motion app:pathMotionArc="startVertical"/>
+        </Constraint>
+        <Constraint android:id="@+id/imageViewIconPay">
+            <Layout
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                app:layout_constraintCircle="@+id/imageViewPixIcon"
+                app:layout_constraintCircleAngle="180"
+                app:layout_constraintCircleRadius="0x7f070133"/>
+            <Motion app:pathMotionArc="startHorizontal"/>
+        </Constraint>
+        <Constraint android:id="@+id/imageViewDollarSign">
+            <Layout
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                app:layout_constraintCircle="@+id/imageViewPixIcon"
+                app:layout_constraintCircleAngle="180"
+                app:layout_constraintCircleRadius="0x7f070357"/>
+        </Constraint>
+        <Constraint android:id="@+id/imageViewIconCash">
+            <Layout
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                app:layout_constraintCircle="@+id/imageViewPixIcon"
+                app:layout_constraintCircleAngle="180"
+                app:layout_constraintCircleRadius="0x7f070509"/>
+        </Constraint>
+        <Constraint android:id="@+id/imageViewIconTransfer">
+            <Layout
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                app:layout_constraintCircle="@+id/imageViewPixIcon"
+                app:layout_constraintCircleAngle="0"
+                app:layout_constraintCircleRadius="0x7f070358"/>
+        </Constraint>
+        <Constraint android:id="@+id/imageViewIconExternalLink">
+            <Layout
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                app:layout_constraintCircle="@+id/imageViewPixIcon"
+                app:layout_constraintCircleAngle="180"
+                app:layout_constraintCircleRadius="0x7f070137"/>
+            <PropertySet android:alpha="1"/>
+        </Constraint>
+        <Constraint android:id="@+id/imageViewRetangle">
+            <Layout
+                android:layout_width="0dp"
+                android:layout_height="0dp"
+                android:layout_marginTop="@dimen/retangle_top_margin"
+                android:layout_marginStart="16dp"
+                android:layout_marginEnd="16dp"
+                app:layout_constraintBottom_toBottomOf="parent"
+                app:layout_constraintEnd_toEndOf="parent"
+                app:layout_constraintStart_toStartOf="parent"
+                app:layout_constraintTop_toBottomOf="@+id/imageViewPixIcon"/>
+            <PropertySet android:alpha="1"/>
+        </Constraint>
+    </ConstraintSet>
+    <Transition
+        app:constraintSetEnd="@+id/pixEnd"
+        app:constraintSetStart="@+id/pixStart"
+        app:duration="2000">
+        <KeyFrameSet>
+            <KeyPosition
+                app:framePosition="80"
+                app:keyPositionType="pathRelative"
+                app:motionTarget="@+id/imageViewIconExternalLink"
+                app:pathMotionArc="flip"
+                app:percentX="0x7f070125"
+                app:percentY="0x7f070126"/>
+            <KeyPosition
+                app:framePosition="80"
+                app:keyPositionType="pathRelative"
+                app:motionTarget="@+id/imageViewIconPay"
+                app:pathMotionArc="flip"
+                app:percentX="0x7f070147"
+                app:percentY="0x7f070148"/>
+            <KeyPosition
+                app:framePosition="80"
+                app:keyPositionType="pathRelative"
+                app:motionTarget="@+id/imageViewDollarSign"
+                app:pathMotionArc="flip"
+                app:percentX="0x7f070117"
+                app:percentY="0x7f070118"/>
+        </KeyFrameSet>
+    </Transition>
+</MotionScene>

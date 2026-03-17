@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto"
+    layout_width="-1"
+    layout_height="-1">
+    <androidx.appcompat.widget.AppCompatImageView
+        id="@+id/ivIcon"
+        layout_width="?attr/soma_spacing_inline_sm"
+        layout_height="?attr/soma_spacing_inline_sm"
+        NOT_FOUND_0x6="0"
+        NOT_FOUND_0x7="0"
+        NOT_FOUND_0x9="0"
+        NOT_FOUND_0xa="@drawable/ic_md_check_circle_fill"/>
+    <com.xpinc.soma.typography.SomaTextView
+        gravity="0x11"
+        id="@+id/tvTitle"
+        layout_width="0dp"
+        layout_height="-2"
+        layout_marginTop="?attr/soma_spacing_inline_xs"
+        NOT_FOUND_0x6="0"
+        NOT_FOUND_0x7="0"
+        NOT_FOUND_0x8="@+id/ivIcon"
+        style="@style/Soma.Heading4"/>
+    <com.xpinc.soma.typography.SomaTextView
+        textColor="?android:attr/textColorSecondary"
+        gravity="0x11"
+        id="@+id/tvSubtitle"
+        layout_width="0dp"
+        layout_height="-2"
+        layout_marginTop="?attr/soma_spacing_inline_xxs"
+        NOT_FOUND_0x6="0"
+        NOT_FOUND_0x7="0"
+        NOT_FOUND_0x8="@+id/tvTitle"
+        style="@style/Soma.Description"/>
+</androidx.constraintlayout.widget.ConstraintLayout>

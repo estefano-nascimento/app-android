@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<br.com.xpinc.stock.widget.xpviewcomponents.shimmer.ShimmerFrameLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    id="@+id/shimmer"
+    tag="layout/stock_trading_term_trade_list_loading_state_0"
+    layout_width="-1"
+    layout_height="-1">
+    <androidx.appcompat.widget.LinearLayoutCompat
+        orientation="1"
+        tag="binding_1"
+        layout_width="-1"
+        layout_height="-1">
+        <include layout="@layout/stock_trading_term_trade_list_loading_item"/>
+        <include layout="@layout/stock_trading_term_trade_list_loading_item"/>
+        <include layout="@layout/stock_trading_term_trade_list_loading_item"/>
+        <include layout="@layout/stock_trading_term_trade_list_loading_item"/>
+    </androidx.appcompat.widget.LinearLayoutCompat>
+</br.com.xpinc.stock.widget.xpviewcomponents.shimmer.ShimmerFrameLayout>

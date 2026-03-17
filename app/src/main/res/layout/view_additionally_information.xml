@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    orientation="0"
+    id="@+id/rootContainerTag"
+    background="@drawable/shape_radius_retangle_gray"
+    paddingBottom="@dimen/oneDP"
+    layout_width="-2"
+    layout_height="-2"
+    minHeight="@dimen/tag_item_min_height"
+    paddingStart="@dimen/margin_4"
+    paddingEnd="@dimen/margin_4">
+    <ImageView
+        id="@+id/imageView"
+        layout_width="-2"
+        layout_height="-1"
+        layout_marginEnd="@dimen/margin_4"/>
+    <TextView
+        textColor="@color/deprecated_gray_16"
+        layout_gravity="0x11"
+        id="@+id/textViewAdditionally"
+        layout_width="-2"
+        layout_height="-2"
+        style="@style/XPTextAppearance.H6"/>
+</LinearLayout>

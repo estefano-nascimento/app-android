@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<HorizontalScrollView xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto"
+    id="@+id/chipContainer"
+    tag="layout/finance_view_chip_filter_0"
+    paddingLeft="?attr/soma_spacing_inline_xs"
+    paddingRight="?attr/soma_spacing_inline_xs"
+    scrollbars="0x0"
+    clipToPadding="false"
+    layout_width="-1"
+    layout_height="-2"
+    paddingHorizontal="?attr/soma_spacing_inline_xs">
+    <com.google.android.material.chip.ChipGroup
+        id="@+id/chipGroup"
+        layout_width="-2"
+        layout_height="-2"
+        NOT_FOUND_0x9="?attr/soma_spacing_inline_xxs"
+        NOT_FOUND_0xa="true"/>
+</HorizontalScrollView>

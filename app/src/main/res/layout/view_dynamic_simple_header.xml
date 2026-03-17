@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto"
+    tag="layout/view_dynamic_simple_header_0"
+    layout_width="-1"
+    layout_height="-2"
+    layout_marginTop="?attr/soma_spacing_stack_xs"
+    paddingStart="?attr/soma_spacing_inline_xs"
+    paddingEnd="?attr/soma_spacing_inline_xs">
+    <com.xpinc.soma.typography.SomaTextView
+        id="@+id/quantity"
+        tag="binding_1"
+        layout_width="-2"
+        layout_height="-2"
+        NOT_FOUND_0xb="0"
+        NOT_FOUND_0xe="0"
+        NOT_FOUND_0xf="0"
+        style="@style/Soma.Heading4"/>
+    <com.xpinc.soma.typography.SomaTextView
+        tag="binding_2"
+        layout_width="-2"
+        layout_height="-2"
+        layout_marginStart="?attr/soma_spacing_inline_xxs"
+        NOT_FOUND_0xb="0"
+        NOT_FOUND_0xd="@+id/quantity"
+        NOT_FOUND_0xf="0"
+        style="@style/Soma.Caption"/>
+    <com.xpinc.soma.buttons.SomaButton
+        enabled="false"
+        textSize="@dimen/text_h6"
+        id="@+id/action"
+        tag="binding_3"
+        visibility="2"
+        layout_width="-2"
+        layout_height="-2"
+        NOT_FOUND_0xb="0"
+        NOT_FOUND_0xc="0"
+        NOT_FOUND_0xf="0"
+        style="@style/Soma.Button.Ghost.SM"/>
+</androidx.constraintlayout.widget.ConstraintLayout>

@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ripple xmlns:android="http://schemas.android.com/apk/res/android" color="?attr/soma_color_neutral_dark_2">
+    <item>
+        <shape shape="0">
+            <corners
+                topLeftRadius="4dp"
+                topRightRadius="4dp"
+                bottomLeftRadius="4dp"
+                bottomRightRadius="4dp"/>
+            <solid color="?attr/soma_color_neutral_dark_3"/>
+        </shape>
+    </item>
+</ripple>

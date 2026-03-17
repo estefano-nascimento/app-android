@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    orientation="0"
+    background="?attr/selectableItemBackground"
+    padding="@dimen/ayp_menu_item_padding"
+    focusable="true"
+    clickable="true"
+    layout_width="-1"
+    layout_height="-2">
+    <TextView
+        textSize="@dimen/ayp_menu_item_text_size"
+        textColor="@color/ayp_menu_text"
+        gravity="0x11"
+        id="@+id/text"
+        layout_width="-1"
+        layout_height="-2"
+        drawablePadding="12dp"/>
+</LinearLayout>
